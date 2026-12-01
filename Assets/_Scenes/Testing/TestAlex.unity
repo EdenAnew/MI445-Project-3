@@ -130,6 +130,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1177488175506933315, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+      propertyPath: isEnvironmentAware
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1177488175506933315, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+      propertyPath: usePositionOffsetData
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1177488175506933315, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+      propertyPath: m_positionOffsetData.KeepMe
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1196691339888827977, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3079959847313645631, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.8915014
@@ -177,8 +193,40 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7277694511423696242, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 308263419}
   m_SourcePrefab: {fileID: 100100000, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+--- !u!1 &308263418 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7277694511423696242, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+  m_PrefabInstance: {fileID: 308263417}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &308263419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 308263418}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3456849bd51d87e4b8cfeb357d62ae6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  triggerList: f7e1664c
+  useOtherObject: 0
+  data:
+    idInternal: 0
+    valueGuidInternal: 
+    groupIdInternal: 0
+    groupGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 16707bf5e4e63234494a1b946410e8f0, type: 2}
+  valueIdInternal: 0
+  groupIdInternal: 0
+  valueGuidInternal: 
+  groupGuidInternal: 
 --- !u!1 &695725887
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,0 +1,596 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "1661994096",
+    "Type": "User",
+    "GUID": "{C2949CAE-BE24-4550-80C7-97E345AECE8A}",
+    "Language": "SFX",
+    "Hash": "{4A7C4133-4A2D-5833-97F5-7D7D5569EAA8}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\SoundBank",
+    "ShortName": "SoundBank",
+    "Path": "SoundBank.bnk",
+    "Media": [
+     {
+      "Id": "42197428",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "784476__artninja__custom_punch_w_whoosh_and_cracks_01082025.wav",
+      "CachePath": "FB/{FB912CCE-06D8-74B7-2DF2-6610A65D0C2F}.wem"
+     },
+     {
+      "Id": "84450542",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "784476__artninja__custom_punch_w_whoosh_and_cracks_01082025.wav",
+      "CachePath": "08/{0828D7A0-8F92-966C-9D23-43058A88A82C}.wem"
+     },
+     {
+      "Id": "86750728",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "9A/{9AF08BB5-23ED-5FC8-A409-D50576D736B5}.wem"
+     },
+     {
+      "Id": "104460252",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "9C/{9C537300-276F-E9E4-EA61-6F23D32CD2DE}.wem"
+     },
+     {
+      "Id": "137762933",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "86/{86399CD7-CF67-D353-61C7-ED69A5657FA4}.wem"
+     },
+     {
+      "Id": "150548437",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "E1/{E12AAA20-74A6-0DBD-058D-E783AA893A19}.wem"
+     },
+     {
+      "Id": "153866859",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "366111__wakuwakuwakuwaku__indoor-footsteps.wav",
+      "CachePath": "C6/{C6723937-2EAA-6634-00F0-AF9203EB53C3}.wem"
+     },
+     {
+      "Id": "180943307",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "51/{51B3F314-2B72-6705-7D16-44241E4B3538}.wem"
+     },
+     {
+      "Id": "190148489",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "54779__bevangoldswain__running-hard-surface.wav",
+      "CachePath": "24/{2479206F-F9C2-19BA-3EFD-932941C9F3E7}.wem"
+     },
+     {
+      "Id": "235449258",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "87/{8744E40C-1B50-64A6-7F80-7635E6FE1FE1}.wem"
+     },
+     {
+      "Id": "236179267",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "842511__gulfstreamav__woosh_2.wav",
+      "CachePath": "F5/{F5C7DE0A-B0B1-7E42-9FDE-E858E846BF9D}.wem"
+     },
+     {
+      "Id": "361501574",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "54779__bevangoldswain__running-hard-surface.wav",
+      "CachePath": "93/{93FB86E2-8FB7-3CCA-22FB-F44D15D35A8D}.wem"
+     },
+     {
+      "Id": "390579919",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "784476__artninja__custom_punch_w_whoosh_and_cracks_01082025.wav",
+      "CachePath": "EC/{ECF308A1-822B-4B3D-89A7-AED8EB8727A5}.wem"
+     },
+     {
+      "Id": "419450291",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "35/{35E12EE8-DFC0-7D7A-E295-308D7C4FE68C}.wem"
+     },
+     {
+      "Id": "477175188",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "2C/{2C88A8F0-57CB-F6D2-5E7F-FB8CC2732327}.wem"
+     },
+     {
+      "Id": "519934224",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "366111__wakuwakuwakuwaku__indoor-footsteps.wav",
+      "CachePath": "4C/{4C3EE219-E4FE-F470-EC63-E6C1D1EF93FE}.wem"
+     },
+     {
+      "Id": "533750902",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "2E/{2E06E249-771C-CEA2-5F76-CA021BB49098}.wem"
+     },
+     {
+      "Id": "534633953",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "54779__bevangoldswain__running-hard-surface.wav",
+      "CachePath": "98/{983C4243-5336-7188-8659-09646A42E100}.wem"
+     },
+     {
+      "Id": "535312636",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "366111__wakuwakuwakuwaku__indoor-footsteps.wav",
+      "CachePath": "30/{30423B41-6D91-64B1-D2E9-3EA2FDEA3CEE}.wem"
+     },
+     {
+      "Id": "562399262",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "EF/{EFB8666F-4F1E-9842-DDD3-5AC48E63AFCE}.wem"
+     },
+     {
+      "Id": "569461450",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "49/{49451BBB-C2F0-14B1-061A-977625D88925}.wem"
+     },
+     {
+      "Id": "619375069",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "F2/{F2F3F5B6-3BDF-7FFB-FFB7-E81D48CA3E12}.wem"
+     },
+     {
+      "Id": "624638687",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "D9/{D98200E3-4A65-D467-299A-DDB709880070}.wem"
+     },
+     {
+      "Id": "641251755",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "0D/{0DCE1FC1-8A81-FB0A-8C99-95ED1B3663B5}.wem"
+     },
+     {
+      "Id": "687024915",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "54779__bevangoldswain__running-hard-surface.wav",
+      "CachePath": "58/{58294CAF-A0A4-4D3A-855B-767102154F31}.wem"
+     },
+     {
+      "Id": "732523395",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "19/{19328F48-D7E5-54CB-41B3-D4049910954B}.wem"
+     },
+     {
+      "Id": "750266820",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "C4/{C4ACFC52-DF45-9845-8510-CA5AD84117E7}.wem"
+     },
+     {
+      "Id": "750706449",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "38/{387D2BF2-4504-13B8-444B-B7BB0A93C279}.wem"
+     },
+     {
+      "Id": "828224257",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "784476__artninja__custom_punch_w_whoosh_and_cracks_01082025.wav",
+      "CachePath": "B4/{B4A1BEA8-3297-51D1-7BAF-41513A3841E2}.wem"
+     },
+     {
+      "Id": "833620424",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "C2/{C24B9CDA-50F2-F70B-C87A-7C3BF4850100}.wem"
+     },
+     {
+      "Id": "874721959",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "366111__wakuwakuwakuwaku__indoor-footsteps.wav",
+      "CachePath": "49/{499AE9D7-893C-24E8-9C16-21CC199D2ABB}.wem"
+     },
+     {
+      "Id": "877282852",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "0B/{0B35C853-0F69-DF89-530D-4C8195457C47}.wem"
+     },
+     {
+      "Id": "877661791",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "DB/{DBBDECEE-6531-FE59-A7BC-075BE48AAFF7}.wem"
+     },
+     {
+      "Id": "893755982",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "43/{437CFA30-A36B-56DF-88AE-9193419D7D51}.wem"
+     },
+     {
+      "Id": "898099279",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "784476__artninja__custom_punch_w_whoosh_and_cracks_01082025.wav",
+      "CachePath": "15/{15F962DC-0629-1DB3-76DA-3B4180DF30F6}.wem"
+     },
+     {
+      "Id": "931847516",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
+      "CachePath": "0B/{0B1B1519-41B9-99C5-C854-350968832305}.wem"
+     },
+     {
+      "Id": "965963504",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "FD/{FD2EDE51-64B6-988F-D4D7-F0F1B4455134}.wem"
+     },
+     {
+      "Id": "996902430",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "19/{19845F3E-33ED-7197-2914-19E60B57BC0D}.wem"
+     },
+     {
+      "Id": "1021791126",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "784476__artninja__custom_punch_w_whoosh_and_cracks_01082025.wav",
+      "CachePath": "0F/{0FE5C637-3932-3FE9-7FBA-F2506A21D2CF}.wem"
+     },
+     {
+      "Id": "1025557079",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
+      "CachePath": "E7/{E7B8260D-F1BC-65DB-4729-D1D93E7A3A3D}.wem"
+     },
+     {
+      "Id": "1033294697",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "54779__bevangoldswain__running-hard-surface.wav",
+      "CachePath": "34/{3453B9D5-9679-C9F2-ECBE-5B9D79692746}.wem"
+     },
+     {
+      "Id": "1045842298",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "54779__bevangoldswain__running-hard-surface.wav",
+      "CachePath": "B8/{B808192B-A0E8-55AA-F2CD-0B87B2ACAFF1}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1942692385",
+      "Name": "dash",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\dash",
+      "GUID": "{83D93BAA-3A90-4882-A3A9-5FADCB20B3E8}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.13136",
+      "DurationMax": "0.1992",
+      "MediaRefs": [
+       {
+        "Id": "104460252"
+       },
+       {
+        "Id": "137762933"
+       },
+       {
+        "Id": "180943307"
+       },
+       {
+        "Id": "562399262"
+       },
+       {
+        "Id": "569461450"
+       },
+       {
+        "Id": "641251755"
+       },
+       {
+        "Id": "732523395"
+       },
+       {
+        "Id": "750266820"
+       },
+       {
+        "Id": "750706449"
+       },
+       {
+        "Id": "833620424"
+       },
+       {
+        "Id": "893755982"
+       },
+       {
+        "Id": "931847516"
+       }
+      ]
+     },
+     {
+      "Id": "3833651337",
+      "Name": "jump",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\jump",
+      "GUID": "{FCA53D56-B890-4CE8-96E2-6C0D9834DEFC}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.37226",
+      "DurationMax": "0.62863",
+      "MediaRefs": [
+       {
+        "Id": "86750728"
+       },
+       {
+        "Id": "150548437"
+       },
+       {
+        "Id": "235449258"
+       },
+       {
+        "Id": "419450291"
+       },
+       {
+        "Id": "533750902"
+       },
+       {
+        "Id": "624638687"
+       },
+       {
+        "Id": "965963504"
+       }
+      ]
+     },
+     {
+      "Id": "3946660102",
+      "Name": "kickHit",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\kickHit",
+      "GUID": "{880A9933-04D5-4A71-8A7F-0240238BCD4E}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.58388",
+      "DurationMax": "0.88091",
+      "MediaRefs": [
+       {
+        "Id": "42197428"
+       },
+       {
+        "Id": "84450542"
+       },
+       {
+        "Id": "390579919"
+       },
+       {
+        "Id": "828224257"
+       },
+       {
+        "Id": "898099279"
+       },
+       {
+        "Id": "1021791126"
+       }
+      ]
+     },
+     {
+      "Id": "1140079467",
+      "Name": "kickMiss",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\kickMiss",
+      "GUID": "{80F2E3C8-4928-43DC-98FF-1D14C66015E9}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.53875",
+      "DurationMax": "0.53875",
+      "MediaRefs": [
+       {
+        "Id": "236179267"
+       }
+      ]
+     },
+     {
+      "Id": "674522502",
+      "Name": "Land",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\Land",
+      "GUID": "{AC33F391-17F3-47FF-BB2C-49A80B4E4073}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.39769",
+      "DurationMax": "0.48749",
+      "MediaRefs": [
+       {
+        "Id": "477175188"
+       },
+       {
+        "Id": "619375069"
+       },
+       {
+        "Id": "877282852"
+       },
+       {
+        "Id": "877661791"
+       },
+       {
+        "Id": "996902430"
+       },
+       {
+        "Id": "1025557079"
+       }
+      ]
+     },
+     {
+      "Id": "340271938",
+      "Name": "walking",
+      "ObjectPath": "\\Events\\Default Work Unit\\Player\\walking",
+      "GUID": "{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.19478",
+      "DurationMax": "0.34182",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1229948536",
+         "Id": "438105790",
+         "GUID": "{5C233E88-670B-4C1A-A864-3B56B40D8F8C}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "190148489"
+         },
+         {
+          "Id": "361501574"
+         },
+         {
+          "Id": "534633953"
+         },
+         {
+          "Id": "687024915"
+         },
+         {
+          "Id": "1033294697"
+         },
+         {
+          "Id": "1045842298"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1229948536",
+         "Id": "3553349781",
+         "GUID": "{6ECBCFBE-D5DB-4737-A0A7-7B90F11F3704}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "153866859"
+         },
+         {
+          "Id": "519934224"
+         },
+         {
+          "Id": "535312636"
+         },
+         {
+          "Id": "874721959"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "1229948536",
+      "Name": "Environment",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Environment",
+      "GUID": "{486AE435-DB12-4D68-994F-B1497CB6E156}",
+      "Switches": [
+       {
+        "Id": "438105790",
+        "Name": "Outside",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Environment\\Outside",
+        "GUID": "{5C233E88-670B-4C1A-A864-3B56B40D8F8C}"
+       },
+       {
+        "Id": "3553349781",
+        "Name": "Inside",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Environment\\Inside",
+        "GUID": "{6ECBCFBE-D5DB-4737-A0A7-7B90F11F3704}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{A08F38DF-F284-A0A5-395D-019BD4D9FA83}"
+ }
+}
