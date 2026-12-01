@@ -9,18 +9,6 @@ public struct CrimeInfo
 {
     [Tooltip("Was this a main crime?")]
     public bool main;
-    [Tooltip("What kind of crime was this?")]
-    public CrimeType type;
-}
-
-public enum CrimeType
-{
-    DisturbingThePeace,
-    Littering,
-    PropertyDestruction,
-    IllegalItem,
-    Trespassing,
-    Main
 }
 
 public class Crime : MonoBehaviour
