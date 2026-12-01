@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{470CE579-8531-4948-B4BD-0789F1A206E9}" SchemaVersion="139">
 	<Switches>
-		<WorkUnit Name="Default Work Unit" ID="{470CE579-8531-4948-B4BD-0789F1A206E9}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{470CE579-8531-4948-B4BD-0789F1A206E9}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="Environment" ID="{486AE435-DB12-4D68-994F-B1497CB6E156}">
+					<PropertyList>
+						<Property Name="UseGameParameter" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Switch Name="Inside" ID="{6ECBCFBE-D5DB-4737-A0A7-7B90F11F3704}"/>
+						<Switch Name="Outside" ID="{5C233E88-670B-4C1A-A864-3B56B40D8F8C}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
 	</Switches>
 </WwiseDocument>

@@ -5,7 +5,12 @@
 			<ChildrenList>
 				<SoundBank Name="SoundBank" ID="{C2949CAE-BE24-4550-80C7-97E345AECE8A}">
 					<ObjectInclusionList>
+						<ObjectRef Name="kickMiss" ID="{80F2E3C8-4928-43DC-98FF-1D14C66015E9}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Land" ID="{AC33F391-17F3-47FF-BB2C-49A80B4E4073}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="dash" ID="{83D93BAA-3A90-4882-A3A9-5FADCB20B3E8}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="kickHit" ID="{880A9933-04D5-4A71-8A7F-0240238BCD4E}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="walking" ID="{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="jump" ID="{FCA53D56-B890-4CE8-96E2-6C0D9834DEFC}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>
