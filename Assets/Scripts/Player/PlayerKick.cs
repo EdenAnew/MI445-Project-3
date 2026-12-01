@@ -65,6 +65,7 @@ public class PlayerKick : MonoBehaviour
         yield return new WaitForSeconds(kickDuration);
         tempKickGO.SetActive(false);
         nextKickTime = Time.time + kickCooldown;
+        kickHit = false;
     }
 
     private void OnTriggerEnter(Collider other)
