@@ -473,6 +473,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playerView: {fileID: 5069951242918026343}
   groundSensor: {fileID: 6667155289256634709}
+  groundSensorGO: {fileID: 8097296764137789741}
   soundFootsteps:
   - {fileID: 8300000, guid: 2cbaf3e4d8ff214daabec86adb0d071d, type: 3}
   - {fileID: 8300000, guid: ae012a264a56f0124990d10e258dfb7b, type: 3}
@@ -496,8 +497,8 @@ MonoBehaviour:
   lingeringAirWindow: 0.3
   defaultGrav: 1
   currentGrav: 0
-  timeBetweenFootsteps: 0.6
-  delayFootstepsStart: 0.4
+  timeBetweenFootsteps: 0.4
+  delayFootstepsStart: 0.2
   timeMinForLandingSound: 0.1
   wasGrounded: 1
 --- !u!114 &5069951242918026343
