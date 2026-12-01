@@ -14,8 +14,6 @@ public class Enemy : MonoBehaviour
     [SerializeField]
     private float wanderRange = 10f;
 
-    bool knowsWhereThePlayerIsForever = false;
-
     [SerializeField]
     private float knockoutTime;
     private float updatesInSamePos = 0f, updatesAllowedToBeTheSamePos = 25f;
@@ -68,8 +66,8 @@ public class Enemy : MonoBehaviour
     void HandleMovement()
     {
         PreventBeingStuck();
-        
-        if (knowsWhereThePlayerIsForever || continueTracking || LineOfSight())
+
+        if (LineOfSight() || continueTracking)
             FollowTarget();
         else if (lastKnownPosition != Vector3.zero && !LastKnownLocationReached() && updatesInSamePos < updatesAllowedToBeTheSamePos)
             NavigateToNonTarget(lastKnownPosition);
@@ -215,23 +213,5 @@ public class Enemy : MonoBehaviour
     private void OnTriggerEnter(Collider other)
     {
         // Add player killer
-    }
-
-    /// <summary>
-    /// Gives the enemy permanent player awareness
-    /// </summary>
-    public void GainPlayerAwareness()
-    {
-        knowsWhereThePlayerIsForever = true;
-    }
-
-    private void OnEnable()
-    {
-        EnemyManager.OnEnemyAwarenessTimer += GainPlayerAwareness;
-    }
-
-    private void OnDisable()
-    {
-        EnemyManager.OnEnemyAwarenessTimer -= GainPlayerAwareness;
     }
 }
