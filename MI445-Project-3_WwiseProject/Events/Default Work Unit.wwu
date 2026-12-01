@@ -3,17 +3,76 @@
 	<Events>
 		<WorkUnit Name="Default Work Unit" ID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" PersistMode="Standalone">
 			<ChildrenList>
-				<Event Name="walking" ID="{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}">
+				<Folder Name="Player" ID="{C077CFD9-E269-4055-8CFE-269EF8390499}" ShortID="605433819">
 					<ChildrenList>
-						<Action Name="" ID="{54BB7585-5797-465B-8FF4-4356D1ACD9CE}" ShortID="409162149">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="WalkSFX" ID="{645E8648-797C-46FA-9F5E-5F0A0DD4D9FC}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
+						<Event Name="walking" ID="{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}">
+							<ChildrenList>
+								<Action Name="" ID="{54BB7585-5797-465B-8FF4-4356D1ACD9CE}" ShortID="409162149">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Walking" ID="{507BE989-8209-4EBE-A0CB-CB47D7AF6F66}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="dash" ID="{83D93BAA-3A90-4882-A3A9-5FADCB20B3E8}">
+							<ChildrenList>
+								<Action Name="" ID="{20452633-7C08-4F1D-AA36-0170236A14A9}" ShortID="158376131">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Dash" ID="{B73CCE20-DB44-41C8-A91F-F3C5D6EFCE66}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="jump" ID="{FCA53D56-B890-4CE8-96E2-6C0D9834DEFC}">
+							<ChildrenList>
+								<Action Name="" ID="{DAF18907-21A1-4F0D-816A-24A259C80616}" ShortID="198917354">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Jump" ID="{8F2FAC75-CA5F-4D77-A600-69AEF3F41F55}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Land" ID="{AC33F391-17F3-47FF-BB2C-49A80B4E4073}">
+							<ChildrenList>
+								<Action Name="" ID="{F0E1FA85-C796-4379-A029-CF35D2A6817F}" ShortID="129881140">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Landing" ID="{099A8F5C-98AE-4AF7-9A0A-B49076906305}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="kickHit" ID="{880A9933-04D5-4A71-8A7F-0240238BCD4E}">
+							<ChildrenList>
+								<Action Name="" ID="{0D4DC4DA-C8A3-4512-8CE0-38179FA78265}" ShortID="364045160">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="KickHit" ID="{F5211976-345D-4623-BDBC-85CFC970EBB2}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="kickMiss" ID="{80F2E3C8-4928-43DC-98FF-1D14C66015E9}">
+							<ChildrenList>
+								<Action Name="" ID="{EE2F3953-A4BF-4534-AAA2-81C9A1C59A02}" ShortID="723376186">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="KickMiss" ID="{36D93E70-EBC8-4F57-BA77-31440FB3B8F5}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
-				</Event>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

@@ -136,7 +136,7 @@ public class PlayerMovement : MonoBehaviour
         {
             jumping = true;
             coyoteTimer = 0;
-            aSource.PlayOneShot(soundJump);
+            AkUnitySoundEngine.PostEvent("jump", groundSensorGO);
         }
 
         if (dashInput.WasPressedThisFrame() && !dashing && Time.time >= nextDashTime && currentDashCharges > 0) Dash();
@@ -189,7 +189,7 @@ public class PlayerMovement : MonoBehaviour
         }
         else if (!wasGrounded && groundSensor.isGrounded) // hitting ground
         {
-            if (timeLastGrounded + timeMinForLandingSound <= Time.fixedTime) aSource.PlayOneShot(soundLand);
+            if (timeLastGrounded + timeMinForLandingSound <= Time.fixedTime) AkUnitySoundEngine.PostEvent("Land", groundSensorGO); ;
             coyoteTimer = coyoteTimeGracePeriod;
             wasGrounded = true;
         }
@@ -234,6 +234,8 @@ public class PlayerMovement : MonoBehaviour
         if (movementInputVector == Vector2.zero) dir = transform.forward;
         dir.y = 0;
         dashDir = dir.normalized;
+
+        AkUnitySoundEngine.PostEvent("dash", gameObject);
 
         ChangeDashCharge(-1);
         dashing = true;

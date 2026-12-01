@@ -41,9 +41,31 @@
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus",
       "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
      }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "1229948536",
+      "Name": "Environment",
+      "ObjectPath": "\\Switches\\Default Work Unit\\Environment",
+      "GUID": "{486AE435-DB12-4D68-994F-B1497CB6E156}",
+      "Switches": [
+       {
+        "Id": "438105790",
+        "Name": "Outside",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Environment\\Outside",
+        "GUID": "{5C233E88-670B-4C1A-A864-3B56B40D8F8C}"
+       },
+       {
+        "Id": "3553349781",
+        "Name": "Inside",
+        "ObjectPath": "\\Switches\\Default Work Unit\\Environment\\Inside",
+        "GUID": "{6ECBCFBE-D5DB-4737-A0A7-7B90F11F3704}"
+       }
+      ]
+     }
     ]
    }
   ],
-  "FileHash": "{14BF1322-9BED-6825-FC1A-9CDAC9CDDC46}"
+  "FileHash": "{1A309E82-3409-FDE7-838E-D42EC8164553}"
  }
 }

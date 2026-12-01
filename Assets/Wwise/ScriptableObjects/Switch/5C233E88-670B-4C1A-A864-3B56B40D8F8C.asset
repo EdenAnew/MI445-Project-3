@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a7bc2432a84a3e4b9078e3582ca7f23, type: 3}
+  m_Name: 5C233E88-670B-4C1A-A864-3B56B40D8F8C
+  m_EditorClassIdentifier: 
+  objectName: Outside
+  id: 438105790
+  guid: 5C233E88-670B-4C1A-A864-3B56B40D8F8C
+  WwiseSwitchGroupReference: {fileID: 11400000, guid: 2098dfde5e5737a4a86fbafdef3706bf, type: 2}
