@@ -1,3 +1,4 @@
+using System.Globalization;
 using UnityEngine;
 using TMPro;
 
@@ -17,6 +18,9 @@ public class LevelManager: MonoBehaviour
     public float gameTimeMinutes;
     private float gameTimeSeconds;
     public TextMeshProUGUI gameTimeText;
+
+    [Header("Score")]
+    [SerializeField] TextMeshProUGUI scoreText;
 
 
     // Has the main crime been committed?
@@ -41,6 +45,7 @@ public class LevelManager: MonoBehaviour
     void Start()
     {
         gameTimeSeconds = gameTimeMinutes * 60;
+        ScoreToText(0);
 
         // Maybe change later, good for testing, though
         startGame = true;
@@ -143,18 +148,32 @@ public class LevelManager: MonoBehaviour
     {
         //translates in game time to text mesh pro to be displayed
         int minutes = Mathf.FloorToInt(gameTimeSeconds / 60f);
-        float seconds = gameTimeSeconds % 60f;
-        gameTimeText.text = $"{minutes:00}:{seconds:00.00}";
+        int seconds = Mathf.FloorToInt(gameTimeSeconds % 60f);
+        gameTimeText.text = $"{minutes:00}:{seconds:00}";
+    }
+
+    /// <summary>
+    /// Updates the HUD score text. Clamped to $0 through $9,999,999.
+    /// </summary>
+    void ScoreToText(int score)
+    {
+        if (scoreText == null)
+            return;
+
+        int clamped = Mathf.Clamp(score, 0, ScoreManager.MaxScore);
+        scoreText.text = "$" + clamped.ToString("N0", CultureInfo.InvariantCulture);
     }
 
     private void OnEnable()
     {
         Crime.OnCrimeCommitted += CheckForMainCrime;
+        ScoreManager.OnScoreChanged += ScoreToText;
     }
 
     private void OnDisable()
     {
         Crime.OnCrimeCommitted -= CheckForMainCrime;
+        ScoreManager.OnScoreChanged -= ScoreToText;
     }
 }
 

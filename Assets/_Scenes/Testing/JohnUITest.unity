@@ -545,6 +545,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 910000101, guid: 4f7361a93e732f94097c440c511a59ee, type: 3}
+      propertyPath: settingsPanel
+      value: 
+      objectReference: {fileID: 1303067703}
+    - target: {fileID: 910000101, guid: 4f7361a93e732f94097c440c511a59ee, type: 3}
+      propertyPath: settingsBackButton
+      value: 
+      objectReference: {fileID: 1303067704}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -649,6 +657,23 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 8698413084870919820, guid: 2bfae86773e5fa74993f61e1b51b0f41, type: 3}
   m_PrefabInstance: {fileID: 4315117801686927742}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1303067703 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4907345841103724061, guid: 2bfae86773e5fa74993f61e1b51b0f41, type: 3}
+  m_PrefabInstance: {fileID: 4315117801686927742}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1303067704 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4117454137095148736, guid: 2bfae86773e5fa74993f61e1b51b0f41, type: 3}
+  m_PrefabInstance: {fileID: 4315117801686927742}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+
 --- !u!224 &1469964993 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2131614315397790286, guid: 4f7361a93e732f94097c440c511a59ee, type: 3}

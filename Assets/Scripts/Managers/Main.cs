@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class Main : MonoBehaviour
 {
@@ -45,6 +46,12 @@ public class Main : MonoBehaviour
     {
         S = this;
         inputMap = new InputMap();
+
+        // Static pause state and timeScale survive LoadScene; clear them on boot.
+        _Paused = false;
+        Time.timeScale = 1f;
+        if (pauseUI != null)
+            pauseUI.SetActive(false);
     }
 
     void Start()
@@ -98,5 +105,16 @@ public class Main : MonoBehaviour
     {
         CursorCaptured = true;
         Paused = false;
+    }
+
+    // reload the active scene after clearing pause so timeScale is not left at 0
+    static public void RESTART_GAME()
+    {
+        _Paused = false;
+        Time.timeScale = 1f;
+        if (S != null && S.pauseUI != null)
+            S.pauseUI.SetActive(false);
+
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 }
