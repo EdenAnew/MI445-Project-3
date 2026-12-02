@@ -44,6 +44,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0863868412be45c43a41a37eef597d52, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  levelInfo: {fileID: 0}
+  startGame: 0
   gameTimeMinutes: 5
   gameTimeText: {fileID: 0}
-  startGame: 0
+  scoreText: {fileID: 0}
