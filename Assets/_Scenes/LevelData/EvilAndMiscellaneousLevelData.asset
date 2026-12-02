@@ -15,3 +15,11 @@ MonoBehaviour:
   levelID: EvilAndMiscellaneous
   levelName: EvilAndMiscellaneousTestingScene
   minimumScore: 100
+  levelSplash: {fileID: 0}
+  starScoreThresholds:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  sceneName:

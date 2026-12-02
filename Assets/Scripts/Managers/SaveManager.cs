@@ -86,6 +86,23 @@ public class SaveManager : MonoBehaviour
     }
 
     /// <summary>
+    /// The saved best time for a level, in seconds. Zero when that level has no save yet.
+    /// </summary>
+    public float GetBestTimeInSeconds(LevelBaseData requestedLevel)
+    {
+        if (requestedLevel == null || gameSave == null)
+            return 0f;
+
+        foreach (LevelSaveData level in gameSave.levelData)
+        {
+            if (level.levelID == requestedLevel.LevelID)
+                return level.bestTimeInSeconds;
+        }
+
+        return 0f;
+    }
+
+    /// <summary>
     /// Saves the completed levels results by attempting to update any
     /// level save data.
     /// </summary>
@@ -142,7 +159,7 @@ public class LevelSaveData
         if (results.Score > bestScore)
             bestScore = results.Score;
 
-        if (results.TimeInSeconds < bestTimeInSeconds)
+        if (bestTimeInSeconds <= 0f || results.TimeInSeconds < bestTimeInSeconds)
             bestTimeInSeconds = results.TimeInSeconds;
 
         if(level.MinimumScore > bestScore)

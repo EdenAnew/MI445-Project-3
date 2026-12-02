@@ -17,3 +17,6 @@ MonoBehaviour:
   minimumScore: 101
   prerequisiteLevels:
   - {fileID: 11400000, guid: 31cbc21926ea4b8478740ddc999c3e4e, type: 2}
+  levelSplash: {fileID: 934500343, guid: 3fb8c562ff6f1394ab58e96c0481306a, type: 3}
+  starScoreThresholds: 0000000000000000000000000000000000000000
+  sceneName:
