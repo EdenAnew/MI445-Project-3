@@ -97,6 +97,7 @@ public class LevelManager: MonoBehaviour
 
         LevelResults results = new LevelResults(totalScore, (gameTimeMinutes * 60) - gameTimeSeconds);
         SaveManager.instance?.SaveLevelResults(levelInfo, results);
+        levelInfo?.SubmitHighscore(totalScore);
 
         // TESTING CODE 1 - PLEASE REMOVE IF NOT COMMENTED
         //testPrerequsites.AttemptUpdateText();
