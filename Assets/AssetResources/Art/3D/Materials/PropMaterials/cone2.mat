@@ -38,7 +38,7 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _Base_Texture:
-        m_Texture: {fileID: 2800000, guid: ac254d5375b62394db48e2987a25ba93, type: 3}
+        m_Texture: {fileID: 2800000, guid: cede22fc74ba5fd4481615339aa82a2d, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Base_Texture_1:

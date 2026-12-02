@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 4878751436956051124}
   - component: {fileID: 2952535057197129041}
   m_Layer: 0
-  m_Name: cone
+  m_Name: cone (bad)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
