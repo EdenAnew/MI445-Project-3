@@ -17,17 +17,20 @@
 					<ValueList>
 						<Value Platform="Windows"></Value>
 						<Value Platform="Mac"></Value>
+						<Value Platform="Linux"></Value>
 					</ValueList>
 				</Property>
 				<Property Name="ExternalSourcesOutputPath" Type="string">
 					<ValueList>
 						<Value Platform="Windows">GeneratedSoundBanks\Windows\</Value>
 						<Value Platform="Mac">GeneratedSoundBanks\Mac\</Value>
+						<Value Platform="Linux">GeneratedSoundBanks\Linux\</Value>
 					</ValueList>
 				</Property>
 				<Property Name="Game Profiler\Voice Monitor\LastBus" Type="string" Value="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"/>
 				<Property Name="General\LatestLanguage" Type="int32" Value="684519430"/>
 				<Property Name="General\LatestPlatform" Type="string" Value="Windows"/>
+				<Property Name="General\SourceControlPluginID" Type="string" Value="{C403A906-0C19-4ED5-808E-748707065301}"/>
 				<Property Name="GenerateSoundBanks\ShowHierarchy" Type="bool" Value="True"/>
 				<Property Name="GenerateSoundBanks\x64_SelectedLanguages" Type="string" Value="BvDMKA=="/>
 				<Property Name="GenerateSoundBanks\x64_SelectedPlatforms" Type="string" Value="1RdinFeyDG4="/>
@@ -45,15 +48,15 @@
 				<Property Name="ObjectTabPanel\x64_CurrentObjects_{826CEF9F-ACB3-45D2-8319-9C9994E4CA5C}" Type="string" Value=""/>
 				<Property Name="ObjectTabPanel\x64_CurrentObjects_{A45AAC64-78D1-46A7-88FA-F242B38651B4}" Type="string" Value=""/>
 				<Property Name="ObjectTabPanel\x64_CurrentObjects_{C32F50C1-C33C-4C40-96DF-E909EFE71D09}" Type="string" Value="ewA5ADkARAAyADUAOQBFADUALQBEADcARgBCAC0ANABEADQAMwAtAEEANwBGADgALQA3ADIAOABBADQARgA1AEYARAA3AEQAQQB9AAAAAQJ7ADUAMAA3AEIARQA5ADgAOQAtADgAMgAwADkALQA0AEUAQgBFAC0AQQAwAEMAQgAtAEMAQgA0ADcARAA3AEEARgA2AEYANgA2AH0AAAAAAnsAQwAyADkANAA5AEMAQQBFAC0AQgBFADIANAAtADQANQA1ADAALQA4ADAAQwA3AC0AOQA3AEUAMwA0ADUAQQBFAEMARQA4AEEAfQAAAAECewBDADkAOABFADYANwAzAEYALQBBADIANABDAC0ANAA4AEEAOAAtADkANgAwAEYALQAxADAANQA2ADUARgBGAEUANwAwAEEAMAB9AAAAAQI="/>
-				<Property Name="ObjectTabPanel\x64_CurrentObjects_{D5805147-985E-4C5B-B817-369AF1B7184D}" Type="string" Value="ewBEADIANABGADEANgBCADQALQA0ADAARQA5AC0ANABBADYANgAtAEIARgAxADMALQBDADMAOABEAEEAMAAwAEIAQwAzADUAQgB9AAAAAQF7AEMANABGADYANgAwADYARQAtAEQAMwA2ADMALQA0AEMARAAxAC0AQQA2ADkARAAtAEIANABCADkAOQAxAEQARQAzAEEANwA0AH0AAAABAXsANAA3AEIARQA0AEIANwAyAC0AQgBBADUARgAtADQAQQA0AEMALQA5ADkAOQAxAC0ANQBEAEQAMgA5AEEAMwAxADQANABBADUAfQAAAAEBewAxAEQAOABGADAAMQBCAEIALQAxAEYANgBFAC0ANABBAEIANwAtADgANgA1AEIALQBGADIANgAxADEAMAAxADIAOABGADAAQgB9AAAAAAF7AEQAMwBBADQAOQBCADAAMwAtADYAMQAxAEMALQA0AEUANABDAC0AOQA3ADcANQAtAEIAMQA5ADYANQA3ADIARABBADQAMgBDAH0AAAABAQ=="/>
+				<Property Name="ObjectTabPanel\x64_CurrentObjects_{D5805147-985E-4C5B-B817-369AF1B7184D}" Type="string" Value="ewBEADIANABGADEANgBCADQALQA0ADAARQA5AC0ANABBADYANgAtAEIARgAxADMALQBDADMAOABEAEEAMAAwAEIAQwAzADUAQgB9AAAAAQF7AEMANABGADYANgAwADYARQAtAEQAMwA2ADMALQA0AEMARAAxAC0AQQA2ADkARAAtAEIANABCADkAOQAxAEQARQAzAEEANwA0AH0AAAABAXsANAA3AEIARQA0AEIANwAyAC0AQgBBADUARgAtADQAQQA0AEMALQA5ADkAOQAxAC0ANQBEAEQAMgA5AEEAMwAxADQANABBADUAfQAAAAEBewBDADIAOQA0ADkAQwBBAEUALQBCAEUAMgA0AC0ANAA1ADUAMAAtADgAMABDADcALQA5ADcARQAzADQANQBBAEUAQwBFADgAQQB9AAAAAAF7AEQAMwBBADQAOQBCADAAMwAtADYAMQAxAEMALQA0AEUANABDAC0AOQA3ADcANQAtAEIAMQA5ADYANQA3ADIARABBADQAMgBDAH0AAAABAQ=="/>
 				<Property Name="ObjectTabPanel\x64_CurrentObjects_{FB6925F8-3EDD-42F1-B446-654A30D756CF}" Type="string" Value=""/>
 				<Property Name="OverrideCacheFolder\Active" Type="bool" Value="False"/>
 				<Property Name="OverrideCacheFolder\Path" Type="string" Value=".cache"/>
 				<Property Name="OverrideOriginalFolder\Active" Type="bool" Value="False"/>
 				<Property Name="OverrideOriginalFolder\Path" Type="string" Value="Originals"/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\Audio_FocusedObject" Type="string" Value="{00000000-0000-0000-0000-000000000000}"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\Audio_FocusedObject" Type="string" Value="{27092F88-225A-1154-6725-C8A34F3D4482}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentSearch" Type="string" Value=""/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentTab" Type="int32" Value="0"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentTab" Type="int32" Value="2"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Events_FocusedObject" Type="string" Value="{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Game Syncs_FocusedObject" Type="string" Value="{486AE435-DB12-4D68-994F-B1497CB6E156}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Queries_FocusedObject" Type="string" Value="{23EC2DE3-3ED8-4B82-AC99-92E25F2E4C6B}"/>
@@ -93,30 +96,35 @@
 					<ValueList>
 						<Value Platform="Windows">GeneratedSoundBanks\Windows\</Value>
 						<Value Platform="Mac">GeneratedSoundBanks\Mac\</Value>
+						<Value Platform="Linux">GeneratedSoundBanks\Linux\</Value>
 					</ValueList>
 				</Property>
 				<Property Name="SoundBankPostGenerateCustomCmdDescription" Type="string">
 					<ValueList>
 						<Value Platform="Windows"></Value>
 						<Value Platform="Mac"></Value>
+						<Value Platform="Linux"></Value>
 					</ValueList>
 				</Property>
 				<Property Name="SoundBankPostGenerateCustomCmdLines" Type="string">
 					<ValueList>
 						<Value Platform="Windows"></Value>
 						<Value Platform="Mac"></Value>
+						<Value Platform="Linux"></Value>
 					</ValueList>
 				</Property>
 				<Property Name="SoundBankPreGenerateCustomCmdDescription" Type="string">
 					<ValueList>
 						<Value Platform="Windows"></Value>
 						<Value Platform="Mac"></Value>
+						<Value Platform="Linux"></Value>
 					</ValueList>
 				</Property>
 				<Property Name="SoundBankPreGenerateCustomCmdLines" Type="string">
 					<ValueList>
 						<Value Platform="Windows"></Value>
 						<Value Platform="Mac"></Value>
+						<Value Platform="Linux"></Value>
 					</ValueList>
 				</Property>
 				<Property Name="SwitchContainerEditorLocation\{507BE989-8209-4EBE-A0CB-CB47D7AF6F66}\x64_Collapsed States" Type="string" Value=""/>
@@ -248,7 +256,7 @@
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_ExpandedGroups" Type="string" Value="AAAAAAAAAAA="/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_ExpandedGroupsAllMode" Type="string" Value="AAAAAAAAAAA="/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_HiddenCategories" Type="string" Value="AgAAAAAAAABIRFIATUlESQA="/>
-				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_InspectedObject" Type="string" Value=""/>
+				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_InspectedObject" Type="string" Value="tBZP0ulAZkq/E8ONoAvDWw=="/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{D5805147-985E-4C5B-B817-369AF1B7184D}\x64_RecentCategories" Type="string" Value="BAAAAAAAAABGYXZvcml0ZXMAR2VuZXJhbAAAUG9zaXRpb25pbmcA"/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{FB6925F8-3EDD-42F1-B446-654A30D756CF}\CurrentSearch" Type="string" Value=""/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabRight_{FB6925F8-3EDD-42F1-B446-654A30D756CF}\RecentCategoriesTopCount" Type="int32" Value="0"/>
