@@ -8,6 +8,13 @@
   "CacheRoot": "../../../../MI445-Project-3_WwiseProject/.cache",
   "Platforms": [
    {
+    "Name": "Linux",
+    "GUID": "{BD0BDF13-0000-0000-0000-000000000000}",
+    "BasePlatform": "Linux",
+    "BasePlatformGUID": "{BD0BDF13-3125-454F-8BFD-319537169F81}",
+    "Path": "../../../../MI445-Project-3_WwiseProject/GeneratedSoundBanks/Linux"
+   },
+   {
     "Name": "Mac",
     "GUID": "{9C6217D5-0000-0000-0000-000000000000}",
     "BasePlatform": "Mac",
@@ -31,6 +38,6 @@
     "UseAsStandIn": "true"
    }
   ],
-  "FileHash": "{1B9EE7D2-1B81-892E-28E6-D2C43CCBD4C2}"
+  "FileHash": "{8BFCF6E7-6638-23AF-DE86-77CFEE7E1C5F}"
  }
 }
