@@ -435,6 +435,9 @@ GameObject:
   - component: {fileID: 5069951242918026343}
   - component: {fileID: 5155898100491129163}
   - component: {fileID: 9202584608812077188}
+  - component: {fileID: 2567623903516213316}
+  - component: {fileID: 6755797003541510837}
+  - component: {fileID: 6421620543174473371}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -647,6 +650,50 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &2567623903516213316
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7277694511423696242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c287a086d7aa01a4f811c41e2f7da57c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  camPos: {fileID: 1477994691989187598}
+  interactDistance: 5
+--- !u!114 &6755797003541510837
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7277694511423696242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 078dba41b77bc354ab446b90b6910823, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  camPos: {fileID: 1477994691989187598}
+  collisionDetection:
+    serializedVersion: 2
+    m_Bits: 55
+  offset: 3
+  lookSpeed: 6
+--- !u!114 &6421620543174473371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7277694511423696242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d02f5cc62d45514ba0cc1702bfd1e38, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &8097296764137789741
 GameObject:
   m_ObjectHideFlags: 0
