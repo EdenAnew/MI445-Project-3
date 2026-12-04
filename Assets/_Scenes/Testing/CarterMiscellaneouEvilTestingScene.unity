@@ -747,6 +747,7 @@ MonoBehaviour:
   startGame: 0
   gameTimeMinutes: 2
   gameTimeText: {fileID: 0}
+  scoreText: {fileID: 0}
 --- !u!1 &251341178
 GameObject:
   m_ObjectHideFlags: 0
@@ -8252,10 +8253,8 @@ GameObject:
   - component: {fileID: 1796675984}
   - component: {fileID: 1796675983}
   - component: {fileID: 1796675982}
-  - component: {fileID: 1796675981}
-  - component: {fileID: 1796675980}
-  - component: {fileID: 1796675979}
   - component: {fileID: 1796675985}
+  - component: {fileID: 1796675986}
   m_Layer: 0
   m_Name: MyBoomboxTheCube
   m_TagString: Untagged
@@ -8278,52 +8277,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1716168728}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -0.283}
---- !u!114 &1796675979
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1796675977}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5e23cb47846d3c54f9c4a1d147025440, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _crimeInfo:
-    main: 0
-    type: 0
---- !u!114 &1796675980
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1796675977}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1528688e5c89781489e3bbb5cf50b394, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  scoreInfo:
-    points: 10
-    description: Disturbing the Peace
-    crime: 1
---- !u!114 &1796675981
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1796675977}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a0530b039cfc91244b51e3a09fbb1d9a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  potentialSoundClips:
-  - {fileID: 8300000, guid: 74d19ec5791f285498f211b36ff0eac5, type: 3}
-  - {fileID: 8300000, guid: e864d3c499b9f6848a5e4e7086e3b270, type: 3}
 --- !u!65 &1796675982
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8395,102 +8348,48 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1796675977}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!82 &1796675985
-AudioSource:
+--- !u!114 &1796675985
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1796675977}
   m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efca5c89deff12c448a5cac61f5d2b57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canBeKicked: 0
+  canBeDashed: 0
+  canBeHitWithObjects: 0
+--- !u!54 &1796675986
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1796675977}
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
-  m_PlayOnAwake: 1
-  m_Volume: 1
-  m_Pitch: 1
-  Loop: 0
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
     serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
+    m_Bits: 0
+  m_ExcludeLayers:
     serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &1817283670
 GameObject:
   m_ObjectHideFlags: 0
@@ -9178,6 +9077,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 1900303203658269181, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3079959847313645631, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -9217,6 +9120,10 @@ PrefabInstance:
     - target: {fileID: 3079959847313645631, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4411679543815662559, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+      propertyPath: m_TagString
+      value: Kick
       objectReference: {fileID: 0}
     - target: {fileID: 5155898100491129163, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
       propertyPath: m_Interpolate

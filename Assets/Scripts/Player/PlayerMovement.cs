@@ -57,7 +57,7 @@ public class PlayerMovement : MonoBehaviour
     [Tooltip("Time in seconds of airtime required to play landing sound once ground is hit")]
     [SerializeField] private float timeMinForLandingSound = 0.1f;
     
-    bool dashing = false;
+    public bool dashing = false;
     float nextDashTime;
     float dashStartTime;
     private bool jumping = false;
