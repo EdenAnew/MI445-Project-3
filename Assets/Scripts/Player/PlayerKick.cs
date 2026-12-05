@@ -19,7 +19,8 @@ public class PlayerKick : MonoBehaviour
     [SerializeField] float kickCooldown;
     float nextKickTime;
     [Tooltip("This should eventually be replaced by a full animation. For now this is my dev art kick")]
-    [SerializeField] GameObject tempKickGO;
+    [SerializeField] GameObject kickAnimGO;
+    Animator kickAnim;
     bool kickHit;
     float hitWaitTimer = .08f;
 
@@ -28,6 +29,7 @@ public class PlayerKick : MonoBehaviour
         inputMap = new InputMap();
         kickInput = inputMap.Player.Kick;
         kickColl = GetComponent<Collider>();
+        kickAnim = kickAnimGO.GetComponent<Animator>();
     }
 
     private void Start()
@@ -56,15 +58,16 @@ public class PlayerKick : MonoBehaviour
 
     IEnumerator Kicking()
     {
+        nextKickTime = Time.time + kickCooldown;
         kickColl.enabled = true;
-        tempKickGO.SetActive(true);
+        kickAnimGO.SetActive(true);
+        kickAnim.Play("Kick");
         yield return new WaitForSeconds(hitWaitTimer);
         if(kickHit) AkUnitySoundEngine.PostEvent("kickHit", gameObject);
         else AkUnitySoundEngine.PostEvent("kickMiss", gameObject);
         kickColl.enabled = false; //We set the Collider inactive after a short delay but leave the GO active a bit longer. This stops you from walking into something w/ a lingering kick
         yield return new WaitForSeconds(kickDuration);
-        tempKickGO.SetActive(false);
-        nextKickTime = Time.time + kickCooldown;
+        kickAnimGO.SetActive(false);
         kickHit = false;
     }
 
