@@ -70,11 +70,9 @@ public class PlayerKick : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        if (other.TryGetComponent<IKickable>(out IKickable kickable)) kickable.Kicked();
         if (!other.TryGetComponent<Rigidbody>(out Rigidbody rb)) return;
-        if (other.TryGetComponent<BreakableObject>(out BreakableObject breakableObject))
-        {
-            breakableObject.Kick();
-        }
+
         kickHit = true;
         Vector3 dir = (camTransform.forward + kickUpwardForce * Vector3.up).normalized;
         rb.AddForce(dir * kickForce, ForceMode.Impulse);

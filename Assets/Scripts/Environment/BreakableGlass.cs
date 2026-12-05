@@ -1,7 +1,7 @@
 using UnityEngine;
 
 [RequireComponent(typeof(Collider))]
-public class BreakableGlass : MonoBehaviour
+public class BreakableGlass : MonoBehaviour, IKickable
 {
     [SerializeField] private GameObject glass;
     [SerializeField] private GameObject brokenGlass;
@@ -50,5 +50,10 @@ public class BreakableGlass : MonoBehaviour
         glass.SetActive(false);       // also removes the solid collider, so the player can pass
         brokenGlass.SetActive(true);
         breakTrigger.enabled = false; 
+    }
+
+    public void Kicked()
+    {
+        Break();
     }
 }
