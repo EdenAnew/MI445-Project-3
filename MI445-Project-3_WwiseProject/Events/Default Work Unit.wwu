@@ -102,9 +102,47 @@
 							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{2DFDF82C-27A8-4510-9025-2C0A09751361}" ShortID="954458542">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{686AB21B-9AA0-484D-BEE7-027FBED212BE}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="0.5"/>
+															<Property Name="Min" Type="Real64" Value="-0.3"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="EnemyWalk" ID="{3CB6FDA0-1D04-48F8-A925-9C14FAAEB94F}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="enemyAlert" ID="{AAA20E93-A773-47A7-86F1-8E9CA6D39A7E}">
+							<PropertyList>
+								<Property Name="CooldownTime" Type="Real32">
+									<ValueList>
+										<Value>3</Value>
+									</ValueList>
+								</Property>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{51F6537B-82D5-4AEB-9B7E-72FE573E99B9}" ShortID="764498965">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyAlert" ID="{D3A4126D-205B-450A-B403-601C477B9864}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>

@@ -6,8 +6,10 @@
 				<Property Name="AudioFileImporter\x64_FilesToImport" Type="string" Value="AAAAAAAAAAA="/>
 				<Property Name="AudioFilesImporter\DestinationFolder" Type="string" Value="D:\Software\unity\Projects\ScoreAttack\MI445-Project-3\MI445-Project-3_WwiseProject\Originals\SFX\"/>
 				<Property Name="Event Action List\{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{2460AC70-CE8E-4DFE-8F3F-E2730B679CB4}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{83D93BAA-3A90-4882-A3A9-5FADCB20B3E8}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{880A9933-04D5-4A71-8A7F-0240238BCD4E}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{AAA20E93-A773-47A7-86F1-8E9CA6D39A7E}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{AC33F391-17F3-47FF-BB2C-49A80B4E4073}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{DFF1D3DD-03BA-4F51-8F7A-F9F1D6F7152C}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{FCA53D56-B890-4CE8-96E2-6C0D9834DEFC}\x64_Expand States" Type="string" Value=""/>
@@ -34,7 +36,7 @@
 				<Property Name="GenerateSoundBanks\ShowHierarchy" Type="bool" Value="True"/>
 				<Property Name="GenerateSoundBanks\x64_SelectedLanguages" Type="string" Value="BvDMKA=="/>
 				<Property Name="GenerateSoundBanks\x64_SelectedPlatforms" Type="string" Value="E98LvdUXYpxXsgxu"/>
-				<Property Name="GenerateSoundBanks\x64_SelectedSoundBanks" Type="string" Value="rpyUwiS+UEWAx5fjRa7Oig=="/>
+				<Property Name="GenerateSoundBanks\x64_SelectedSoundBanks" Type="string" Value=""/>
 				<Property Name="HardwareController\CurrentSession" Type="string" Value="{00000000-0000-0000-0000-000000000000}"/>
 				<Property Name="MeterView\LastObject1" Type="string" Value="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"/>
 				<Property Name="MeterView\MeterMode1" Type="int32" Value="1"/>
