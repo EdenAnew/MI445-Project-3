@@ -7,6 +7,7 @@
 					<ChildrenList>
 						<SwitchContainer Name="Walking" ID="{507BE989-8209-4EBE-A0CB-CB47D7AF6F66}" ShortID="105049931">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
 										<Value>-3</Value>
@@ -761,9 +762,17 @@
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
+							<PositioningInfo>
+								<Panner Name="" ID="{3B6A052B-E6CD-4519-82A5-201731D95BE0}">
+									<PropertyList>
+										<Property Name="PanZ" Type="Real64" Value="-10.4"/>
+									</PropertyList>
+								</Panner>
+							</PositioningInfo>
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="Jump" ID="{8F2FAC75-CA5F-4D77-A600-69AEF3F41F55}" ShortID="265174165">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
 										<Value>10</Value>
@@ -1007,6 +1016,7 @@
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="Landing" ID="{099A8F5C-98AE-4AF7-9A0A-B49076906305}" ShortID="760969101">
 							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
 										<Value>12</Value>
@@ -1454,6 +1464,343 @@
 								<ActiveSource Name="842511__gulfstreamav__woosh_2" ID="{1B63CB6A-8386-44D5-A75C-AF980EDF6D3D}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Enemy" ID="{C99914FF-AC3C-4EA0-9F8C-5381E2A7A245}" ShortID="181550645">
+					<ChildrenList>
+						<RandomSequenceContainer Name="EnemyWalk" ID="{3CB6FDA0-1D04-48F8-A925-9C14FAAEB94F}" ShortID="1048556511">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="AttenuationDistanceScaling" Type="Real32" Value="0.5"/>
+								<Property Name="GlobalOrPerObject" Type="int16" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<Custom>
+										<Attenuation Name="Attenuation (Custom)" ID="{BBE61B8F-B4B7-485D-A877-D065F9B90757}" ShortID="389409450">
+											<CurveUsageInfoList>
+												<VolumeDryUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
+														<Curve Name="VolumeDry" ID="{60524571-A1FB-4B96-B5A2-8DFC1B3EF142}">
+															<PropertyList>
+																<Property Name="Flags" Type="int32" Value="3"/>
+															</PropertyList>
+															<PointList>
+																<Point>
+																	<XPos>0</XPos>
+																	<YPos>0</YPos>
+																	<Flags>5</Flags>
+																</Point>
+																<Point>
+																	<XPos>20.88489</XPos>
+																	<YPos>-4.90494</YPos>
+																	<Flags>0</Flags>
+																</Point>
+																<Point>
+																	<XPos>45.48578</XPos>
+																	<YPos>-19.18493</YPos>
+																	<Flags>0</Flags>
+																</Point>
+																<Point>
+																	<XPos>53.31961</XPos>
+																	<YPos>-30.38002</YPos>
+																	<Flags>0</Flags>
+																</Point>
+																<Point>
+																	<XPos>57.12786</XPos>
+																	<YPos>-200</YPos>
+																	<Flags>0</Flags>
+																</Point>
+																<Point>
+																	<XPos>73.70085</XPos>
+																	<YPos>-200</YPos>
+																	<Flags>0</Flags>
+																</Point>
+																<Point>
+																	<XPos>100</XPos>
+																	<YPos>-200</YPos>
+																	<Flags>37</Flags>
+																</Point>
+															</PointList>
+														</Curve>
+													</CurveUsageInfo>
+												</VolumeDryUsage>
+												<VolumeWetGameUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseVolumeDry"/>
+												</VolumeWetGameUsage>
+												<VolumeWetUserUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseVolumeDry"/>
+												</VolumeWetUserUsage>
+												<LowPassFilterUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
+												</LowPassFilterUsage>
+												<HighPassFilterUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
+														<Curve Name="HighPassFilter" ID="{AC732772-2F3F-4A75-BB7B-54624EF71011}">
+															<PropertyList>
+																<Property Name="Flags" Type="int32" Value="65537"/>
+															</PropertyList>
+															<PointList>
+																<Point>
+																	<XPos>0</XPos>
+																	<YPos>0</YPos>
+																	<Flags>5</Flags>
+																</Point>
+																<Point>
+																	<XPos>24.99088</XPos>
+																	<YPos>15</YPos>
+																	<Flags>0</Flags>
+																</Point>
+																<Point>
+																	<XPos>100</XPos>
+																	<YPos>100</YPos>
+																	<Flags>37</Flags>
+																</Point>
+															</PointList>
+														</Curve>
+													</CurveUsageInfo>
+												</HighPassFilterUsage>
+												<DualShelfUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
+												</DualShelfUsage>
+												<SpreadUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
+												</SpreadUsage>
+												<FocusUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
+												</FocusUsage>
+												<ObstructionVolumeUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</ObstructionVolumeUsage>
+												<ObstructionLPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</ObstructionLPFUsage>
+												<ObstructionHPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</ObstructionHPFUsage>
+												<ObstructionDSFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</ObstructionDSFUsage>
+												<OcclusionVolumeUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</OcclusionVolumeUsage>
+												<OcclusionLPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</OcclusionLPFUsage>
+												<OcclusionHPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</OcclusionHPFUsage>
+												<OcclusionDSFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</OcclusionDSFUsage>
+												<DiffractionVolumeUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</DiffractionVolumeUsage>
+												<DiffractionLPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</DiffractionLPFUsage>
+												<DiffractionHPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</DiffractionHPFUsage>
+												<DiffractionDSFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</DiffractionDSFUsage>
+												<TransmissionVolumeUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</TransmissionVolumeUsage>
+												<TransmissionLPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</TransmissionLPFUsage>
+												<TransmissionHPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</TransmissionHPFUsage>
+												<TransmissionDSFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</TransmissionDSFUsage>
+											</CurveUsageInfoList>
+										</Attenuation>
+									</Custom>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="EnemyWalk" ID="{1C74B7D9-C35B-4A87-A39C-3C1F58B829DF}" ShortID="1021106136">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{C69375C6-A463-403B-B552-1CCEF351447F}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.09492"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.21485"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>521590__fission9__hiking-boot-footsteps-on-stone.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="71786070"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{C69375C6-A463-403B-B552-1CCEF351447F}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="EnemyWalk_01" ID="{15C34629-30C4-4229-AD54-C17261B8803B}" ShortID="333984196">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{EFC8A879-93B2-4882-9385-C2BBA0684031}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.69783"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.89584"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>521590__fission9__hiking-boot-footsteps-on-stone.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="130614333"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{EFC8A879-93B2-4882-9385-C2BBA0684031}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="EnemyWalk_02" ID="{14F734E3-5C5C-437A-8F91-FB580228D5E3}" ShortID="886295665">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{838B9A87-F1EB-4B3B-909E-B14E8A538F66}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.25642"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.48189"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>521590__fission9__hiking-boot-footsteps-on-stone.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="626104476"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{838B9A87-F1EB-4B3B-909E-B14E8A538F66}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="EnemyWalk_03" ID="{B32540AE-F6A1-4F5F-AA48-C50486F3A47E}" ShortID="861120434">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{6257F86D-1727-4D6C-BEB8-504DA3530517}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.81076"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.08897"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>521590__fission9__hiking-boot-footsteps-on-stone.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="186086859"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{6257F86D-1727-4D6C-BEB8-504DA3530517}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="EnemyWalk_04" ID="{87EA26BD-6746-403C-807B-3C46E9C617EA}" ShortID="655944250">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{30D2EB19-2BBE-464E-A030-7FA44D4BFBA7}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.39677"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.6645"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>521590__fission9__hiking-boot-footsteps-on-stone.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="499186921"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{30D2EB19-2BBE-464E-A030-7FA44D4BFBA7}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="EnemyWalk_05" ID="{0A1A88CA-E293-44AA-AF2D-2F17225EABA1}" ShortID="647949427">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{1ED9FED8-05C5-41DD-A159-2AB82D0A6DBF}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.01649"/>
+												<Property Name="TrimEnd" Type="Real64" Value="3.30533"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>521590__fission9__hiking-boot-footsteps-on-stone.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="146008310"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="521590__fission9__hiking-boot-footsteps-on-stone" ID="{1ED9FED8-05C5-41DD-A159-2AB82D0A6DBF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<PositioningInfo>
+								<Position Name="" ID="{06F843B4-6CCA-4C5F-AA55-3C8FA5BC1EE4}"/>
+							</PositioningInfo>
+						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

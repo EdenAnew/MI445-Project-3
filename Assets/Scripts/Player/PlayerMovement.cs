@@ -189,7 +189,7 @@ public class PlayerMovement : MonoBehaviour
         }
         else if (!wasGrounded && groundSensor.isGrounded) // hitting ground
         {
-            if (timeLastGrounded + timeMinForLandingSound <= Time.fixedTime) AkUnitySoundEngine.PostEvent("Land", groundSensorGO); ;
+            if (timeLastGrounded + timeMinForLandingSound <= Time.fixedTime) AkUnitySoundEngine.PostEvent("Land", groundSensorGO);
             coyoteTimer = coyoteTimeGracePeriod;
             wasGrounded = true;
         }

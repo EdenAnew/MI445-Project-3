@@ -11,6 +11,7 @@
 						<ObjectRef Name="kickHit" ID="{880A9933-04D5-4A71-8A7F-0240238BCD4E}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="walking" ID="{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="jump" ID="{FCA53D56-B890-4CE8-96E2-6C0D9834DEFC}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="enemyWalk" ID="{2460AC70-CE8E-4DFE-8F3F-E2730B679CB4}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>

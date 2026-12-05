@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C2949CAE-BE24-4550-80C7-97E345AECE8A}",
     "Language": "SFX",
-    "Hash": "{142E6CD6-AA53-B244-F5CB-5D41FCBCCE61}",
+    "Hash": "{A6AED19F-846D-9FCE-1AB1-56330A1CDD01}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SoundBank",
     "ShortName": "SoundBank",
     "Path": "SoundBank.bnk",
@@ -22,6 +22,14 @@
       "Location": "Memory",
       "ShortName": "784476__artninja__custom_punch_w_whoosh_and_cracks_01082025.wav",
       "CachePath": "FB/{FB912CCE-06D8-74B7-2DF2-6610A65D0C2F}.wem"
+     },
+     {
+      "Id": "71786070",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "521590__fission9__hiking-boot-footsteps-on-stone.wav",
+      "CachePath": "B7/{B7F515E7-F7FC-ECB4-4630-FF257A670452}.wem"
      },
      {
       "Id": "84450542",
@@ -48,12 +56,28 @@
       "CachePath": "9C/{9C537300-276F-E9E4-EA61-6F23D32CD2DE}.wem"
      },
      {
+      "Id": "130614333",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "521590__fission9__hiking-boot-footsteps-on-stone.wav",
+      "CachePath": "AD/{AD6AE180-D25C-0D61-F4C5-24DB59BB647C}.wem"
+     },
+     {
       "Id": "137762933",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
       "CachePath": "86/{86399CD7-CF67-D353-61C7-ED69A5657FA4}.wem"
+     },
+     {
+      "Id": "146008310",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "521590__fission9__hiking-boot-footsteps-on-stone.wav",
+      "CachePath": "E5/{E54AF3C9-D9B9-FCFC-AD0B-028405B942DB}.wem"
      },
      {
       "Id": "150548437",
@@ -78,6 +102,14 @@
       "Location": "Memory",
       "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
       "CachePath": "51/{51B3F314-2B72-6705-7D16-44241E4B3538}.wem"
+     },
+     {
+      "Id": "186086859",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "521590__fission9__hiking-boot-footsteps-on-stone.wav",
+      "CachePath": "02/{02E15027-32A3-F02B-3AF0-27870F1B7FEB}.wem"
      },
      {
       "Id": "190148489",
@@ -134,6 +166,14 @@
       "Location": "Memory",
       "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
       "CachePath": "2C/{2C88A8F0-57CB-F6D2-5E7F-FB8CC2732327}.wem"
+     },
+     {
+      "Id": "499186921",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "521590__fission9__hiking-boot-footsteps-on-stone.wav",
+      "CachePath": "D5/{D58DB4F7-86D1-D0D0-6C19-776FF8A75040}.wem"
      },
      {
       "Id": "519934224",
@@ -198,6 +238,14 @@
       "Location": "Memory",
       "ShortName": "431541__steelmanure__sticky-footsteps-door-opening-with-beeping-sound.wav",
       "CachePath": "D9/{D98200E3-4A65-D467-299A-DDB709880070}.wem"
+     },
+     {
+      "Id": "626104476",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "521590__fission9__hiking-boot-footsteps-on-stone.wav",
+      "CachePath": "55/{55C2FC56-7828-C048-5933-3CFC9D3C1DE7}.wem"
      },
      {
       "Id": "641251755",
@@ -401,6 +449,36 @@
       ]
      },
      {
+      "Id": "1103958200",
+      "Name": "enemyWalk",
+      "ObjectPath": "\\Events\\Default Work Unit\\Enemy\\enemyWalk",
+      "GUID": "{2460AC70-CE8E-4DFE-8F3F-E2730B679CB4}",
+      "MaxAttenuation": "50",
+      "DurationType": "OneShot",
+      "DurationMin": "0.11993",
+      "DurationMax": "0.28884",
+      "MediaRefs": [
+       {
+        "Id": "71786070"
+       },
+       {
+        "Id": "130614333"
+       },
+       {
+        "Id": "146008310"
+       },
+       {
+        "Id": "186086859"
+       },
+       {
+        "Id": "499186921"
+       },
+       {
+        "Id": "626104476"
+       }
+      ]
+     },
+     {
       "Id": "3833651337",
       "Name": "jump",
       "ObjectPath": "\\Events\\Default Work Unit\\Player\\jump",
@@ -591,6 +669,6 @@
     ]
    }
   ],
-  "FileHash": "{32EAAA4E-38F8-E3B3-A5FC-025A2A606B21}"
+  "FileHash": "{73E0DBDF-FCE8-2FD6-DB13-E4171D930849}"
  }
 }

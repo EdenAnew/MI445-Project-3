@@ -81,6 +81,7 @@ public class Enemy : MonoBehaviour
                 wanderPosition = GetWanderPosition();
             NavigateToNonTarget(wanderPosition);
         }
+        AkUnitySoundEngine.PostEvent("enemyWalk", gameObject);
     }
 
     /// <summary>
