@@ -148,6 +148,29 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="enemyDeaggro" ID="{6352BCF7-E854-4EB2-A266-B6A6EF6A2E8C}">
+							<PropertyList>
+								<Property Name="CooldownTime" Type="Real32">
+									<ValueList>
+										<Value>5</Value>
+									</ValueList>
+								</Property>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{3061DABB-428E-47C1-8E97-E8DFE402CA74}" ShortID="363015211">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyDeaggro" ID="{674C4A0B-8399-448E-A2B4-91E7FEFE13AA}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
