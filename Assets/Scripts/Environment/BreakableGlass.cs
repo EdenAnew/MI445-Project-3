@@ -49,6 +49,6 @@ public class BreakableGlass : MonoBehaviour
 
         glass.SetActive(false);       // also removes the solid collider, so the player can pass
         brokenGlass.SetActive(true);
-        breakTrigger.enabled = false; // done with it
+        breakTrigger.enabled = false; 
     }
 }

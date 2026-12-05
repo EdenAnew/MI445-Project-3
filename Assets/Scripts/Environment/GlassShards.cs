@@ -5,11 +5,8 @@ using UnityEngine;
 public class GlassShards : MonoBehaviour
 {
     [Header("Physics")]
-    [Tooltip("Keep this LOW compared to your throwables. A 1 kg object vs 0.1 kg shards plows straight through.")]
-    [SerializeField] private float shardMass = 0.1f;
-
-    [Tooltip("Caps how hard physics shoves shards apart if something is already inside them when the glass breaks.")]
-    [SerializeField] private float maxDepenetrationVelocity = 3f;
+     private float shardMass = 0.1f;
+    private float maxDepenetrationVelocity = 3f;
 
     [Header("Hanging")]
     [Tooltip("Heavy damping while hanging so tiny contact jitter dies out instead of drifting.")]
@@ -41,6 +38,7 @@ public class GlassShards : MonoBehaviour
         rb.maxDepenetrationVelocity = maxDepenetrationVelocity;
         rb.interpolation = RigidbodyInterpolation.Interpolate;
         rb.collisionDetectionMode = CollisionDetectionMode.Continuous;
+        //was having issues with just the kinematic, so added drag + angular as well as sleep()
 
         rb.drag = hangingDamping;
         rb.angularDrag = hangingDamping;
@@ -58,6 +56,7 @@ public class GlassShards : MonoBehaviour
 
     void OnCollisionEnter(Collision collision)
     {
+        //if its hit by the player, throwable or another shard, then itll break.
         if (Released) return;
 
         GameObject other = collision.gameObject;
