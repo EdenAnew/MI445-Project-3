@@ -6,6 +6,13 @@
 				<Folder Name="Player" ID="{C077CFD9-E269-4055-8CFE-269EF8390499}" ShortID="605433819">
 					<ChildrenList>
 						<Event Name="walking" ID="{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ChildrenList>
 								<Action Name="" ID="{54BB7585-5797-465B-8FF4-4356D1ACD9CE}" ShortID="409162149">
 									<ReferenceList>
@@ -66,6 +73,38 @@
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="KickMiss" ID="{36D93E70-EBC8-4F57-BA77-31440FB3B8F5}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Enemy" ID="{35ACF0CE-267D-444D-8811-13BAE6280977}" ShortID="346281529">
+					<ChildrenList>
+						<Event Name="enemyWalk" ID="{2460AC70-CE8E-4DFE-8F3F-E2730B679CB4}">
+							<PropertyList>
+								<Property Name="CooldownTime" Type="Real32">
+									<ValueList>
+										<Value>0.8</Value>
+									</ValueList>
+								</Property>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{2DFDF82C-27A8-4510-9025-2C0A09751361}" ShortID="954458542">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyWalk" ID="{3CB6FDA0-1D04-48F8-A925-9C14FAAEB94F}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
