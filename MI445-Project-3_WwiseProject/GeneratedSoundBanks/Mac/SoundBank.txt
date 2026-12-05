@@ -3,7 +3,9 @@ Event	ID	Name			Wwise Object Path	Notes
 	674522502	Land			\Default Work Unit\Player\Land	
 	1103958200	enemyWalk			\Default Work Unit\Enemy\enemyWalk	
 	1140079467	kickMiss			\Default Work Unit\Player\kickMiss	
+	1569818952	enemyDeaggro			\Default Work Unit\Enemy\enemyDeaggro	
 	1942692385	dash			\Default Work Unit\Player\dash	
+	3608677771	enemyAlert			\Default Work Unit\Enemy\enemyAlert	
 	3833651337	jump			\Default Work Unit\Player\jump	
 	3946660102	kickHit			\Default Work Unit\Player\kickHit	
 
@@ -15,37 +17,51 @@ Switch	ID	Name	Switch Group			Notes
 	3553349781	Inside	Environment			
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	6339120	AlertBarks_01	.cache\2A\{2A9EAD24-5994-0BFA-8898-A40DFF0722C3}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_01		82732
 	42197428	Kick	.cache\FB\{FB912CCE-06D8-74B7-2DF2-6610A65D0C2F}.wem		\Containers\Default Work Unit\Player\KickHit\Kick		109876
 	71786070	EnemyWalk	.cache\B7\{B7F515E7-F7FC-ECB4-4630-FF257A670452}.wem		\Containers\Default Work Unit\Enemy\EnemyWalk\EnemyWalk		11610
 	84450542	Kick_05	.cache\08\{0828D7A0-8F92-966C-9D23-43058A88A82C}.wem		\Containers\Default Work Unit\Player\KickHit\Kick_05		114912
 	86750728	Jump_03	.cache\9A\{9AF08BB5-23ED-5FC8-A409-D50576D736B5}.wem		\Containers\Default Work Unit\Player\Jump\Jump_03		88356
 	104460252	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon	.cache\9C\{9C537300-276F-E9E4-EA61-6F23D32CD2DE}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon		13928
+	107007051	DeAggroBarks_01	.cache\F3\{F330069D-0825-61D3-4042-CB7F351B30EF}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_01		93504
 	130614333	EnemyWalk_01	.cache\AD\{AD6AE180-D25C-0D61-F4C5-24DB59BB647C}.wem		\Containers\Default Work Unit\Enemy\EnemyWalk\EnemyWalk_01		19104
 	137762933	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_08	.cache\86\{86399CD7-CF67-D353-61C7-ED69A5657FA4}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_08		14130
 	146008310	EnemyWalk_05	.cache\E5\{E54AF3C9-D9B9-FCFC-AD0B-028405B942DB}.wem		\Containers\Default Work Unit\Enemy\EnemyWalk\EnemyWalk_05		27824
 	150548437	Jump_02	.cache\E1\{E12AAA20-74A6-0DBD-058D-E783AA893A19}.wem		\Containers\Default Work Unit\Player\Jump\Jump_02		83840
 	153866859	Walk	.cache\C6\{C6723937-2EAA-6634-00F0-AF9203EB53C3}.wem		\Containers\Default Work Unit\Player\Walking\WalkInside\Walk		40648
 	180943307	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_05	.cache\51\{51B3F314-2B72-6705-7D16-44241E4B3538}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_05		13520
+	181365807	AlertBarks_05	.cache\22\{2231FD4E-3CC0-9DB2-B9E3-EDD1BA6A72BC}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_05		230872
 	186086859	EnemyWalk_03	.cache\02\{02E15027-32A3-F02B-3AF0-27870F1B7FEB}.wem		\Containers\Default Work Unit\Enemy\EnemyWalk\EnemyWalk_03		26806
 	190148489	Walk_03	.cache\24\{2479206F-F9C2-19BA-3EFD-932941C9F3E7}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk_03		27690
 	235449258	Jump	.cache\87\{8744E40C-1B50-64A6-7F80-7635E6FE1FE1}.wem		\Containers\Default Work Unit\Player\Jump\Jump		81556
 	236179267	KickMiss	.cache\F5\{F5C7DE0A-B0B1-7E42-9FDE-E858E846BF9D}.wem		\Containers\Default Work Unit\Player\KickMiss		103536
+	267301773	DeAggroBarks_08	.cache\15\{15761422-2A94-A8EB-E1B1-3BFF19D1274F}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_08		140284
+	283010966	DeAggroBarks_02	.cache\64\{6461CDD9-41BE-E789-3BC5-BB3FD0A27F43}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_02		81792
+	311369634	AlertBarks_02	.cache\A1\{A1A6FDFD-1EFB-041A-1238-223E02661937}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_02		159648
 	361501574	Walk	.cache\93\{93FB86E2-8FB7-3CCA-22FB-F44D15D35A8D}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk		30244
 	390579919	Kick_02	.cache\EC\{ECF308A1-822B-4B3D-89A7-AED8EB8727A5}.wem		\Containers\Default Work Unit\Player\KickHit\Kick_02		103092
 	419450291	Jump_06	.cache\35\{35E12EE8-DFC0-7D7A-E295-308D7C4FE68C}.wem		\Containers\Default Work Unit\Player\Jump\Jump_06		88360
+	435867842	AlertBarks	.cache\E3\{E322333B-3CC1-BCD4-318B-3DCC41FE29B0}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks		85580
+	437842952	DeAggroBarks	.cache\EC\{EC0A2449-D651-3283-22BD-A085B49060C9}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks		86528
 	477175188	Landing_05	.cache\2C\{2C88A8F0-57CB-F6D2-5E7F-FB8CC2732327}.wem		\Containers\Default Work Unit\Player\Landing\Landing_05		72504
 	499186921	EnemyWalk_04	.cache\D5\{D58DB4F7-86D1-D0D0-6C19-776FF8A75040}.wem		\Containers\Default Work Unit\Enemy\EnemyWalk\EnemyWalk_04		25798
 	519934224	Walk_02	.cache\4C\{4C3EE219-E4FE-F470-EC63-E6C1D1EF93FE}.wem		\Containers\Default Work Unit\Player\Walking\WalkInside\Walk_02		41432
+	525482275	AlertBarks_09	.cache\57\{572AC4F9-819E-5229-70E5-225315ED192C}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_09		99804
 	533750902	Jump_04	.cache\2E\{2E06E249-771C-CEA2-5F76-CA021BB49098}.wem		\Containers\Default Work Unit\Player\Jump\Jump_04		110984
 	534633953	Walk_01	.cache\98\{983C4243-5336-7188-8659-09646A42E100}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk_01		24546
 	535312636	Walk_03	.cache\30\{30423B41-6D91-64B1-D2E9-3EA2FDEA3CEE}.wem		\Containers\Default Work Unit\Player\Walking\WalkInside\Walk_03		42352
+	554051928	AlertBarks_03	.cache\6B\{6B571A71-66E7-78B0-52CE-A323E3525FF9}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_03		122616
 	562399262	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_10	.cache\EF\{EFB8666F-4F1E-9842-DDD3-5AC48E63AFCE}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_10		19218
 	569461450	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_01	.cache\49\{49451BBB-C2F0-14B1-061A-977625D88925}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_01		12706
+	577772641	DeAggroBarks_06	.cache\56\{56AEE50A-C322-A882-0662-7097144CA321}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_06		229052
 	619375069	Landing_02	.cache\F2\{F2F3F5B6-3BDF-7FFB-FFB7-E81D48CA3E12}.wem		\Containers\Default Work Unit\Player\Landing\Landing_02		86088
 	624638687	Jump_05	.cache\D9\{D98200E3-4A65-D467-299A-DDB709880070}.wem		\Containers\Default Work Unit\Player\Jump\Jump_05		65760
 	626104476	EnemyWalk_02	.cache\55\{55C2FC56-7828-C048-5933-3CFC9D3C1DE7}.wem		\Containers\Default Work Unit\Enemy\EnemyWalk\EnemyWalk_02		21742
 	641251755	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_09	.cache\0D\{0DCE1FC1-8A81-FB0A-8C99-95ED1B3663B5}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_09		13724
+	674368822	AlertBarks_06	.cache\0A\{0A6D81C6-C4F9-220E-6A78-B66B4D20B4F4}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_06		262204
 	687024915	Walk_06	.cache\58\{58294CAF-A0A4-4D3A-855B-767102154F31}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk_06		28016
+	705228558	AlertBarks_04	.cache\33\{3311A569-8628-836B-AFD1-793EA2A106B0}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_04		179588
+	717325385	DeAggroBarks_03	.cache\2B\{2B397B67-B383-8A56-3C95-C10C04619788}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_03		177568
 	732523395	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_06	.cache\19\{19328F48-D7E5-54CB-41B3-D4049910954B}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_06		13724
 	750266820	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_11	.cache\C4\{C4ACFC52-DF45-9845-8510-CA5AD84117E7}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_11		14130
 	750706449	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_07	.cache\38\{387D2BF2-4504-13B8-444B-B7BB0A93C279}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_07		14130
@@ -54,13 +70,18 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	874721959	Walk_01	.cache\49\{499AE9D7-893C-24E8-9C16-21CC199D2ABB}.wem		\Containers\Default Work Unit\Player\Walking\WalkInside\Walk_01		37492
 	877282852	Landing_03	.cache\0B\{0B35C853-0F69-DF89-530D-4C8195457C47}.wem		\Containers\Default Work Unit\Player\Landing\Landing_03		74780
 	877661791	Landing_04	.cache\DB\{DBBDECEE-6531-FE59-A7BC-075BE48AAFF7}.wem		\Containers\Default Work Unit\Player\Landing\Landing_04		77044
+	887703046	AlertBarks_08	.cache\4C\{4C453587-D5FC-874B-6293-77815D8AA580}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_08		51392
 	893755982	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_02	.cache\43\{437CFA30-A36B-56DF-88AE-9193419D7D51}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_02		12706
 	898099279	Kick_01	.cache\15\{15F962DC-0629-1DB3-76DA-3B4180DF30F6}.wem		\Containers\Default Work Unit\Player\KickHit\Kick_01		141980
 	931847516	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_04	.cache\0B\{0B1B1519-41B9-99C5-C854-350968832305}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_04		15148
+	939448901	AlertBarks_07	.cache\C2\{C2870A9C-82EC-1D83-5656-FC3F7F9152FB}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_07		94124
 	965963504	Jump_01	.cache\FD\{FD2EDE51-64B6-988F-D4D7-F0F1B4455134}.wem		\Containers\Default Work Unit\Player\Jump\Jump_01		106448
 	996902430	Landing_01	.cache\19\{19845F3E-33ED-7197-2914-19E60B57BC0D}.wem		\Containers\Default Work Unit\Player\Landing\Landing_01		74772
 	1021791126	Kick_04	.cache\0F\{0FE5C637-3932-3FE9-7FBA-F2506A21D2CF}.wem		\Containers\Default Work Unit\Player\KickHit\Kick_04		155488
 	1025557079	Landing	.cache\E7\{E7B8260D-F1BC-65DB-4729-D1D93E7A3A3D}.wem		\Containers\Default Work Unit\Player\Landing\Landing		70248
+	1033267073	DeAggroBarks_05	.cache\4E\{4ED2F54C-CB0E-282D-5C1F-A06B6398E81A}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_05		102884
 	1033294697	Walk_02	.cache\34\{3453B9D5-9679-C9F2-ECBE-5B9D79692746}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk_02		29182
 	1045842298	Walk_05	.cache\B8\{B808192B-A0E8-55AA-F2CD-0B87B2ACAFF1}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk_05		26368
+	1066877264	DeAggroBarks_07	.cache\14\{144F51AF-F5CB-5F1D-414C-AA07C0079EE9}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_07		165984
+	1073064496	DeAggroBarks_04	.cache\01\{01FE1EFB-A297-6E91-C79C-BB83C0949F6A}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_04		116908
 

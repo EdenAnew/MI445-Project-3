@@ -100,6 +100,7 @@ public class Enemy : MonoBehaviour
             {
                 wanderPosition = Vector3.zero;
                 continueTracking = true;
+                AkUnitySoundEngine.PostEvent("enemyAlert", gameObject);
                 return true;
             }
         }
@@ -209,6 +210,7 @@ public class Enemy : MonoBehaviour
         yield return new WaitForSeconds(continueTrackingTime);
         continueTracking = false;
         trackingStarted = false;
+        AkUnitySoundEngine.PostEvent("enemyDeaggro", gameObject);
         lastKnownPosition = target.transform.position;
     }
 
@@ -224,6 +226,8 @@ public class Enemy : MonoBehaviour
     public void GainPlayerAwareness()
     {
         knowsWhereThePlayerIsForever = true;
+        AkUnitySoundEngine.PostEvent("enemyAlert", gameObject);
+
     }
 
     private void OnEnable()
