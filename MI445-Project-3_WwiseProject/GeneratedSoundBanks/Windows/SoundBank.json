@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C2949CAE-BE24-4550-80C7-97E345AECE8A}",
     "Language": "SFX",
-    "Hash": "{F49B037C-0C64-4A98-84E7-0ACC91C2891F}",
+    "Hash": "{48822137-57E1-648C-F37D-75002AB2D2EE}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SoundBank",
     "ShortName": "SoundBank",
     "Path": "SoundBank.bnk",
@@ -22,6 +22,14 @@
       "Location": "Memory",
       "ShortName": "AlertBarks.wav",
       "CachePath": "2A/{2A9EAD24-5994-0BFA-8898-A40DFF0722C3}.wem"
+     },
+     {
+      "Id": "30533545",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "DeAggroBarks.wav",
+      "CachePath": "87/{8744A1BF-B9C0-0614-9AB9-65881BB292B0}.wem"
      },
      {
       "Id": "42197428",
@@ -62,14 +70,6 @@
       "Location": "Memory",
       "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
       "CachePath": "9C/{9C537300-276F-E9E4-EA61-6F23D32CD2DE}.wem"
-     },
-     {
-      "Id": "107007051",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "DeAggroBarks.wav",
-      "CachePath": "F3/{F330069D-0825-61D3-4042-CB7F351B30EF}.wem"
      },
      {
       "Id": "130614333",
@@ -160,22 +160,6 @@
       "CachePath": "F5/{F5C7DE0A-B0B1-7E42-9FDE-E858E846BF9D}.wem"
      },
      {
-      "Id": "267301773",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "DeAggroBarks.wav",
-      "CachePath": "15/{15761422-2A94-A8EB-E1B1-3BFF19D1274F}.wem"
-     },
-     {
-      "Id": "283010966",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "DeAggroBarks.wav",
-      "CachePath": "64/{6461CDD9-41BE-E789-3BC5-BB3FD0A27F43}.wem"
-     },
-     {
       "Id": "311369634",
       "Language": "SFX",
       "Streaming": "false",
@@ -192,12 +176,28 @@
       "CachePath": "93/{93FB86E2-8FB7-3CCA-22FB-F44D15D35A8D}.wem"
      },
      {
+      "Id": "377216009",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "DeAggroBarks.wav",
+      "CachePath": "57/{57E95E33-D4BB-6634-1DBC-DD847F7C1676}.wem"
+     },
+     {
       "Id": "390579919",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "784476__artninja__custom_punch_w_whoosh_and_cracks_01082025.wav",
       "CachePath": "EC/{ECF308A1-822B-4B3D-89A7-AED8EB8727A5}.wem"
+     },
+     {
+      "Id": "398330491",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "DeAggroBarks.wav",
+      "CachePath": "71/{7167144C-0FE2-BEC7-E199-E2122E1E3829}.wem"
      },
      {
       "Id": "419450291",
@@ -216,12 +216,12 @@
       "CachePath": "E3/{E322333B-3CC1-BCD4-318B-3DCC41FE29B0}.wem"
      },
      {
-      "Id": "437842952",
+      "Id": "462052388",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "DeAggroBarks.wav",
-      "CachePath": "EC/{EC0A2449-D651-3283-22BD-A085B49060C9}.wem"
+      "CachePath": "8C/{8CC8AC94-E6C7-538A-6C34-31D69D8F80B2}.wem"
      },
      {
       "Id": "477175188",
@@ -296,6 +296,14 @@
       "CachePath": "EF/{EFB8666F-4F1E-9842-DDD3-5AC48E63AFCE}.wem"
      },
      {
+      "Id": "566606405",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "DeAggroBarks.wav",
+      "CachePath": "A9/{A9519AA4-CE4E-0539-9DDF-606C562BB132}.wem"
+     },
+     {
       "Id": "569461450",
       "Language": "SFX",
       "Streaming": "false",
@@ -304,12 +312,12 @@
       "CachePath": "49/{49451BBB-C2F0-14B1-061A-977625D88925}.wem"
      },
      {
-      "Id": "577772641",
+      "Id": "578236628",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "DeAggroBarks.wav",
-      "CachePath": "56/{56AEE50A-C322-A882-0662-7097144CA321}.wem"
+      "CachePath": "AE/{AEFA6575-199C-118E-D5AC-17578F9BDCC5}.wem"
      },
      {
       "Id": "619375069",
@@ -368,14 +376,6 @@
       "CachePath": "33/{3311A569-8628-836B-AFD1-793EA2A106B0}.wem"
      },
      {
-      "Id": "717325385",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "DeAggroBarks.wav",
-      "CachePath": "2B/{2B397B67-B383-8A56-3C95-C10C04619788}.wem"
-     },
-     {
       "Id": "732523395",
       "Language": "SFX",
       "Streaming": "false",
@@ -400,6 +400,14 @@
       "CachePath": "38/{387D2BF2-4504-13B8-444B-B7BB0A93C279}.wem"
      },
      {
+      "Id": "801421337",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "DeAggroBarks.wav",
+      "CachePath": "D1/{D16CD07F-5DE2-7DE0-D03F-9B55117E0162}.wem"
+     },
+     {
       "Id": "828224257",
       "Language": "SFX",
       "Streaming": "false",
@@ -414,6 +422,14 @@
       "Location": "Memory",
       "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
       "CachePath": "C2/{C24B9CDA-50F2-F70B-C87A-7C3BF4850100}.wem"
+     },
+     {
+      "Id": "866759915",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "DeAggroBarks.wav",
+      "CachePath": "EE/{EED4A25D-A64E-C543-AA67-2194C2534392}.wem"
      },
      {
       "Id": "874721959",
@@ -512,14 +528,6 @@
       "CachePath": "E7/{E7B8260D-F1BC-65DB-4729-D1D93E7A3A3D}.wem"
      },
      {
-      "Id": "1033267073",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "DeAggroBarks.wav",
-      "CachePath": "4E/{4ED2F54C-CB0E-282D-5C1F-A06B6398E81A}.wem"
-     },
-     {
       "Id": "1033294697",
       "Language": "SFX",
       "Streaming": "false",
@@ -534,22 +542,6 @@
       "Location": "Memory",
       "ShortName": "54779__bevangoldswain__running-hard-surface.wav",
       "CachePath": "B8/{B808192B-A0E8-55AA-F2CD-0B87B2ACAFF1}.wem"
-     },
-     {
-      "Id": "1066877264",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "DeAggroBarks.wav",
-      "CachePath": "14/{144F51AF-F5CB-5F1D-414C-AA07C0079EE9}.wem"
-     },
-     {
-      "Id": "1073064496",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "DeAggroBarks.wav",
-      "CachePath": "01/{01FE1EFB-A297-6E91-C79C-BB83C0949F6A}.wem"
      }
     ],
     "Events": [
@@ -605,7 +597,6 @@
       "Name": "enemyAlert",
       "ObjectPath": "\\Events\\Default Work Unit\\Enemy\\enemyAlert",
       "GUID": "{AAA20E93-A773-47A7-86F1-8E9CA6D39A7E}",
-      "MaxAttenuation": "100",
       "DurationType": "OneShot",
       "DurationMin": "0.29079",
       "DurationMax": "1.48589",
@@ -646,38 +637,34 @@
       "Id": "1569818952",
       "Name": "enemyDeaggro",
       "ObjectPath": "\\Events\\Default Work Unit\\Enemy\\enemyDeaggro",
-      "GUID": "{7BD55607-C366-4151-90D6-74CFAB5BDC9F}",
-      "MaxAttenuation": "100",
+      "GUID": "{6352BCF7-E854-4EB2-A266-B6A6EF6A2E8C}",
       "DurationType": "OneShot",
-      "DurationMin": "0.46311",
-      "DurationMax": "1.29795",
+      "DurationMin": "0.27817",
+      "DurationMax": "1.29809",
       "MediaRefs": [
        {
-        "Id": "107007051"
+        "Id": "30533545"
        },
        {
-        "Id": "267301773"
+        "Id": "377216009"
        },
        {
-        "Id": "283010966"
+        "Id": "398330491"
        },
        {
-        "Id": "437842952"
+        "Id": "462052388"
        },
        {
-        "Id": "577772641"
+        "Id": "566606405"
        },
        {
-        "Id": "717325385"
+        "Id": "578236628"
        },
        {
-        "Id": "1033267073"
+        "Id": "801421337"
        },
        {
-        "Id": "1066877264"
-       },
-       {
-        "Id": "1073064496"
+        "Id": "866759915"
        }
       ]
      },
@@ -902,6 +889,6 @@
     ]
    }
   ],
-  "FileHash": "{1B8346AA-EB73-0C10-67D1-85CF7A0354C4}"
+  "FileHash": "{72BC86E5-878F-CABD-C0EF-B24E5AC4D1A5}"
  }
 }

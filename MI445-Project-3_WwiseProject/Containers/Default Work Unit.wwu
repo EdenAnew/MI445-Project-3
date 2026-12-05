@@ -2086,6 +2086,234 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="EnemyDeaggro" ID="{674C4A0B-8399-448E-A2B4-91E7FEFE13AA}" ShortID="791629143">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="DeAggroBarks" ID="{FC79D04B-A624-4D5E-84E6-2C8A440ED105}" ShortID="624556754">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DeAggroBarks" ID="{58A26979-1D9D-4984-8798-7049E74AD7E3}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.84184"/>
+												<Property Name="TrimEnd" Type="Real64" Value="4.35782"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>DeAggroBarks.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="566606405"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DeAggroBarks" ID="{58A26979-1D9D-4984-8798-7049E74AD7E3}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="DeAggroBarks_01" ID="{DFBB8A68-5800-4898-B4BE-FF40A016E395}" ShortID="635037647">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DeAggroBarks" ID="{EB44B472-6C1F-4DB2-9692-CFAC595950CC}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="5.49766"/>
+												<Property Name="TrimEnd" Type="Real64" Value="5.77583"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>DeAggroBarks.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="398330491"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DeAggroBarks" ID="{EB44B472-6C1F-4DB2-9692-CFAC595950CC}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="DeAggroBarks_02" ID="{4F00E5B8-4860-419A-8167-9933131CA61D}" ShortID="639731438">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DeAggroBarks" ID="{A0F3E451-1C85-4F75-80EA-416ADDF5B0AE}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="7.21974"/>
+												<Property Name="TrimEnd" Type="Real64" Value="8.2133"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>DeAggroBarks.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="866759915"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DeAggroBarks" ID="{A0F3E451-1C85-4F75-80EA-416ADDF5B0AE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="DeAggroBarks_03" ID="{9A2449D1-0722-4A9E-9DEC-75DCEC2C302A}" ShortID="1025352490">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DeAggroBarks" ID="{0C070DFD-5043-4F6F-8D3C-49FB70C3DF3F}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="9.35248"/>
+												<Property Name="TrimEnd" Type="Real64" Value="10.05474"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>DeAggroBarks.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="462052388"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DeAggroBarks" ID="{0C070DFD-5043-4F6F-8D3C-49FB70C3DF3F}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="DeAggroBarks_04" ID="{94EAB137-0A76-4131-99FF-6FBF01DD94D1}" ShortID="623646675">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DeAggroBarks" ID="{081CB78E-005D-47C5-AB4C-E73F55AA041C}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="11.5515"/>
+												<Property Name="TrimEnd" Type="Real64" Value="12.14767"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>DeAggroBarks.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="578236628"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DeAggroBarks" ID="{081CB78E-005D-47C5-AB4C-E73F55AA041C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="DeAggroBarks_05" ID="{332E53F6-F6C7-43BF-9ACC-2BB0EF456947}" ShortID="440137935">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DeAggroBarks" ID="{9E6E48BC-64EE-4CE5-83EC-22DD8D050713}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="13.48555"/>
+												<Property Name="TrimEnd" Type="Real64" Value="14.78364"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>DeAggroBarks.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="377216009"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DeAggroBarks" ID="{9E6E48BC-64EE-4CE5-83EC-22DD8D050713}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="DeAggroBarks_06" ID="{277B1C6E-D10A-499D-8E33-D3FEB64FD12C}" ShortID="475416235">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DeAggroBarks" ID="{7B0580DE-6B3C-4B1D-A714-073F58089825}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="16.28053"/>
+												<Property Name="TrimEnd" Type="Real64" Value="17.2342"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>DeAggroBarks.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="801421337"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DeAggroBarks" ID="{7B0580DE-6B3C-4B1D-A714-073F58089825}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="DeAggroBarks_07" ID="{A0E28AEC-782D-4EF4-B0B9-FF12EB68642F}" ShortID="423165976">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="DeAggroBarks" ID="{6D44CAA3-8B8C-48B0-A1E6-4CFDF7EF1CE0}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="18.33392"/>
+												<Property Name="TrimEnd" Type="Real64" Value="19.14175"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>DeAggroBarks.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="30533545"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="DeAggroBarks" ID="{6D44CAA3-8B8C-48B0-A1E6-4CFDF7EF1CE0}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
