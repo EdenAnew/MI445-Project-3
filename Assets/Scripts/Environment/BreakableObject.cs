@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Events;
 
-public class BreakableObject : MonoBehaviour
+public class BreakableObject : MonoBehaviour, IKickable
 {
     [Header("Break Conditions")]
     [SerializeField] private bool canBeKicked = true;
@@ -33,17 +33,6 @@ public class BreakableObject : MonoBehaviour
         }
     }
 
-    /// <summary>
-    /// Called by PlayerKick, works that whenever the ontrigger is hit, it gets called here
-    /// </summary>
-    public bool Kick()
-    {
-        if (isBroken || !canBeKicked) return false;
-
-        Break();
-        return true;
-    }
-
     private bool WasDashedInto(Collision collision)
     {
         
@@ -69,5 +58,11 @@ public class BreakableObject : MonoBehaviour
         isBroken = true;
         onBreak?.Invoke();
         Destroy(gameObject);
+    }
+
+    public void Kicked()
+    {
+        if (isBroken || !canBeKicked) return;
+        Break();
     }
 }
