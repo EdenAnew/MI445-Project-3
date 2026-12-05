@@ -73,7 +73,7 @@ public class PlayerKick : MonoBehaviour
         if (!other.TryGetComponent<Rigidbody>(out Rigidbody rb)) return;
         if (other.TryGetComponent<BreakableObject>(out BreakableObject breakableObject))
         {
-            breakableObject.Kicked();
+            breakableObject.Kick();
         }
         kickHit = true;
         Vector3 dir = (camTransform.forward + kickUpwardForce * Vector3.up).normalized;
