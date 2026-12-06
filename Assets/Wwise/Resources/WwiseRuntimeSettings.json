@@ -25,7 +25,7 @@
           "DisplayName": "Load Banks Asynchronously",
           "Visibility": "Advanced",
           "Type": "Boolean",
-          "DefaultValue": false
+          "DefaultValue": true
         },
         {
           "Name": "SoundBanksBasePath",
