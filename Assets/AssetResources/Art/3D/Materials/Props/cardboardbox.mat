@@ -11,7 +11,8 @@ Material:
   m_Shader: {fileID: -6465566751694194690, guid: 4de492641f5942e4e88a68613d890ce7, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
+  m_ValidKeywords:
+  - _USE_SCREEN_SPACE
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
@@ -35,13 +36,13 @@ Material:
     m_Floats:
     - _BUILTIN_QueueControl: 0
     - _BUILTIN_QueueOffset: 0
-    - _Circle_Density: 9.34
-    - _Falloff_Threshold: 2.5
-    - _Lit_Threshold: 1.75
+    - _Circle_Density: 103.8
+    - _Falloff_Threshold: 0.7
+    - _Lit_Threshold: 2.1
     - _Rotation: 1.25
-    - _Shading_Multiplier: 1
-    - _Softness: 0.02
-    - _USE_SCREEN_SPACE: 0
+    - _Shading_Multiplier: 0.15
+    - _Softness: -3.94
+    - _USE_SCREEN_SPACE: 1
     m_Colors:
     - _Base_Color: {r: 1, g: 1, b: 1, a: 0}
   m_BuildTextureStacks: []

@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3781991303299625164}
   - component: {fileID: 1734041990600120236}
   - component: {fileID: 2113921013656418432}
+  - component: {fileID: 1068895654011430139}
   m_Layer: 0
   m_Name: banana
   m_TagString: Untagged
@@ -26,13 +27,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8926831653108106739}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.51810527, y: 0, z: -0, w: 0.8553169}
+  m_LocalRotation: {x: 0.5181017, y: 0, z: 0, w: 0.855319}
   m_LocalPosition: {x: -6.4079704, y: 0.3582746, z: -0.034305334}
-  m_LocalScale: {x: 1, y: 0.9999998, z: 0.9999998}
+  m_LocalScale: {x: 0.59783, y: 0.5978299, z: 0.5978299}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 62.41, y: 0, z: 0}
 --- !u!33 &1734041990600120236
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -83,3 +84,25 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &1068895654011430139
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8926831653108106739}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6239881831769578202, guid: 720d4c21564fe9647bbdd7062e0d73dd, type: 3}
