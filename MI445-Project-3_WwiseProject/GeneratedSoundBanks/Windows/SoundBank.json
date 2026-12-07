@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C2949CAE-BE24-4550-80C7-97E345AECE8A}",
     "Language": "SFX",
-    "Hash": "{48822137-57E1-648C-F37D-75002AB2D2EE}",
+    "Hash": "{3A91DD11-7230-8183-2B00-9797B4527872}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SoundBank",
     "ShortName": "SoundBank",
     "Path": "SoundBank.bnk",
@@ -889,6 +889,6 @@
     ]
    }
   ],
-  "FileHash": "{72BC86E5-878F-CABD-C0EF-B24E5AC4D1A5}"
+  "FileHash": "{D2E3BA0D-E674-2E3A-6637-491F5BBA11BA}"
  }
 }

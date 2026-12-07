@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Ground
   - Kick
+  - BuildingTrigger
   layers:
   - Default
   - TransparentFX
