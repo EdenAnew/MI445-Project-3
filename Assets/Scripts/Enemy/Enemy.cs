@@ -28,6 +28,11 @@ public class Enemy : MonoBehaviour
     private Rigidbody rb;
     private NavMeshAgent navAgent;
     protected GameObject target;
+
+    // The event used when an enemy collides with the player
+    [HideInInspector]
+    public static event System.Action onPlayerEnemyCollision;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -214,12 +219,6 @@ public class Enemy : MonoBehaviour
         lastKnownPosition = target.transform.position;
     }
 
-
-    private void OnTriggerEnter(Collider other)
-    {
-        // Add player killer
-    }
-
     /// <summary>
     /// Gives the enemy permanent player awareness
     /// </summary>
@@ -248,6 +247,16 @@ public class Enemy : MonoBehaviour
             enemyCollider.excludeLayers += noCollideLayers;
             yield return new WaitForSeconds(time);
             enemyCollider.excludeLayers -= noCollideLayers;
+        }
+    }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        // If the collider is a player (signified by the movement script),
+        // then share player collision event
+        if(collision.gameObject.GetComponent<PlayerMovement>() != null)
+        {
+            onPlayerEnemyCollision?.Invoke();
         }
     }
 
