@@ -9,9 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7476356090737625791}
-  - component: {fileID: -8006531922079024347}
-  - component: {fileID: 1268624388673764042}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: bomb
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34,38 +32,6 @@ Transform:
   - {fileID: 1723415810974511372}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &-8006531922079024347
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3630990833096260180}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c287a086d7aa01a4f811c41e2f7da57c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  camPos: {fileID: 0}
-  interactDistance: 5
---- !u!114 &1268624388673764042
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3630990833096260180}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 078dba41b77bc354ab446b90b6910823, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  camPos: {fileID: 0}
-  collisionDetection:
-    serializedVersion: 2
-    m_Bits: 59
-  offset: 3
-  lookSpeed: 25
 --- !u!1001 &1180071684897511143
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -134,6 +100,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: bomb
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -144,6 +114,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5846973753479621702}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 445618309207231846}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2687935397818348638}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4126131967596233562}
   m_SourcePrefab: {fileID: 100100000, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
 --- !u!4 &1723415810974511372 stripped
 Transform:
@@ -204,3 +183,51 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &445618309207231846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2062962127988927414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e23cb47846d3c54f9c4a1d147025440, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _crimeInfo:
+    main: 0
+    type: 3
+--- !u!114 &2687935397818348638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2062962127988927414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2bbfa7a0065ccc48940a83138c5cf6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  scoreInfo:
+    points: 10
+    description: Holding Bomb
+    crime: 1
+  timeUntilScore: 1
+--- !u!114 &4126131967596233562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2062962127988927414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58c5d3561f945784a9de9e339ac51ad9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localDescriptionText: Holding Bomb
+  rb: {fileID: 0}
+  throwMultiplier: 10
+  upForceMultiplier: 3
