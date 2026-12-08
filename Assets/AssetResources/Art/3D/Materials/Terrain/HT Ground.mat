@@ -24,7 +24,8 @@ Material:
   m_Shader: {fileID: -6465566751694194690, guid: 4de492641f5942e4e88a68613d890ce7, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
+  m_ValidKeywords:
+  - _USE_SCREEN_SPACE
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
@@ -85,26 +86,26 @@ Material:
     - _BUILTIN_QueueControl: 0
     - _BUILTIN_QueueOffset: 0
     - _BumpScale: 1
-    - _Circle_Density: 168.15
+    - _Circle_Density: 130.76
     - _Cutoff: 0.5
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
-    - _Falloff_Threshold: 2.22
+    - _Falloff_Threshold: 2.63
     - _GlossMapScale: 1
     - _Glossiness: 0.5
     - _GlossyReflections: 1
-    - _Lit_Threshold: -0.28
+    - _Lit_Threshold: -0.69
     - _Metallic: 0
     - _Mode: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.02
     - _Rotation: 1.25
-    - _Shading_Multiplier: 3.51
+    - _Shading_Multiplier: 6.5
     - _SmoothnessTextureChannel: 0
-    - _Softness: 0.41
+    - _Softness: 0.73
     - _SpecularHighlights: 1
     - _SrcBlend: 1
-    - _USE_SCREEN_SPACE: 0
+    - _USE_SCREEN_SPACE: 1
     - _UVSec: 0
     - _ZWrite: 1
     m_Colors:

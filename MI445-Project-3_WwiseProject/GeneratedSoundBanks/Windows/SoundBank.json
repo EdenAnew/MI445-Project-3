@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C2949CAE-BE24-4550-80C7-97E345AECE8A}",
     "Language": "SFX",
-    "Hash": "{48822137-57E1-648C-F37D-75002AB2D2EE}",
+    "Hash": "{CD46E4D9-D068-9117-FADD-4E036E8190A4}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SoundBank",
     "ShortName": "SoundBank",
     "Path": "SoundBank.bnk",
@@ -160,6 +160,14 @@
       "CachePath": "F5/{F5C7DE0A-B0B1-7E42-9FDE-E858E846BF9D}.wem"
      },
      {
+      "Id": "262483321",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MouseClick.wav",
+      "CachePath": "9A/{9A6C3EBE-3469-FB18-4699-7B1C93DF8F4D}.wem"
+     },
+     {
       "Id": "311369634",
       "Language": "SFX",
       "Streaming": "false",
@@ -174,6 +182,14 @@
       "Location": "Memory",
       "ShortName": "54779__bevangoldswain__running-hard-surface.wav",
       "CachePath": "93/{93FB86E2-8FB7-3CCA-22FB-F44D15D35A8D}.wem"
+     },
+     {
+      "Id": "375651391",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CartoonClick.wav",
+      "CachePath": "02/{02BC1FD0-6FD4-A6C1-1F78-295F6EF3DDA4}.wem"
      },
      {
       "Id": "377216009",
@@ -400,6 +416,14 @@
       "CachePath": "38/{387D2BF2-4504-13B8-444B-B7BB0A93C279}.wem"
      },
      {
+      "Id": "755348855",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "UISwooshDown.wav",
+      "CachePath": "20/{204EF84E-0510-CED6-41EE-1E61724B4D92}.wem"
+     },
+     {
       "Id": "801421337",
       "Language": "SFX",
       "Streaming": "false",
@@ -480,6 +504,22 @@
       "CachePath": "15/{15F962DC-0629-1DB3-76DA-3B4180DF30F6}.wem"
      },
      {
+      "Id": "914674671",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "PoliceSirens.wav",
+      "CachePath": "9D/{9D51D47A-DBCF-DDFF-DFE3-2D767E1F2577}.wem"
+     },
+     {
+      "Id": "928890207",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "NormalClick.wav",
+      "CachePath": "07/{07070AE7-6F0D-F0B7-3A7E-8B48CE24C214}.wem"
+     },
+     {
       "Id": "931847516",
       "Language": "SFX",
       "Streaming": "false",
@@ -528,6 +568,14 @@
       "CachePath": "E7/{E7B8260D-F1BC-65DB-4729-D1D93E7A3A3D}.wem"
      },
      {
+      "Id": "1030699544",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "UISwooshUp.wav",
+      "CachePath": "66/{66BB95CA-2D5C-9F51-1C59-3909C68EE821}.wem"
+     },
+     {
       "Id": "1033294697",
       "Language": "SFX",
       "Streaming": "false",
@@ -544,7 +592,61 @@
       "CachePath": "B8/{B808192B-A0E8-55AA-F2CD-0B87B2ACAFF1}.wem"
      }
     ],
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "918358098",
+       "Name": "RoomVerb (Custom)",
+       "ObjectPath": "\\Containers\\Default Work Unit\\UI\\SirenFadeInOut\\[0 - RoomVerb]\\RoomVerb (Custom)",
+       "GUID": "{0F1A55C8-F350-4BEC-ACD9-B6B000EECE35}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ]
+    },
     "Events": [
+     {
+      "Id": "3120750319",
+      "Name": "clickCartoon",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\clickCartoon",
+      "GUID": "{0F963FCD-7F7F-4ECB-895F-45872A5A2242}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.11748",
+      "DurationMax": "0.11748",
+      "MediaRefs": [
+       {
+        "Id": "262483321"
+       }
+      ]
+     },
+     {
+      "Id": "1569631265",
+      "Name": "clickDeep",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\clickDeep",
+      "GUID": "{477C8258-329D-4FC8-A0A3-1D4CA6588555}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.10294",
+      "DurationMax": "0.10294",
+      "MediaRefs": [
+       {
+        "Id": "375651391"
+       }
+      ]
+     },
+     {
+      "Id": "2908587290",
+      "Name": "clickNormal",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\clickNormal",
+      "GUID": "{6423B7E3-D9E7-4F6F-A757-C1028D88A2D8}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.18425",
+      "DurationMax": "0.18425",
+      "MediaRefs": [
+       {
+        "Id": "928890207"
+       }
+      ]
+     },
      {
       "Id": "1942692385",
       "Name": "dash",
@@ -803,6 +905,55 @@
       ]
      },
      {
+      "Id": "3225277938",
+      "Name": "sirenFade",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\sirenFade",
+      "GUID": "{F5077032-0A8C-4C9B-907F-8538B197D5EC}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.56917",
+      "DurationMax": "2.56917",
+      "MediaRefs": [
+       {
+        "Id": "914674671"
+       }
+      ],
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "918358098"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "618572120",
+      "Name": "swooshDown",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\swooshDown",
+      "GUID": "{B6B9C218-D822-438E-9C58-7B8BD5834C37}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.62937",
+      "DurationMax": "0.62937",
+      "MediaRefs": [
+       {
+        "Id": "755348855"
+       }
+      ]
+     },
+     {
+      "Id": "563453179",
+      "Name": "swooshUp",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\swooshUp",
+      "GUID": "{7A58F696-A526-4A42-A3F0-22E59266283E}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.39929",
+      "DurationMax": "0.39929",
+      "MediaRefs": [
+       {
+        "Id": "1030699544"
+       }
+      ]
+     },
+     {
       "Id": "340271938",
       "Name": "walking",
       "ObjectPath": "\\Events\\Default Work Unit\\Player\\walking",
@@ -889,6 +1040,6 @@
     ]
    }
   ],
-  "FileHash": "{72BC86E5-878F-CABD-C0EF-B24E5AC4D1A5}"
+  "FileHash": "{7BBBC901-E80C-7637-D2E6-3FBAC600F500}"
  }
 }

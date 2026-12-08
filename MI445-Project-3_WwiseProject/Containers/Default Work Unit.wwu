@@ -210,6 +210,13 @@
 									</ChildrenList>
 								</RandomSequenceContainer>
 								<RandomSequenceContainer Name="WalkInside" ID="{645E8648-797C-46FA-9F5E-5F0A0DD4D9FC}" ShortID="302886952">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
@@ -775,7 +782,7 @@
 								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>10</Value>
+										<Value>4</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -1019,7 +1026,7 @@
 								<Property Name="3DSpatialization" Type="int16" Value="1"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>12</Value>
+										<Value>6</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -2314,6 +2321,240 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="UI" ID="{DFF6D96B-4C70-4BB5-8EBD-3FE9FE12984C}" ShortID="897489936">
+					<ChildrenList>
+						<Sound Name="UISwooshUp" ID="{81B6D3F8-F600-43E4-9C96-222E347866B2}" ShortID="789485747">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="UISwooshUp" ID="{95B6C879-C81D-47A3-8CB4-65E2A15B15B4}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="4.01165"/>
+										<Property Name="TrimEnd" Type="Real64" Value="4.41094"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>UISwooshUp.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1030699544"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="UISwooshUp" ID="{95B6C879-C81D-47A3-8CB4-65E2A15B15B4}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="UISwooshDown" ID="{465C520E-2283-42E7-82FB-B44C94C44B6E}" ShortID="799655019">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="UISwooshDown" ID="{6B3B8DC5-0919-4835-8AC1-9E3E276245E3}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="1.99045"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.61982"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>UISwooshDown.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="755348855"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="UISwooshDown" ID="{6B3B8DC5-0919-4835-8AC1-9E3E276245E3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="DeepClick" ID="{F5D0E667-241C-440D-961A-666C8FD00960}" ShortID="198806476">
+							<PropertyList>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>15</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="CartoonClick" ID="{DDDA0A8C-620C-413D-8043-549C6115880B}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.19552"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.29846"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>-3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>CartoonClick.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="375651391"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="CartoonClick" ID="{DDDA0A8C-620C-413D-8043-549C6115880B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="CartoonClick" ID="{0D7E5154-E9A7-4142-814F-E315E00F96F5}" ShortID="1055244010">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-8</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="MouseClick" ID="{238A35B3-54D2-4100-89CD-2E7542BDC7C9}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.11748"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>-6</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>MouseClick.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="262483321"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="MouseClick" ID="{238A35B3-54D2-4100-89CD-2E7542BDC7C9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="NormalClick" ID="{CDE15365-5D97-455F-8C32-29282993F826}" ShortID="106762596">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="NormalClick" ID="{2C11308D-D4CE-4893-BECB-E6EFF8875543}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.06252"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.24677"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>NormalClick.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="928890207"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="NormalClick" ID="{2C11308D-D4CE-4893-BECB-E6EFF8875543}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SirenFadeInOut" ID="{DD621A0B-7F6E-4F55-AFC8-476D913C20DA}" ShortID="603225921">
+							<PropertyList>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>30</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="PoliceSirens" ID="{EE020F40-1E77-4F0E-A5AA-258790E37915}">
+									<PropertyList>
+										<Property Name="FadeInDuration" Type="Real64" Value="2.26809"/>
+										<Property Name="FadeOutDuration" Type="Real64" Value="1.08601"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="5.93606"/>
+										<Property Name="TrimEnd" Type="Real64" Value="8.50523"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>6</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>PoliceSirens.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="914674671"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{368D0ECE-DC0D-45CE-8F12-334BC2D1A301}" ShortID="1021902365">
+										<ReferenceList>
+											<Reference Name="Effect">
+												<Custom>
+													<Effect Name="RoomVerb (Custom)" ID="{0F1A55C8-F350-4BEC-ACD9-B6B000EECE35}" ShortID="918358098" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+														<PropertyList>
+															<Property Name="DryLevel" Type="Real32" Value="-10.3"/>
+															<Property Name="ERLevel" Type="Real32" Value="-4"/>
+															<Property Name="Quality" Type="int32" Value="12"/>
+															<Property Name="ReverbLevel" Type="Real32" Value="-17"/>
+															<Property Name="RoomShape" Type="Real32" Value="66"/>
+														</PropertyList>
+													</Effect>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="PoliceSirens" ID="{EE020F40-1E77-4F0E-A5AA-258790E37915}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
