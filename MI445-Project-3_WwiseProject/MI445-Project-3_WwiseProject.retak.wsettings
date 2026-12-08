@@ -5,15 +5,22 @@
 			<PropertyList>
 				<Property Name="AudioFileImporter\x64_FilesToImport" Type="string" Value="AAAAAAAAAAA="/>
 				<Property Name="AudioFilesImporter\DestinationFolder" Type="string" Value="D:\Software\unity\Projects\ScoreAttack\MI445-Project-3\MI445-Project-3_WwiseProject\Originals\SFX\"/>
+				<Property Name="Event Action List\{0F963FCD-7F7F-4ECB-895F-45872A5A2242}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{2460AC70-CE8E-4DFE-8F3F-E2730B679CB4}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{477C8258-329D-4FC8-A0A3-1D4CA6588555}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{6352BCF7-E854-4EB2-A266-B6A6EF6A2E8C}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{6423B7E3-D9E7-4F6F-A757-C1028D88A2D8}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{7A58F696-A526-4A42-A3F0-22E59266283E}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{7BD55607-C366-4151-90D6-74CFAB5BDC9F}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{83D93BAA-3A90-4882-A3A9-5FADCB20B3E8}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{880A9933-04D5-4A71-8A7F-0240238BCD4E}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{AAA20E93-A773-47A7-86F1-8E9CA6D39A7E}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{AC33F391-17F3-47FF-BB2C-49A80B4E4073}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{B6B9C218-D822-438E-9C58-7B8BD5834C37}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{C570BE5F-23F3-4538-BE51-8C78677C5BB5}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{DFF1D3DD-03BA-4F51-8F7A-F9F1D6F7152C}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{F5077032-0A8C-4C9B-907F-8538B197D5EC}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{FCA53D56-B890-4CE8-96E2-6C0D9834DEFC}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="EventView\FilterMode1" Type="int32" Value="2"/>
 				<Property Name="EventView\FilterMode2" Type="int32" Value="2"/>
