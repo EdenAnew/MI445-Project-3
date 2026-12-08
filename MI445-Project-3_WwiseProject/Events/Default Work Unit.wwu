@@ -173,6 +173,76 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="UI" ID="{7AC7154E-84C9-46FA-BCFC-595966549FD8}" ShortID="838635388">
+					<ChildrenList>
+						<Event Name="sirenFade" ID="{F5077032-0A8C-4C9B-907F-8538B197D5EC}">
+							<ChildrenList>
+								<Action Name="" ID="{9684B982-85F8-4B04-9CB7-4B1A7DCD8FB9}" ShortID="130712933">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SirenFadeInOut" ID="{DD621A0B-7F6E-4F55-AFC8-476D913C20DA}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="swooshUp" ID="{7A58F696-A526-4A42-A3F0-22E59266283E}">
+							<ChildrenList>
+								<Action Name="" ID="{B8958D5E-1C1B-423F-BDB1-D18F335BAB90}" ShortID="13143670">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="UISwooshUp" ID="{81B6D3F8-F600-43E4-9C96-222E347866B2}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="swooshDown" ID="{B6B9C218-D822-438E-9C58-7B8BD5834C37}">
+							<ChildrenList>
+								<Action Name="" ID="{2A8AEEBB-471A-4026-9888-F567B974661C}" ShortID="993416432">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="UISwooshDown" ID="{465C520E-2283-42E7-82FB-B44C94C44B6E}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="clickCartoon" ID="{0F963FCD-7F7F-4ECB-895F-45872A5A2242}">
+							<ChildrenList>
+								<Action Name="" ID="{2E46EC0C-6F29-43A3-8D53-DDF626661AD6}" ShortID="434116599">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="CartoonClick" ID="{0D7E5154-E9A7-4142-814F-E315E00F96F5}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="clickDeep" ID="{477C8258-329D-4FC8-A0A3-1D4CA6588555}">
+							<ChildrenList>
+								<Action Name="" ID="{0B7E9386-FF2E-4675-BFF4-4A3BB4CDE399}" ShortID="540241924">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="DeepClick" ID="{F5D0E667-241C-440D-961A-666C8FD00960}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="clickNormal" ID="{6423B7E3-D9E7-4F6F-A757-C1028D88A2D8}">
+							<ChildrenList>
+								<Action Name="" ID="{B7113776-BEC0-45C5-9B0F-B0B37BD603B6}" ShortID="401018728">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="NormalClick" ID="{CDE15365-5D97-455F-8C32-29282993F826}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
