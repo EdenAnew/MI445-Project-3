@@ -230,6 +230,27 @@ public class Enemy : MonoBehaviour
 
     }
 
+    /// <summary>
+    /// An enumerator handling temporary no collision with certain layers.
+    /// </summary>
+    /// <param name="playerLayer">The layer the player sits on</param>
+    /// <param name="time">The amount of time for no collision</param>
+    /// <returns></returns>
+    public IEnumerator TemporaryNoCollide(LayerMask noCollideLayers, float time)
+    {
+        Collider enemyCollider = GetComponent<Collider>();
+        if(enemyCollider == null)
+        {
+            yield return new WaitForEndOfFrame();
+        }
+        else
+        {
+            enemyCollider.excludeLayers += noCollideLayers;
+            yield return new WaitForSeconds(time);
+            enemyCollider.excludeLayers -= noCollideLayers;
+        }
+    }
+
     private void OnEnable()
     {
         EnemyManager.OnEnemyAwarenessTimer += GainPlayerAwareness;

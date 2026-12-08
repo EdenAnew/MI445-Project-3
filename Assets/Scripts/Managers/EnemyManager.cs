@@ -33,6 +33,14 @@ public class EnemyManager : MonoBehaviour
     [Header("Enemy Spawning")]
 
     [SerializeField]
+    [Tooltip("The amount of time that enemies do not collide with certain layers upon first spawning")]
+    private float noCollideTime = 1f;
+
+    [SerializeField]
+    [Tooltip("The layers to temporarily exclude from enemy collisions when they are first spawned.")]
+    private LayerMask temporaryExcludedLayers;
+
+    [SerializeField]
     [Tooltip("The list of spawners for enemies. Spawners include a location, and a time for when the spawning occurs.")]
     private Spawners[] spawners;
 
@@ -67,9 +75,13 @@ public class EnemyManager : MonoBehaviour
         {
             Debug.LogWarning("The thing you're trying to spawn in EnemyManager doesn't have an enemy script?");
         }
-        else if (enemiesKnow)
+        else
         {
-            enemyScript.GainPlayerAwareness();
+            enemyScript.StartCoroutine(enemyScript.TemporaryNoCollide(temporaryExcludedLayers, noCollideTime));
+            if (enemiesKnow)
+            {
+                enemyScript.GainPlayerAwareness();
+            }
         }
     }
 }
