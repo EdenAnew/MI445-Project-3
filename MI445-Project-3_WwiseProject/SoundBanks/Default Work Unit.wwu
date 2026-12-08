@@ -5,7 +5,21 @@
 			<ChildrenList>
 				<SoundBank Name="SoundBank" ID="{C2949CAE-BE24-4550-80C7-97E345AECE8A}">
 					<ObjectInclusionList>
+						<ObjectRef Name="swooshDown" ID="{B6B9C218-D822-438E-9C58-7B8BD5834C37}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="kickMiss" ID="{80F2E3C8-4928-43DC-98FF-1D14C66015E9}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="enemyAlert" ID="{AAA20E93-A773-47A7-86F1-8E9CA6D39A7E}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Land" ID="{AC33F391-17F3-47FF-BB2C-49A80B4E4073}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="dash" ID="{83D93BAA-3A90-4882-A3A9-5FADCB20B3E8}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="swooshUp" ID="{7A58F696-A526-4A42-A3F0-22E59266283E}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="kickHit" ID="{880A9933-04D5-4A71-8A7F-0240238BCD4E}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="walking" ID="{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="sirenFade" ID="{F5077032-0A8C-4C9B-907F-8538B197D5EC}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="jump" ID="{FCA53D56-B890-4CE8-96E2-6C0D9834DEFC}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="enemyWalk" ID="{2460AC70-CE8E-4DFE-8F3F-E2730B679CB4}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="enemyDeaggro" ID="{6352BCF7-E854-4EB2-A266-B6A6EF6A2E8C}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="clickCartoon" ID="{0F963FCD-7F7F-4ECB-895F-45872A5A2242}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="clickNormal" ID="{6423B7E3-D9E7-4F6F-A757-C1028D88A2D8}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="clickDeep" ID="{477C8258-329D-4FC8-A0A3-1D4CA6588555}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>

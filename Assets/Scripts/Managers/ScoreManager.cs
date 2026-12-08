@@ -4,7 +4,11 @@ using UnityEngine;
 
 public class ScoreManager : MonoBehaviour
 {
+    public const int MaxScore = 9999999;
+
     public static ScoreManager instance = null;
+    public static event System.Action<int> OnScoreChanged;
+
     int totalScore = 0;
     public int TotalScore { get { return totalScore; } }
 
@@ -41,7 +45,8 @@ public class ScoreManager : MonoBehaviour
         string crimeText = score.crime ? " a crime " : " not a crime, but it was ";
         Debug.Log("SCORED! " + score.description + " was" + crimeText + "worth " + score.points + " points!");
 
-        totalScore += score.points;
+        totalScore = Mathf.Min(totalScore + score.points, MaxScore);
+        OnScoreChanged?.Invoke(totalScore);
 
         Debug.Log("Current total score: " + totalScore);
     }

@@ -3,17 +3,246 @@
 	<Events>
 		<WorkUnit Name="Default Work Unit" ID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" PersistMode="Standalone">
 			<ChildrenList>
-				<Event Name="walking" ID="{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}">
+				<Folder Name="Player" ID="{C077CFD9-E269-4055-8CFE-269EF8390499}" ShortID="605433819">
 					<ChildrenList>
-						<Action Name="" ID="{54BB7585-5797-465B-8FF4-4356D1ACD9CE}" ShortID="409162149">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="WalkSFX" ID="{645E8648-797C-46FA-9F5E-5F0A0DD4D9FC}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
+						<Event Name="walking" ID="{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{54BB7585-5797-465B-8FF4-4356D1ACD9CE}" ShortID="409162149">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Walking" ID="{507BE989-8209-4EBE-A0CB-CB47D7AF6F66}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="dash" ID="{83D93BAA-3A90-4882-A3A9-5FADCB20B3E8}">
+							<ChildrenList>
+								<Action Name="" ID="{20452633-7C08-4F1D-AA36-0170236A14A9}" ShortID="158376131">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Dash" ID="{B73CCE20-DB44-41C8-A91F-F3C5D6EFCE66}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="jump" ID="{FCA53D56-B890-4CE8-96E2-6C0D9834DEFC}">
+							<ChildrenList>
+								<Action Name="" ID="{DAF18907-21A1-4F0D-816A-24A259C80616}" ShortID="198917354">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Jump" ID="{8F2FAC75-CA5F-4D77-A600-69AEF3F41F55}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Land" ID="{AC33F391-17F3-47FF-BB2C-49A80B4E4073}">
+							<ChildrenList>
+								<Action Name="" ID="{F0E1FA85-C796-4379-A029-CF35D2A6817F}" ShortID="129881140">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Landing" ID="{099A8F5C-98AE-4AF7-9A0A-B49076906305}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="kickHit" ID="{880A9933-04D5-4A71-8A7F-0240238BCD4E}">
+							<ChildrenList>
+								<Action Name="" ID="{0D4DC4DA-C8A3-4512-8CE0-38179FA78265}" ShortID="364045160">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="KickHit" ID="{F5211976-345D-4623-BDBC-85CFC970EBB2}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="kickMiss" ID="{80F2E3C8-4928-43DC-98FF-1D14C66015E9}">
+							<ChildrenList>
+								<Action Name="" ID="{EE2F3953-A4BF-4534-AAA2-81C9A1C59A02}" ShortID="723376186">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="KickMiss" ID="{36D93E70-EBC8-4F57-BA77-31440FB3B8F5}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
-				</Event>
+				</Folder>
+				<Folder Name="Enemy" ID="{35ACF0CE-267D-444D-8811-13BAE6280977}" ShortID="346281529">
+					<ChildrenList>
+						<Event Name="enemyWalk" ID="{2460AC70-CE8E-4DFE-8F3F-E2730B679CB4}">
+							<PropertyList>
+								<Property Name="CooldownTime" Type="Real32">
+									<ValueList>
+										<Value>0.8</Value>
+									</ValueList>
+								</Property>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{2DFDF82C-27A8-4510-9025-2C0A09751361}" ShortID="954458542">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{686AB21B-9AA0-484D-BEE7-027FBED212BE}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="0.5"/>
+															<Property Name="Min" Type="Real64" Value="-0.3"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyWalk" ID="{3CB6FDA0-1D04-48F8-A925-9C14FAAEB94F}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="enemyAlert" ID="{AAA20E93-A773-47A7-86F1-8E9CA6D39A7E}">
+							<PropertyList>
+								<Property Name="CooldownTime" Type="Real32">
+									<ValueList>
+										<Value>3</Value>
+									</ValueList>
+								</Property>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{51F6537B-82D5-4AEB-9B7E-72FE573E99B9}" ShortID="764498965">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyAlert" ID="{D3A4126D-205B-450A-B403-601C477B9864}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="enemyDeaggro" ID="{6352BCF7-E854-4EB2-A266-B6A6EF6A2E8C}">
+							<PropertyList>
+								<Property Name="CooldownTime" Type="Real32">
+									<ValueList>
+										<Value>5</Value>
+									</ValueList>
+								</Property>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{3061DABB-428E-47C1-8E97-E8DFE402CA74}" ShortID="363015211">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EnemyDeaggro" ID="{674C4A0B-8399-448E-A2B4-91E7FEFE13AA}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="UI" ID="{7AC7154E-84C9-46FA-BCFC-595966549FD8}" ShortID="838635388">
+					<ChildrenList>
+						<Event Name="sirenFade" ID="{F5077032-0A8C-4C9B-907F-8538B197D5EC}">
+							<ChildrenList>
+								<Action Name="" ID="{9684B982-85F8-4B04-9CB7-4B1A7DCD8FB9}" ShortID="130712933">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SirenFadeInOut" ID="{DD621A0B-7F6E-4F55-AFC8-476D913C20DA}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="swooshUp" ID="{7A58F696-A526-4A42-A3F0-22E59266283E}">
+							<ChildrenList>
+								<Action Name="" ID="{B8958D5E-1C1B-423F-BDB1-D18F335BAB90}" ShortID="13143670">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="UISwooshUp" ID="{81B6D3F8-F600-43E4-9C96-222E347866B2}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="swooshDown" ID="{B6B9C218-D822-438E-9C58-7B8BD5834C37}">
+							<ChildrenList>
+								<Action Name="" ID="{2A8AEEBB-471A-4026-9888-F567B974661C}" ShortID="993416432">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="UISwooshDown" ID="{465C520E-2283-42E7-82FB-B44C94C44B6E}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="clickCartoon" ID="{0F963FCD-7F7F-4ECB-895F-45872A5A2242}">
+							<ChildrenList>
+								<Action Name="" ID="{2E46EC0C-6F29-43A3-8D53-DDF626661AD6}" ShortID="434116599">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="CartoonClick" ID="{0D7E5154-E9A7-4142-814F-E315E00F96F5}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="clickDeep" ID="{477C8258-329D-4FC8-A0A3-1D4CA6588555}">
+							<ChildrenList>
+								<Action Name="" ID="{0B7E9386-FF2E-4675-BFF4-4A3BB4CDE399}" ShortID="540241924">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="DeepClick" ID="{F5D0E667-241C-440D-961A-666C8FD00960}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="clickNormal" ID="{6423B7E3-D9E7-4F6F-A757-C1028D88A2D8}">
+							<ChildrenList>
+								<Action Name="" ID="{B7113776-BEC0-45C5-9B0F-B0B37BD603B6}" ShortID="401018728">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="NormalClick" ID="{CDE15365-5D97-455F-8C32-29282993F826}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
