@@ -69,7 +69,7 @@ public class Enemy : MonoBehaviour
     {
         PreventBeingStuck();
         
-        if (knowsWhereThePlayerIsForever || continueTracking || LineOfSight())
+        if (knowsWhereThePlayerIsForever || LineOfSight() || continueTracking)
             FollowTarget();
         else if (lastKnownPosition != Vector3.zero && !LastKnownLocationReached() && updatesInSamePos < updatesAllowedToBeTheSamePos)
             NavigateToNonTarget(lastKnownPosition);

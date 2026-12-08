@@ -642,6 +642,7 @@ MonoBehaviour:
   startGame: 0
   gameTimeMinutes: 2
   gameTimeText: {fileID: 0}
+  scoreText: {fileID: 0}
 --- !u!1 &251341178
 GameObject:
   m_ObjectHideFlags: 0
@@ -6862,7 +6863,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemy: {fileID: 4276509808724336243, guid: 9c89dd345e59e894d9089c24c382b545, type: 3}
-  enemyAwareOfPlayerTime: 10
+  enemyAwareOfPlayerTime: 100000
   spawners:
   - spawnTransform: {fileID: 2036268126}
     spawnTime: 1
