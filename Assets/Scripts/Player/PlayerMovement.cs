@@ -247,4 +247,9 @@ public class PlayerMovement : MonoBehaviour
     {
         Mathf.Clamp(currentDashCharges += val, 0, maxDashCharges);
     }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (dashing && collision.gameObject.TryGetComponent<IDashable>(out IDashable dashable)) dashable.Dashed();
+    }
 }
