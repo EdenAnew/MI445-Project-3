@@ -63,4 +63,9 @@ public class Health : MonoBehaviour
             _health = startingHealth;
         }
     }
+
+    public int GetStartingHealth()
+    {
+        return startingHealth;
+    }
 }
