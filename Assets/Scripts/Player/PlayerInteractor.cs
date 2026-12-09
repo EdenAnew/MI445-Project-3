@@ -16,7 +16,7 @@ public class PlayerInteractor : MonoBehaviour
 
     void Update()
     {
-        interactPressed = Input.GetKeyDown(KeyCode.E);
+        interactPressed = LevelManager.GameActive && Input.GetKeyDown(KeyCode.E);
 
         Vector3 rayLocation = camPos.transform.position;
         Debug.DrawLine(camPos.transform.position, camPos.transform.position + camPos.transform.TransformDirection(Vector3.forward) * interactDistance, Color.red);

@@ -215,9 +215,16 @@ public class Enemy : MonoBehaviour
     }
 
 
-    private void OnTriggerEnter(Collider other)
+    /// <summary>
+    /// Catching the player loses the level.
+    /// </summary>
+    private void OnCollisionEnter(Collision collision)
     {
-        // Add player killer
+        if (collision.collider.GetComponentInParent<PlayerMovement>() == null)
+            return;
+
+        if (LevelManager.instance != null)
+            LevelManager.instance.LevelLost();
     }
 
     /// <summary>
