@@ -29800,6 +29800,10 @@ PrefabInstance:
       value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 3889867961107770941, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+      propertyPath: dashcooldown
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3889867961107770941, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
       propertyPath: risingGravity
       value: 3
       objectReference: {fileID: 0}
@@ -51540,6 +51544,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1944490706281261144, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 8127af02837898e4cb7df65ba9858447, type: 3}
     - target: {fileID: 2078428396427516197, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -55761,7 +55769,7 @@ Canvas:
   m_GameObject: {fileID: 1738601722}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
+  m_RenderMode: 1
   m_Camera: {fileID: 0}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
