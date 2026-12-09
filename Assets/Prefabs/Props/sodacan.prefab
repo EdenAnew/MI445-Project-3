@@ -148,7 +148,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e1406adc05fdc5459eb9d695ba5b6c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  localDescriptionText: 
+  localDescriptionText: Soda Throwable
   rb: {fileID: 0}
-  throwMultiplier: 0
-  upForceMultiplier: 0
+  throwMultiplier: 15
+  upForceMultiplier: 3

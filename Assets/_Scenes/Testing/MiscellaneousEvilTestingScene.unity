@@ -642,6 +642,7 @@ MonoBehaviour:
   startGame: 0
   gameTimeMinutes: 2
   gameTimeText: {fileID: 0}
+  scoreText: {fileID: 0}
 --- !u!1 &251341178
 GameObject:
   m_ObjectHideFlags: 0
@@ -8853,6 +8854,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3079959847313645631, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3889867961107770941, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+      propertyPath: currentDashCharges
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5155898100491129163, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}

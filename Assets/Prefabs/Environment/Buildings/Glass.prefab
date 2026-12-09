@@ -934,8 +934,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1006,8 +1004,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1078,8 +1074,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1150,8 +1144,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1222,8 +1214,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1294,8 +1284,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1366,8 +1354,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1438,8 +1424,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1510,8 +1494,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1582,8 +1564,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1654,8 +1634,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1726,8 +1704,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1798,8 +1774,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1870,8 +1844,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -1942,8 +1914,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2014,8 +1984,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2086,8 +2054,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2158,8 +2124,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2230,8 +2194,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2302,8 +2264,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2374,8 +2334,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2451,8 +2409,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2528,8 +2484,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2600,8 +2554,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2672,8 +2624,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2744,8 +2694,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2816,8 +2764,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2888,8 +2834,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -2960,8 +2904,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -3032,8 +2974,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -3104,8 +3044,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -3176,8 +3114,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -3248,8 +3184,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -3320,8 +3254,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
@@ -3392,8 +3324,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e419ee7c6f31ab4298d7adeafdb7215, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shardMass: 0.1
-  maxDepenetrationVelocity: 3
   hangingDamping: 10
   releaseSpeed: 0.15
   fallingDamping: 0
