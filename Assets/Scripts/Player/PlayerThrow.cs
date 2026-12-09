@@ -104,6 +104,10 @@ public class PlayerThrow : MonoBehaviour
         Vector3 holdPos = camPos.transform.position + smoothedRot * Vector3.forward * smoothedDist;
 
         attachedThrow.transform.position = holdPos;
+
+        // If the attachedthrow specifically calls for rotating towards the camera..
+        if(attachedThrow.RotateTowardsCamera)
+            attachedThrow.transform.rotation = smoothedRot;
     }
 
     /// <summary>
