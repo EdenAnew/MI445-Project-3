@@ -31,9 +31,14 @@ public class PlayerThrow : MonoBehaviour
     private PlayerInteractor playerInteractor;
     bool interactPressed, throwPressed;
 
+    private Collider[] playerColliders;
+    private Collider[] throwableColliders;
+
     private void Start()
     {
         playerInteractor = this.GetComponent<PlayerInteractor>();
+        // Gets all the freakinggg colliders if you didnt know. Include inactive is true because of kick.
+        playerColliders = this.GetComponentsInChildren<Collider>(true);
     }
 
     void Update()
@@ -117,8 +122,9 @@ public class PlayerThrow : MonoBehaviour
     {
         attachedThrow = attach;
         playerInteractor.enabled = false;
-        Physics.IgnoreLayerCollision(3, 7, true);
-        
+
+        ToggleThrowColliders(true);
+
         smoothedRot = camPos.transform.rotation;
         smoothedDist = Vector3.Distance(camPos.transform.position, attachedThrow.transform.position);
     }
@@ -135,11 +141,30 @@ public class PlayerThrow : MonoBehaviour
             attachedThrow.rb.AddForce(transform.position*1.5f, ForceMode.Impulse);
             insideOfSomething = false;
         }
+
+        ToggleThrowColliders(false);
+
+
         attachedThrow = null;
         playerInteractor.enabled = true;
-        Physics.IgnoreLayerCollision(3, 7, false);
-
         interactPressed = false;
         throwPressed = false;
+    }
+
+    /// <summary>
+    /// Toggles throwable and player collider collision
+    /// </summary>
+    /// <param name="enable">Whether to enable or disable no-collide</param>
+    void ToggleThrowColliders(bool enable)
+    {
+        Collider[] throwColliders = attachedThrow.GetComponentsInChildren<Collider>(true);
+
+        for(int i = 0; i < playerColliders.Length; i++)
+        {
+            for(int j = 0; j < throwColliders.Length; j++)
+            {
+                Physics.IgnoreCollision(playerColliders[i], throwColliders[j], enable);
+            }
+        }
     }
 }
