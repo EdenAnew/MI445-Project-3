@@ -36,15 +36,15 @@ Material:
     m_Floats:
     - _BUILTIN_QueueControl: 0
     - _BUILTIN_QueueOffset: 0
-    - _Circle_Density: 8.24
-    - _Falloff_Threshold: 2.5
-    - _Lit_Threshold: 1.75
+    - _Circle_Density: 99.88
+    - _Falloff_Threshold: -0.06
+    - _Lit_Threshold: 0.32
     - _Rotation: 1.25
-    - _Shading_Multiplier: 1.33
-    - _Softness: 0.02
+    - _Shading_Multiplier: 0.4
+    - _Softness: 0.05
     - _USE_SCREEN_SPACE: 1
     m_Colors:
-    - _Base_Color: {r: 0.6855345, g: 0.07976332, b: 0.07976332, a: 0}
+    - _Base_Color: {r: 1, g: 0.3726415, b: 0.3726415, a: 0}
   m_BuildTextureStacks: []
 --- !u!114 &125838848977780746
 MonoBehaviour:

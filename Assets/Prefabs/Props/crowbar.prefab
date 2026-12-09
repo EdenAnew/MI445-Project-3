@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1919717157308717138}
   - component: {fileID: 7644870923923410867}
   - component: {fileID: 7318710583598536151}
+  - component: {fileID: 2036829582848885142}
   m_Layer: 0
   m_Name: crowbar
   m_TagString: Untagged
@@ -26,13 +27,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8509628416363560372}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.000000034909004, y: 0.0000000015439671, z: 0.2086245, w: 0.9779958}
+  m_LocalRotation: {x: 0, y: 0, z: 0.20862868, w: 0.977995}
   m_LocalPosition: {x: -1.4885821, y: -0.04782961, z: 3.8786223}
-  m_LocalScale: {x: 0.56258696, y: 0.56258696, z: 0.56258696}
+  m_LocalScale: {x: 0.24931042, y: 0.24931042, z: 0.24931042}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 24.084}
 --- !u!33 &7644870923923410867
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -83,3 +84,25 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &2036829582848885142
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8509628416363560372}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8918077550557095614, guid: aa795cb101621ea49987929cff746d85, type: 3}
