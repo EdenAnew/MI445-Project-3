@@ -4,31 +4,41 @@ using System.Collections.Generic;
 using UnityEngine;
 
 [RequireComponent(typeof(Health))]
-public class BigDamagable : MonoBehaviour, IKickable, IDashable
+public class BigDamagable : MonoBehaviour
 {
     [Tooltip("When colliding with this object, these are the different cases for how this thing can be damaged by different collisions." +
         "\nPlease note that this is subclass sensitive. Do not put \"IllegalThrowable\" here if you want all throwables.")]
-    public DamageCase[] damageCases;
+    public DamageCase[] collisionDamageCases;
+
+    [Tooltip("The different cases for how this thing can be damaged under certain pretenses. Only one script each can exist here. Kicking," +
+        "dashing, and spraying are all examples of conditions.")]
+    public DamageCase[] conditionalDamageCases;
 
     private Health health;
     private Dictionary<Type, DamageCase> collisionDamage;
+    private Dictionary<Type, DamageCase> conditionalDamage;
+
     // Start is called before the first frame update
     void Start()
     {
         health = GetComponent<Health>();
-        CreateDict();
+
+        // Passing by address!
+        // Mostly something we do in C++, but it works here too.
+        CreateDict(ref collisionDamage, collisionDamageCases);
+        CreateDict(ref conditionalDamage, conditionalDamageCases);
     }
 
     /// <summary>
     /// Creates the dictionary of type -> damagecase
     /// </summary>
-    void CreateDict()
+    void CreateDict(ref Dictionary<Type, DamageCase>  dict, DamageCase[] cases)
     {
-        collisionDamage = new Dictionary<Type, DamageCase>();
+        dict = new Dictionary<Type, DamageCase>();
 
-        for (int i = 0; i < damageCases.Length; i++)
+        for (int i = 0; i < cases.Length; i++)
         {
-            if (damageCases[i].script == null)
+            if (cases[i].script == null)
             {
                 Debug.LogError("BigDamage.cs in" + nameof(CreateDict) +
                     ": You absolute IDIOT!!! You BUFFOON!!!! You forgot to assign a script for a damage type!" +
@@ -36,7 +46,7 @@ public class BigDamagable : MonoBehaviour, IKickable, IDashable
             }
             else
             {
-                collisionDamage[damageCases[i].script.GetType()] = damageCases[i];
+                dict[cases[i].script.GetType()] = cases[i];
             }
         }
     }
@@ -49,10 +59,6 @@ public class BigDamagable : MonoBehaviour, IKickable, IDashable
         // For each type of script we have
         foreach (Type i in collisionDamage.Keys)
         {
-            // These are handled elsewhere
-            if (i == typeof(PlayerKick) || i == typeof(PlayerMovement))
-                continue;
-
             // Checks for the script in this object or the parent, or any subclasses
             if (collision.gameObject.GetComponentInParent(i) == null)
             {
@@ -87,25 +93,11 @@ public class BigDamagable : MonoBehaviour, IKickable, IDashable
         }
     }
 
-    /// <summary>
-    /// The function to call when this is kicked
-    /// </summary>
-    public void Kicked()
+    public void ApplyConditionalDamage(Type type)
     {
-        if(collisionDamage.ContainsKey(typeof(PlayerKick)))
+        if(conditionalDamage.ContainsKey(type))
         {
-            ApplyDamage(collisionDamage[typeof(PlayerKick)]);
-        }
-    }
-
-    /// <summary>
-    /// The function to call when this is dashed into
-    /// </summary>
-    public void Dashed()
-    {
-        if (collisionDamage.ContainsKey(typeof(PlayerMovement)))
-        {
-            ApplyDamage(collisionDamage[typeof(PlayerMovement)]);
+            ApplyDamage(conditionalDamage[type]);
         }
     }
 }

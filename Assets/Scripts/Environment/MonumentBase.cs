@@ -5,10 +5,7 @@ using UnityEngine;
 public class MonumentBase : MonoBehaviour
 {
     [SerializeField]
-    private Health health;
-    [SerializeField]
-    [Tooltip("The amount of damage you want litter to cause.")]
-    private int litterDamage;
+    private BigDamagable damagable;
 
     // Take 331 if you dont know what sets are!
     // Or Google it.
@@ -20,7 +17,7 @@ public class MonumentBase : MonoBehaviour
         if (throwableObj != null && throwableIdSet.Add(throwableObj.GetInstanceID()))
         {
             Debug.Log("Yeah you littered");
-            health.DamageNonFatal(litterDamage);
+            damagable.ApplyConditionalDamage(typeof(Throwable));
         }
     }
 }

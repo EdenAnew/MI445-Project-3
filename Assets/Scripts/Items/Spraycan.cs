@@ -137,7 +137,7 @@ public class Spraycan : Throwable
 
             instanceMaterial.color = decalColor;
 
-            Debug.Log("Yeah idk the object should be created.");
+            if (hit.collider.gameObject.TryGetComponent<ISprayable>(out ISprayable sprayable)) sprayable.Sprayed();
         }
     }
 

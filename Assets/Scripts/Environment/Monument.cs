@@ -6,8 +6,9 @@ using UnityEngine;
 [RequireComponent(typeof(Crime))]
 [RequireComponent(typeof(BigDamagable))]
 [RequireComponent(typeof(Health))]
-public class Monument : MonoBehaviour
+public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable
 {
+    [Header("General")]
     [SerializeField]
     [Tooltip("The amount of health that health must be less than or equal to for the monument to count as desecrated")]
     private int desecrationHealth = 200;
@@ -20,12 +21,21 @@ public class Monument : MonoBehaviour
     [Tooltip("Scoring for when the monument is destroyed.")]
     Scorable destructionScoring;
 
+    [Header("Spraycan Specific Events")]
+    [SerializeField]
+    [Tooltip("The number of spray decals that need to be applied to this before it takes damage.")]
+    private int sprayDecalCount = 80;
+    // Counter
+    private int currentSprayDecalCount = 0;
+
+    BigDamagable damagable;
     Crime crime;
     bool destroyed = false;
     bool desecrated = false;
 
     private void Start()
     {
+        damagable = GetComponent<BigDamagable>();
         crime = GetComponent<Crime>();
     }
 
@@ -80,5 +90,25 @@ public class Monument : MonoBehaviour
         desecrationScoring.Score();
         crime.CommitCrime();
 
+    }
+
+    public void Kicked()
+    {
+        damagable.ApplyConditionalDamage(typeof(PlayerKick));
+    }
+
+    public void Dashed()
+    {
+        damagable.ApplyConditionalDamage(typeof(PlayerMovement));
+    }
+
+    public void Sprayed()
+    {
+        currentSprayDecalCount++;
+        if (currentSprayDecalCount >= sprayDecalCount)
+        {
+            currentSprayDecalCount = 0;
+            damagable.ApplyConditionalDamage(typeof(Spraycan));
+        }
     }
 }
