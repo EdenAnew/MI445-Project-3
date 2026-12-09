@@ -38,6 +38,9 @@ public class Main : MonoBehaviour
         }
     }
 
+    static private bool _GameEnded = false;
+    static public bool GameEnded { get { return _GameEnded; } }
+
     private InputMap inputMap;
     private InputAction pauseInput;
     private InputAction returnInput;
@@ -49,6 +52,7 @@ public class Main : MonoBehaviour
 
         // Static pause state and timeScale survive LoadScene; clear them on boot.
         _Paused = false;
+        _GameEnded = false;
         Time.timeScale = 1f;
         if (pauseUI != null)
             pauseUI.SetActive(false);
@@ -83,6 +87,7 @@ public class Main : MonoBehaviour
 
     void Update()
     {
+        if (_GameEnded) return;
         if (Paused && returnInput.WasPressedThisFrame()) RESUME_GAME();
         else if (!Paused && pauseInput.WasPressedThisFrame()) PAUSE_GAME();
     }
@@ -90,7 +95,15 @@ public class Main : MonoBehaviour
     // if the application is not focused, pause the game
     void OnApplicationFocus(bool focused)
     {
-        if (!focused && !Paused) PAUSE_GAME();
+        if (!focused && !Paused && !_GameEnded) PAUSE_GAME();
+    }
+
+    // on win/loss, freeze gameplay and free the cursor; pausing is disabled until the scene reloads
+    static public void END_GAME()
+    {
+        _GameEnded = true;
+        CursorCaptured = false;
+        Time.timeScale = 0f;
     }
 
     // on pause, show and free the cursor
@@ -111,6 +124,7 @@ public class Main : MonoBehaviour
     static public void RESTART_GAME()
     {
         _Paused = false;
+        _GameEnded = false;
         Time.timeScale = 1f;
         if (S != null && S.pauseUI != null)
             S.pauseUI.SetActive(false);
