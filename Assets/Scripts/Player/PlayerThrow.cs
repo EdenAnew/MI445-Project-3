@@ -138,7 +138,9 @@ public class PlayerThrow : MonoBehaviour
         {
             Debug.Log("Applied");
             attachedThrow.rb.velocity = Vector3.zero;
-            attachedThrow.rb.AddForce(transform.position*1.5f, ForceMode.Impulse);
+            attachedThrow.rb.angularVelocity = Vector3.zero;
+
+            attachedThrow.transform.position = transform.position;
             insideOfSomething = false;
         }
 
