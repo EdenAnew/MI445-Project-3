@@ -44,6 +44,8 @@ public class Spraycan : Throwable
     [Tooltip("The max number of spray decals that can exist in the scene.")]
     private int maxNumberOfDecals = 100;
 
+    // Parent for decals
+    private GameObject decalParent;
 
     // Based upon spawn interval
     bool allowedToSpray = true;
@@ -68,10 +70,17 @@ public class Spraycan : Throwable
     private Material instanceMaterial;
 
     // Used so not every decal is fighting forever
-    private float zOffset = 0.0001f;
+    private const float ZOffsetConstant = 0.00001f;
+    private float zOffset = ZOffsetConstant;
+    // Used to reset z offset
+    private int numberOfCalls = 0;
 
     private void Awake()
     {
+        decalParent = new GameObject();
+        decalParent.name = "SprayDecalParent";
+        decalParent.transform.position = Vector3.zero;
+
         inputMap = new InputMap();
         decalQueue = new Queue<GameObject>(maxNumberOfDecals);
 
@@ -95,9 +104,13 @@ public class Spraycan : Throwable
             Debug.Log("You clicked spray and were allowed to spray!");
             Spray();
             AllowToSprayAgain();
+            TryResetZOffset();
         }
     }
 
+    /// <summary>
+    /// Spraying logic
+    /// </summary>
     void Spray()
     {
         if(Physics.Raycast(sprayPoint.position, sprayPoint.forward, out RaycastHit hit, range, paintableLayers))
@@ -111,7 +124,7 @@ public class Spraycan : Throwable
             decalQueue.Enqueue(decal);
 
             // Stupid z-offsetting
-            zOffset += 0.00001f;
+            zOffset += ZOffsetConstant;
             // The + hit.normal part moves it a little bit off the wall, but no z-fighting.
             decal.transform.position = hit.point + (hit.normal * zOffset);
 
@@ -128,6 +141,10 @@ public class Spraycan : Throwable
         }
     }
 
+    /// <summary>
+    /// Tracks when we're allowed to spray again
+    /// </summary>
+    /// <returns></returns>
     IEnumerator AllowToSprayAgain()
     {
         allowedToSpray = false;
@@ -135,10 +152,27 @@ public class Spraycan : Throwable
         allowedToSpray = true;
     }
 
+    /// <summary>
+    /// Resets the z-offset dependent on how many times its been called.
+    /// </summary>
+    void TryResetZOffset()
+    {
+        numberOfCalls++;
+        // Resets zOffset to original value
+        // Which the oldest thing in the pool should have the first time this is called
+        if (numberOfCalls >= maxNumberOfDecals)
+            zOffset = ZOffsetConstant;
+    }
+
+    /// <summary>
+    /// Instantiates the decal object with proper settings
+    /// </summary>
+    /// <returns>The decal object</returns>
     GameObject CreateSprayDecal()
     {
         GameObject sprayDecal = Instantiate(decalPrefab);
         sprayDecal.SetActive(false);
+        sprayDecal.transform.parent = decalParent.transform;
         sprayDecal.transform.localScale *= decalScaler;
         return sprayDecal;
     }
