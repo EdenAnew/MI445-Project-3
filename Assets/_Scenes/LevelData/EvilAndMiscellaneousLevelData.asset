@@ -14,12 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: EvilAndMiscellaneous
   levelName: EvilAndMiscellaneousTestingScene
+  sceneName: 
   minimumScore: 100
+  prerequisiteLevels: []
   levelSplash: {fileID: 0}
-  starScoreThresholds:
-  - 0
-  - 0
-  - 0
-  - 0
-  - 0
-  sceneName:
+  starScoreThresholds: 14000000280000003c0000005000000064000000
