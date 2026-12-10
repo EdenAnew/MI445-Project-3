@@ -9,6 +9,11 @@ public class PlayerKick : MonoBehaviour
     InputAction kickInput;
     Collider kickColl;
     Transform camTransform;
+
+    // Whether or not the kick is kicking
+    public bool IsKicking { get { return kicking; } private set { IsKicking = kicking; } }
+    private bool kicking = false;
+
     [Tooltip("How long the kick should stay active")]
     [SerializeField] float kickDuration;
     [Tooltip("How hard the kick should knock stuff back")]
@@ -62,6 +67,7 @@ public class PlayerKick : MonoBehaviour
         kickColl.enabled = true;
         kickAnimGO.SetActive(true);
         kickAnim.Play("Kick");
+        kicking = true;
         yield return new WaitForSeconds(hitWaitTimer);
         if(kickHit) AkUnitySoundEngine.PostEvent("kickHit", gameObject);
         else AkUnitySoundEngine.PostEvent("kickMiss", gameObject);
@@ -69,6 +75,7 @@ public class PlayerKick : MonoBehaviour
         yield return new WaitForSeconds(kickDuration);
         kickAnimGO.SetActive(false);
         kickHit = false;
+        kicking = false;
     }
 
     private void OnTriggerEnter(Collider other)
