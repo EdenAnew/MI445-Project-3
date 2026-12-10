@@ -122,7 +122,11 @@ public class Enemy : MonoBehaviour
     void FollowTarget()
     {
         lastKnownPosition = Vector3.zero;
-        navAgent.SetDestination(target.transform.position);
+
+        // Keeps old path if player not in reachable spot!
+        NavMeshPath navPath = new NavMeshPath();
+        if (navAgent.CalculatePath(target.transform.position, navPath) && navPath.status == NavMeshPathStatus.PathComplete)
+            navAgent.SetDestination(target.transform.position);
     }
 
     /// <summary>
@@ -131,7 +135,9 @@ public class Enemy : MonoBehaviour
     /// <param name="position">The destination the enemy is moving towards</param>
     void NavigateToNonTarget(Vector3 position)
     {
-        navAgent.SetDestination(position);
+        NavMeshPath navPath = new NavMeshPath();
+        if (navAgent.CalculatePath(target.transform.position, navPath) && navAgent.pathStatus == NavMeshPathStatus.PathComplete)
+            navAgent.SetDestination(position);
     }
 
     /// <summary>
