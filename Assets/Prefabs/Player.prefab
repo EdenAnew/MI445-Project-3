@@ -541,7 +541,7 @@ MonoBehaviour:
   camPos: {fileID: 1477994691989187598}
   collisionDetection:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 1537
   offset: 3
   lookSpeed: 15
 --- !u!114 &-9069930160120853263
