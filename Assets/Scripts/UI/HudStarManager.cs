@@ -12,6 +12,8 @@ public class HudStarManager : MonoBehaviour
     [SerializeField] GameObject[] stars = new GameObject[5];
 
     int currentScore = 0;
+    int currentStarLevel = 0;
+    bool synced = false;
 
     void OnEnable()
     {
@@ -51,13 +53,29 @@ public class HudStarManager : MonoBehaviour
 
         int[] thresholds = levelData != null ? levelData.StarScoreThresholds : null;
 
+        int earned = 0;
         for (int i = 0; i < stars.Length; i++)
         {
             if (stars[i] == null)
                 continue;
 
             int threshold = thresholds != null && i < thresholds.Length ? thresholds[i] : int.MaxValue;
-            stars[i].SetActive(currentScore >= threshold);
+            bool unlocked = currentScore >= threshold;
+            stars[i].SetActive(unlocked);
+            if (unlocked) earned++;
         }
+
+        if (synced && earned > currentStarLevel)
+            PlayStarGained(earned);
+
+        currentStarLevel = earned;
+        synced = true;
+    }
+
+    void PlayStarGained(int starLevel)
+    {
+        AkUnitySoundEngine.SetRTPCValue("StarLevel", starLevel, gameObject);
+        AkUnitySoundEngine.SetSwitch("MaxStars", starLevel >= 5 ? "Yes" : "No", gameObject);
+        AkUnitySoundEngine.PostEvent("starSound", gameObject);
     }
 }

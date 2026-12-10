@@ -10,6 +10,7 @@ public class Throwable : MonoBehaviour, I_Interactable
     [Tooltip("The description text/name for this throwable.")]
     private string localDescriptionText;
     public string DescriptionText { get { return localDescriptionText; } }
+    public bool thrown;
 
     [HideInInspector]
     public Rigidbody rb;
@@ -27,6 +28,7 @@ public class Throwable : MonoBehaviour, I_Interactable
         get { return held; }
         set { held = value; }
     }
+    
 
     virtual protected void Start()
     {
@@ -66,5 +68,6 @@ public class Throwable : MonoBehaviour, I_Interactable
         rb.isKinematic = false;
         rb.AddForce(throwDirection * throwMultiplier + Vector3.up * upForceMultiplier, ForceMode.Impulse);
         CurrentlyHeld = false;
+        thrown = true;
     }
 }
