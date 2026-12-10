@@ -175,10 +175,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4331c0fe11cce7c4e968670f5837f442, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  kickDuration: 0.35
+  kickDuration: 0.25
   kickForce: 10
   kickUpwardForce: 0.25
-  kickCooldown: 2.5
+  kickCooldown: 0.25
   kickAnimGO: {fileID: 5148804855489210854}
 --- !u!1 &7095471284012725076
 GameObject:
@@ -353,6 +353,8 @@ GameObject:
   - component: {fileID: 5155898100491129163}
   - component: {fileID: -8403558226188267941}
   - component: {fileID: 3442991218045108137}
+  - component: {fileID: 3510665173191248029}
+  - component: {fileID: 3487440748872429114}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -400,17 +402,17 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 5a37cfa87cef0cde7ab010b1eda374d8, type: 3}
   soundJump: {fileID: 8300000, guid: b64b27704dded8814bad8886e4435d67, type: 3}
   soundLand: {fileID: 8300000, guid: 3170694e815b20396b0817db214a9d26, type: 3}
-  walkSpeed: 9
-  jumpImpulse: 12
+  walkSpeed: 12
+  jumpImpulse: 8
   momentum: 0.1
   coyoteTimeGracePeriod: 0.15
-  dashSpeed: 15
-  dashDuration: 0.5
+  dashSpeed: 30
+  dashDuration: 0.1
   dashcooldown: 0
   maxDashCharges: 3
-  currentDashCharges: 3
-  risingGravity: 4
-  fallingGravity: 6
+  currentDashCharges: 999
+  risingGravity: 3
+  fallingGravity: 5
   lingerAtApexGravity: 0.9
   lingeringAirWindow: 0.3
   defaultGrav: 1
@@ -437,10 +439,10 @@ MonoBehaviour:
   invertY: 0
   useLookTilt: 1
   useDynamicFOV: 1
-  lookSensitivity: 4
+  lookSensitivity: 21.56
   topViewBoundary: 85
   bottomViewBoundary: 75
-  lookTiltMagnitude: 2.2
+  lookTiltMagnitude: 1
   lookTiltSpeed: 3
   dynamicFOVMagnitude: 12
   dashFOVSpeed: 3.5
@@ -509,6 +511,38 @@ MonoBehaviour:
   groupIdInternal: 0
   valueGuidInternal: 
   groupGuidInternal: 
+--- !u!114 &3510665173191248029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7277694511423696242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c287a086d7aa01a4f811c41e2f7da57c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  camPos: {fileID: 1477994691989187598}
+  interactDistance: 3
+--- !u!114 &3487440748872429114
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7277694511423696242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 078dba41b77bc354ab446b90b6910823, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  camPos: {fileID: 1477994691989187598}
+  collisionDetection:
+    serializedVersion: 2
+    m_Bits: 0
+  offset: 3
+  lookSpeed: 15
 --- !u!1 &8097296764137789741
 GameObject:
   m_ObjectHideFlags: 0

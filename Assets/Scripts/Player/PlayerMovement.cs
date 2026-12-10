@@ -261,4 +261,9 @@ public class PlayerMovement : MonoBehaviour
         currentDashCharges = Mathf.Clamp(currentDashCharges + val, 0, maxDashCharges);
         OnDashChargesChanged?.Invoke(currentDashCharges, maxDashCharges);
     }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (dashing && collision.gameObject.TryGetComponent<IDashable>(out IDashable dashable)) dashable.Dashed();
+    }
 }

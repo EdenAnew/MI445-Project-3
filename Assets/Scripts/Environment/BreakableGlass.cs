@@ -1,10 +1,16 @@
 using UnityEngine;
 
+
+[RequireComponent(typeof(Scorable))]
+[RequireComponent(typeof(Crime))]
 [RequireComponent(typeof(Collider))]
 public class BreakableGlass : MonoBehaviour, IKickable
 {
     [SerializeField] private GameObject glass;
     [SerializeField] private GameObject brokenGlass;
+
+    Scorable scoringComponent;
+    Crime crimeComponent;
 
     private Collider breakTrigger;
     private int throwableLayer;
@@ -21,6 +27,9 @@ public class BreakableGlass : MonoBehaviour, IKickable
     {
         brokenGlass.SetActive(false);
         glass.SetActive(true);
+
+        scoringComponent = GetComponent<Scorable>();
+        crimeComponent = GetComponent<Crime>();
     }
 
     // Throwables: break the moment they enter.
@@ -46,6 +55,8 @@ public class BreakableGlass : MonoBehaviour, IKickable
     void Break()
     {
         broken = true;
+        scoringComponent.Score();
+        crimeComponent.CommitCrime();
 
         glass.SetActive(false);       // also removes the solid collider, so the player can pass
         brokenGlass.SetActive(true);
