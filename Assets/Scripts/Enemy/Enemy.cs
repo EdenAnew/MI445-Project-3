@@ -219,6 +219,19 @@ public class Enemy : MonoBehaviour
         lastKnownPosition = target.transform.position;
     }
 
+
+    /// <summary>
+    /// Catching the player loses the level.
+    /// </summary>
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.collider.GetComponentInParent<PlayerMovement>() == null)
+            return;
+
+        if (LevelManager.instance != null)
+            LevelManager.instance.LevelLost();
+    }
+
     /// <summary>
     /// Gives the enemy permanent player awareness
     /// </summary>

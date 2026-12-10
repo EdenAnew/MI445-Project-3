@@ -1,0 +1,51 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Bomb : MonoBehaviour
+{
+    private IllegalThrowable illegalThrowable;
+    [SerializeField] private float bombTime = 3f;
+    
+    [SerializeField] private float radius = 5f;
+    [SerializeField] private float force = 700f;
+
+    private void Start()
+    {
+        illegalThrowable = GetComponent<IllegalThrowable>();
+    }
+
+    void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.tag == "Ground" && illegalThrowable.thrown)
+        {
+            StartCoroutine(StartBombTimer());
+            illegalThrowable.thrown = false;
+        }
+    }
+
+    private IEnumerator StartBombTimer()
+    {
+        yield return new WaitForSeconds(bombTime);
+        Explode();
+        
+    }
+
+    void Explode()
+    {
+        Collider[] hits = Physics.OverlapSphere(transform.position, radius);
+
+        foreach (Collider hit in hits)
+        {
+            Rigidbody rb = hit.attachedRigidbody;
+            if (rb != null)
+            {
+                rb.AddExplosionForce(force, transform.position, radius);
+            }
+        }
+        
+        Destroy(gameObject);
+    }
+
+}

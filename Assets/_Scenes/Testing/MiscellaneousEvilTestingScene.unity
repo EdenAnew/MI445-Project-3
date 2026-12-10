@@ -7004,9 +7004,8 @@ GameObject:
   m_IsActive: 0
 --- !u!4 &717877088
 Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 1608040334140803416, guid: 8d988c1edc501df459ec3b21819ebd60, type: 3}
+  m_PrefabInstance: {fileID: 5509578153804939263}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 717877087}
   serializedVersion: 2

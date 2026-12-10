@@ -7,6 +7,7 @@
 					<ObjectInclusionList>
 						<ObjectRef Name="swooshDown" ID="{B6B9C218-D822-438E-9C58-7B8BD5834C37}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="kickMiss" ID="{80F2E3C8-4928-43DC-98FF-1D14C66015E9}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="starSound" ID="{B0D105AD-D45E-4431-AED6-30F0E0DA1691}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="enemyAlert" ID="{AAA20E93-A773-47A7-86F1-8E9CA6D39A7E}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Land" ID="{AC33F391-17F3-47FF-BB2C-49A80B4E4073}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="dash" ID="{83D93BAA-3A90-4882-A3A9-5FADCB20B3E8}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>

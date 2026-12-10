@@ -55,7 +55,7 @@ public class PlayerKick : MonoBehaviour
 
     private void Update()
     {
-        if (kickInput.WasPressedThisFrame() && Time.time >= nextKickTime)
+        if (LevelManager.GameActive && kickInput.WasPressedThisFrame() && Time.time >= nextKickTime)
         {
             StartCoroutine(Kicking());
         }

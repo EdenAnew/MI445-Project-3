@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Scenes/Production/Level_Monument.unity
     guid: 8f8c0be808ba4da40a0af290bd488d6e
+  - enabled: 1
+    path: Assets/_Scenes/Testing/JohnHUDimplementation.unity
+    guid: b565486758e51304aa893abdf0adeacf
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: 2d8289e8e925014459f18b2ac0ae2087, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 94d094c272f468ce7a1b03656ef0c374, type: 3}

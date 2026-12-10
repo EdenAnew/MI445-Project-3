@@ -171,6 +171,14 @@ MonoBehaviour:
   _crimeInfo:
     main: 0
     type: 1
+  popupParticlePool:
+  - {fileID: 6199174249386104647, guid: f6f6dc77d84596f41b50e538e341e408, type: 3}
+  - {fileID: 8170638932147737218, guid: a4d3ae2795d61e841b499d167c70d24f, type: 3}
+  - {fileID: 2511414253773355390, guid: 7c802f68a0fb762419c772297df3adce, type: 3}
+  - {fileID: 2882268308788286523, guid: 2085addca16d82a42b8370ab57b577f7, type: 3}
+  - {fileID: 1622046429279381624, guid: fa9cf3ba5b7ade8409bf18f9550298c1, type: 3}
+  - {fileID: 6329571317128716331, guid: 8e3042fd2fdb94749904629b88159e5f, type: 3}
+  popupOffset: {x: 0, y: 1, z: 0}
 --- !u!114 &-2613308331121615062
 MonoBehaviour:
   m_ObjectHideFlags: 0

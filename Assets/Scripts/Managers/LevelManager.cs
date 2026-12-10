@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Globalization;
 using UnityEngine;
 using UnityEngine.UI;
@@ -25,6 +26,28 @@ public class LevelManager: MonoBehaviour
     [SerializeField] GameObject victoryPanel;
     [SerializeField] GameObject bustedPanel;
 
+    [Header("Start Countdown")]
+    [Tooltip("Seconds counted down before the level begins (3 = '3, 2, 1, GO!')")]
+    [SerializeField] int countdownSeconds = 3;
+    [Tooltip("Text shown when the countdown finishes")]
+    [SerializeField] string countdownGoText = "GO!";
+    [Tooltip("How long the GO text stays on screen after the level begins")]
+    [SerializeField] float countdownGoDisplayTime = 0.75f;
+    [SerializeField] TextMeshProUGUI countdownText;
+
+    [Header("Game Over")]
+    [Tooltip("Found in the scene automatically if left empty")]
+    [SerializeField] GameOverScreen gameOverScreen;
+
+    private bool countdownFinished = false;
+    private bool levelEnded = false;
+
+    /// <summary>
+    /// True between the end of the start countdown and the level being won or lost.
+    /// Defaults to true in scenes without a LevelManager so test scenes stay playable.
+    /// </summary>
+    public static bool GameActive => instance == null || (instance.countdownFinished && !instance.levelEnded);
+
 
     // Has the main crime been committed?
     private bool mainCrimeCommitted = false;
@@ -50,8 +73,44 @@ public class LevelManager: MonoBehaviour
         gameTimeSeconds = gameTimeMinutes * 60;
         ScoreToText(0);
 
-        // Maybe change later, good for testing, though
+        if (gameOverScreen == null)
+            gameOverScreen = FindObjectOfType<GameOverScreen>(true);
+        if (gameOverScreen != null)
+            gameOverScreen.Hide();
+        else
+            Debug.LogWarning("LevelManager: No GameOverScreen in the scene, so no victory/defeat screen will show.");
+
+        StartCoroutine(StartCountdown());
+    }
+
+    /// <summary>
+    /// Counts down before the level begins, then starts the game timer
+    /// and allows player input. Uses scaled time so pausing also pauses the countdown.
+    /// </summary>
+    IEnumerator StartCountdown()
+    {
+        startGame = false;
+        countdownFinished = false;
+
+        if (countdownText != null)
+            countdownText.gameObject.SetActive(true);
+
+        for (int i = countdownSeconds; i > 0; i--)
+        {
+            if (countdownText != null)
+                countdownText.text = i.ToString();
+            yield return new WaitForSeconds(1f);
+        }
+
+        countdownFinished = true;
         startGame = true;
+
+        if (countdownText != null)
+        {
+            countdownText.text = countdownGoText;
+            yield return new WaitForSeconds(countdownGoDisplayTime);
+            countdownText.gameObject.SetActive(false);
+        }
     }
 
     void Update()
@@ -80,15 +139,20 @@ public class LevelManager: MonoBehaviour
     }
 
     /// <summary>
-    /// Called when the level is lost.
+    /// Called when the level is lost (timer ran out or the player was caught).
     /// </summary>
-    void LevelLost()
+    public void LevelLost()
     {
         Debug.Log("You just lost.");
 
         Time.timeScale = 0;
         startGame = false;
         bustedPanel.SetActive(true);
+        if (levelEnded)
+            return;
+
+        Debug.Log("You just lost.");
+        EndLevel(false);
     }
 
     /// <summary>
@@ -96,9 +160,11 @@ public class LevelManager: MonoBehaviour
     /// </summary>
     void LevelWon()
     {
-        // insert future logic when time runs out, player caught
+        if (levelEnded)
+            return;
+
         Debug.Log("You just won.");
-        startGame = false;
+        EndLevel(true);
 
         // Probably temp code. I'm tired.
         int totalScore = 0;
@@ -114,6 +180,22 @@ public class LevelManager: MonoBehaviour
 
         // TESTING CODE 1 - PLEASE REMOVE IF NOT COMMENTED
         //testPrerequsites.AttemptUpdateText();
+    }
+
+    /// <summary>
+    /// Stops the level, freezes gameplay, and shows the results screen.
+    /// </summary>
+    void EndLevel(bool won)
+    {
+        levelEnded = true;
+        startGame = false;
+        StopAllCoroutines();
+        if (countdownText != null)
+            countdownText.gameObject.SetActive(false);
+
+        Main.END_GAME();
+        if (gameOverScreen != null)
+            gameOverScreen.Show(won);
     }
 
     /// <summary>
