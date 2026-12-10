@@ -241,6 +241,17 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="starSound" ID="{B0D105AD-D45E-4431-AED6-30F0E0DA1691}">
+							<ChildrenList>
+								<Action Name="" ID="{673E0F91-D8DF-4E79-8B70-4018423BA916}" ShortID="125751589">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="StarSounds" ID="{B828A3E1-609E-4D22-9C2A-21AAA271A7E6}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
