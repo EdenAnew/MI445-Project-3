@@ -7,6 +7,7 @@ TagManager:
   - Ground
   - Kick
   - BuildingTrigger
+  - oilbarrel
   layers:
   - Default
   - TransparentFX
