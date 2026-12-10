@@ -153,9 +153,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   localDescriptionText: Crumpled Paper
+  thrown: 0
   rb: {fileID: 0}
   throwMultiplier: 20
   upForceMultiplier: 5
+  rotateTowardsCamera: 0
 --- !u!114 &-7255055289731477305
 MonoBehaviour:
   m_ObjectHideFlags: 0

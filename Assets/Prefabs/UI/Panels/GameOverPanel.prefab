@@ -1787,6 +1787,7 @@ GameObject:
   - component: {fileID: 1325489747399938863}
   - component: {fileID: 5116909816325295931}
   - component: {fileID: 3978834929688997867}
+  - component: {fileID: 9155065232324087570}
   m_Layer: 5
   m_Name: DefeatSwoosh
   m_TagString: Untagged
@@ -1869,6 +1870,27 @@ MonoBehaviour:
   speed: 220
   color: {r: 1, g: 1, b: 1, a: 1}
   sparkSprite: {fileID: 0}
+--- !u!95 &9155065232324087570
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6767410097394563790}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8e588a435e0bcfe4aa1d955a2904fc3d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 2
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &6849223493254971621
 GameObject:
   m_ObjectHideFlags: 0
@@ -2107,6 +2129,7 @@ GameObject:
   - component: {fileID: 927722682870199817}
   - component: {fileID: 5981838844933399546}
   - component: {fileID: 4718203956127740385}
+  - component: {fileID: 2664302855120645610}
   m_Layer: 5
   m_Name: VictorySwoosh
   m_TagString: Untagged
@@ -2166,9 +2189,9 @@ MonoBehaviour:
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 2
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 3
+  m_FillAmount: -0
+  m_FillClockwise: 0
+  m_FillOrigin: 2
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
 --- !u!114 &4718203956127740385
@@ -2189,6 +2212,27 @@ MonoBehaviour:
   speed: 220
   color: {r: 1, g: 1, b: 1, a: 1}
   sparkSprite: {fileID: 0}
+--- !u!95 &2664302855120645610
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7259512887634980091}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8e588a435e0bcfe4aa1d955a2904fc3d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 2
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &8357950731813941769
 GameObject:
   m_ObjectHideFlags: 0
