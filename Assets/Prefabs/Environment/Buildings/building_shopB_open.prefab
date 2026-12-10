@@ -71,9 +71,9 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: 118b5eb3cf76cfc2eafa5b9280c331e1, type: 2}
-  - {fileID: 2100000, guid: a964c4cadcd8855f5972c443f2782e7e, type: 2}
-  - {fileID: 2100000, guid: 2729c88dc64708b84925fad0f4f0ddd4, type: 2}
-  - {fileID: 2100000, guid: e45d5229f5292d1cb98e994178c76014, type: 2}
+  - {fileID: 2100000, guid: 8462345ec49526250aefcea20f451a06, type: 2}
+  - {fileID: 2100000, guid: 56b713c94541a2df2bc523e8516472ec, type: 2}
+  - {fileID: 2100000, guid: da86652cd3a0b35e896fe9cc3c884771, type: 2}
   - {fileID: 2100000, guid: 2b75ff7ff2e3715a0a3a8d74112de1a0, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
@@ -2837,7 +2837,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 2729c88dc64708b84925fad0f4f0ddd4, type: 2}
+  - {fileID: 2100000, guid: 56b713c94541a2df2bc523e8516472ec, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3101,7 +3101,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3838450205275312008, guid: 0f732ad24e8161d45917003a750ca732, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -14.8
+      value: -14.83
       objectReference: {fileID: 0}
     - target: {fileID: 3838450205275312008, guid: 0f732ad24e8161d45917003a750ca732, type: 3}
       propertyPath: m_LocalPosition.y

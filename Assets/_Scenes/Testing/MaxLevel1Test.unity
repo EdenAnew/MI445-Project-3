@@ -11571,6 +11571,8 @@ MonoBehaviour:
   _crimeInfo:
     main: 0
     type: 4
+  popupParticlePool: []
+  popupOffset: {x: 0, y: 1, z: 0}
 --- !u!114 &209437391
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15282,7 +15284,7 @@ PrefabInstance:
       objectReference: {fileID: 1445316055}
     - target: {fileID: 297415008037635056, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_VersionIndex
-      value: 212
+      value: 254
       objectReference: {fileID: 0}
     - target: {fileID: 463457095431108709, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_Mesh
@@ -43218,7 +43220,7 @@ PrefabInstance:
       objectReference: {fileID: 1389518528}
     - target: {fileID: 297415008037635056, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_VersionIndex
-      value: 212
+      value: 254
       objectReference: {fileID: 0}
     - target: {fileID: 463457095431108709, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_Mesh
@@ -50448,6 +50450,8 @@ MonoBehaviour:
   _crimeInfo:
     main: 0
     type: 0
+  popupParticlePool: []
+  popupOffset: {x: 0, y: 1, z: 0}
 --- !u!114 &1198869298
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65557,6 +65561,8 @@ MonoBehaviour:
   _crimeInfo:
     main: 0
     type: 4
+  popupParticlePool: []
+  popupOffset: {x: 0, y: 1, z: 0}
 --- !u!114 &1496284744
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -72356,6 +72362,8 @@ MonoBehaviour:
   _crimeInfo:
     main: 0
     type: 0
+  popupParticlePool: []
+  popupOffset: {x: 0, y: 1, z: 0}
 --- !u!114 &1673272747
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -72510,6 +72518,8 @@ MonoBehaviour:
   _crimeInfo:
     main: 0
     type: 4
+  popupParticlePool: []
+  popupOffset: {x: 0, y: 1, z: 0}
 --- !u!114 &1675648171
 MonoBehaviour:
   m_ObjectHideFlags: 0
