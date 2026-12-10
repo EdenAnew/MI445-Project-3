@@ -81352,6 +81352,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5679451218687154448, guid: 00a5f13aaa0b1dd23a4f70f54b684eec, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: ee073f923b92ec14293e3991bb131898, type: 2}
     - target: {fileID: 8835462936130756061, guid: 00a5f13aaa0b1dd23a4f70f54b684eec, type: 3}
       propertyPath: m_Name
       value: building_small_closed (1)
@@ -133804,6 +133808,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5679451218687154448, guid: 00a5f13aaa0b1dd23a4f70f54b684eec, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: ee073f923b92ec14293e3991bb131898, type: 2}
     - target: {fileID: 8835462936130756061, guid: 00a5f13aaa0b1dd23a4f70f54b684eec, type: 3}
       propertyPath: m_Name
       value: building_small_closed (1)
@@ -160918,6 +160926,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: building_small_open
       objectReference: {fileID: 0}
+    - target: {fileID: 7460650846263838013, guid: 956d3206a229372158fe80a79d396fd4, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 49b75268a1a37e942907e2b2cb846d77, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
