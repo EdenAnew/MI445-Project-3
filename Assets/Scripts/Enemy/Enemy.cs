@@ -230,6 +230,13 @@ public class Enemy : MonoBehaviour
 
         if (LevelManager.instance != null)
             LevelManager.instance.LevelLost();
+
+        // If the collider is a player (signified by the movement script),
+        // then share player collision event
+        if (collision.gameObject.GetComponent<PlayerMovement>() != null)
+        {
+            onPlayerEnemyCollision?.Invoke();
+        }
     }
 
     /// <summary>
@@ -262,17 +269,6 @@ public class Enemy : MonoBehaviour
             enemyCollider.excludeLayers -= noCollideLayers;
         }
     }
-
-    private void OnCollisionEnter(Collision collision)
-    {
-        // If the collider is a player (signified by the movement script),
-        // then share player collision event
-        if(collision.gameObject.GetComponent<PlayerMovement>() != null)
-        {
-            onPlayerEnemyCollision?.Invoke();
-        }
-    }
-
     private void OnEnable()
     {
         EnemyManager.OnEnemyAwarenessTimer += GainPlayerAwareness;
