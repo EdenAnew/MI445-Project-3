@@ -10165,7 +10165,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 05bad78b806d3ea458303b23e4d6fd0b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  desecrationHealth: 200
+  desecrationHealth: 500
   desecrationScoring: {fileID: 138534861}
   destructionScoring: {fileID: 138534862}
   sprayDecalCount: 130
