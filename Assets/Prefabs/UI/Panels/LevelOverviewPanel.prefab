@@ -3863,6 +3863,10 @@ PrefabInstance:
       propertyPath: m_text
       value: (maybe)
       objectReference: {fileID: 0}
+    - target: {fileID: 2339900588279870582, guid: ad6837c4ee9e55243929e43a937ccb32, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4264659479260659987, guid: ad6837c4ee9e55243929e43a937ccb32, type: 3}
       propertyPath: m_SizeDelta.x
       value: 200
@@ -3873,7 +3877,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8131456476875886362, guid: ad6837c4ee9e55243929e43a937ccb32, type: 3}
       propertyPath: m_text
-      value: Coming Soon...
+      value: 'Your goal is to destory the monument, while simultaneously stacking
+        up crimes and causing havoc!
+
+
+        Theres multiple ways to destroy it
+        so be sure to experiment :)'
+      objectReference: {fileID: 0}
+    - target: {fileID: 8131456476875886362, guid: ad6837c4ee9e55243929e43a937ccb32, type: 3}
+      propertyPath: m_fontSize
+      value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 8131456476875886362, guid: ad6837c4ee9e55243929e43a937ccb32, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 8297360415601548546, guid: ad6837c4ee9e55243929e43a937ccb32, type: 3}
       propertyPath: m_Pivot.x
