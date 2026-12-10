@@ -3859,9 +3859,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5553142642315388290}
     m_Modifications:
+    - target: {fileID: 2201180796804955550, guid: ad6837c4ee9e55243929e43a937ccb32, type: 3}
+      propertyPath: m_text
+      value: (maybe)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4264659479260659987, guid: ad6837c4ee9e55243929e43a937ccb32, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 200
+      objectReference: {fileID: 0}
     - target: {fileID: 5964600319059448748, guid: ad6837c4ee9e55243929e43a937ccb32, type: 3}
       propertyPath: m_Name
       value: Objective
+      objectReference: {fileID: 0}
+    - target: {fileID: 8131456476875886362, guid: ad6837c4ee9e55243929e43a937ccb32, type: 3}
+      propertyPath: m_text
+      value: Coming Soon...
       objectReference: {fileID: 0}
     - target: {fileID: 8297360415601548546, guid: ad6837c4ee9e55243929e43a937ccb32, type: 3}
       propertyPath: m_Pivot.x

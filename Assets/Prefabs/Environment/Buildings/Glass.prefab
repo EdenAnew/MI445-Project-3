@@ -85,7 +85,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scoreInfo:
-    points: 10
+    points: 500
     description: Broken Window
     crime: 1
 --- !u!114 &587058215813505653

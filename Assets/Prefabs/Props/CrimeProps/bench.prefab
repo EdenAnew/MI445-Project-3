@@ -280,8 +280,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scoreInfo:
-    points: 0
-    description: 
+    points: 2000
+    description: BenchDestruction
     crime: 0
 --- !u!114 &2235499120994315849
 MonoBehaviour:
@@ -297,7 +297,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _crimeInfo:
     main: 0
-    type: 0
+    type: 2
   popupParticlePool:
   - {fileID: 6494575921268510604, guid: 1c5ffd5f0c21e2c4cad3436465b8bd81, type: 3}
   popupOffset: {x: 0, y: 1, z: 0}

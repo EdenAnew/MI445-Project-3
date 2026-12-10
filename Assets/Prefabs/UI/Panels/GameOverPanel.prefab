@@ -580,6 +580,7 @@ MonoBehaviour:
   victorySwoosh: {fileID: 7259512887634980091}
   defeatTitle: {fileID: 4969453767543485410}
   defeatSwoosh: {fileID: 6767410097394563790}
+  bountyText: {fileID: 1727144705921956949}
   replayButton: {fileID: 5659563688748639717}
   continueButton: {fileID: 1170378310290890217}
   continueSceneName: MainMenu
