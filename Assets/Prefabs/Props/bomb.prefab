@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7476356090737625791}
   m_Layer: 0
-  m_Name: Bomb
+  m_Name: bomb
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -107,6 +107,18 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1807587387659422049}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6915033372612323859}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3967451442000073977}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1010764908555587957}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8314666777977967272}
   m_SourcePrefab: {fileID: 100100000, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
 --- !u!4 &1723415810974511372 stripped
 Transform:
@@ -140,3 +152,84 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 145229435979250144, guid: 21fdeed8fdb68ca49bea5bc5cd0ca701, type: 3}
+--- !u!114 &6915033372612323859
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2062962127988927414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e23cb47846d3c54f9c4a1d147025440, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _crimeInfo:
+    main: 0
+    type: 3
+  popupParticlePool:
+  - {fileID: 2451216991364389855, guid: 73c610849bf17554c88968ae63360673, type: 3}
+  - {fileID: 6316635664677181536, guid: 6c3d37d3ed5481d4ea1a0db679a7cba8, type: 3}
+  - {fileID: 4871526804130214647, guid: bdd26c4495f9a654abf8fe9dfd734f34, type: 3}
+  - {fileID: 6399137539137851795, guid: 55f7ff4bc756f5b4f8f732e03cc79089, type: 3}
+  popupOffset: {x: 0, y: 1, z: 0}
+--- !u!114 &3967451442000073977
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2062962127988927414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2bbfa7a0065ccc48940a83138c5cf6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  scoreInfo:
+    points: 10
+    description: Holding Bomb
+    crime: 1
+  timeUntilScore: 1
+--- !u!54 &1010764908555587957
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2062962127988927414}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!114 &8314666777977967272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2062962127988927414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58c5d3561f945784a9de9e339ac51ad9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localDescriptionText: Bomb
+  rb: {fileID: 0}
+  throwMultiplier: 15
+  upForceMultiplier: 3

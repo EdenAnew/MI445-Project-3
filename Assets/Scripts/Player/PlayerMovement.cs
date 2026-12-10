@@ -35,6 +35,11 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField]int maxDashCharges = 3;
     [SerializeField] int currentDashCharges = 1;
 
+    /// <summary>
+    /// Broadcasts (current, max) dash charges whenever they change.
+    /// </summary>
+    public static event System.Action<int, int> OnDashChargesChanged;
+
     [Header("Parameters - Gravity")]
     [Tooltip("Gravity while player is rising; mix w/ jump impulse to effect rising feel. Typically this will be higher to reduce 'floatyness', combined w/ jump force to get desired height")]
     [SerializeField] float risingGravity;
@@ -91,6 +96,7 @@ public class PlayerMovement : MonoBehaviour
         aSource = GetComponent<AudioSource>();
         rb.useGravity = false;
         coyoteTimer = coyoteTimeGracePeriod;
+        ChangeDashCharge(0);
     }
 
     private void OnEnable()
@@ -130,6 +136,13 @@ public class PlayerMovement : MonoBehaviour
 
     private void UpdateMovementInputs()
     {
+        if (!LevelManager.GameActive)
+        {
+            movementInputVector = Vector2.zero;
+            calculatedVelocity = Vector3.zero;
+            return;
+        }
+
         // check inputs
         movementInputVector = movementInput.ReadValue<Vector2>();
         if (jumpInput.WasPressedThisFrame() && coyoteTimer > 0 && !dashing)
@@ -245,6 +258,7 @@ public class PlayerMovement : MonoBehaviour
 
     public void ChangeDashCharge(int val)
     {
-        Mathf.Clamp(currentDashCharges += val, 0, maxDashCharges);
+        currentDashCharges = Mathf.Clamp(currentDashCharges + val, 0, maxDashCharges);
+        OnDashChargesChanged?.Invoke(currentDashCharges, maxDashCharges);
     }
 }
