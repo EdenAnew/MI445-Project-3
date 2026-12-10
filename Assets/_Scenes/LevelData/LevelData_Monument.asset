@@ -15,7 +15,7 @@ MonoBehaviour:
   levelID: Level1
   levelName: Monument Madness
   sceneName: Level_Monument
-  minimumScore: 20000
+  minimumScore: 10
   prerequisiteLevels: []
   levelSplash: {fileID: 0}
-  starScoreThresholds: 204e0000409c000060ea000080380100a0860100
+  starScoreThresholds: 0a000000140000001e0000002800000032000000
