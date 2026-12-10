@@ -197,7 +197,9 @@ MonoBehaviour:
   _crimeInfo:
     main: 0
     type: 3
-  popupParticlePool: []
+  popupParticlePool:
+  - {fileID: 2451216991364389855, guid: 73c610849bf17554c88968ae63360673, type: 3}
+  - {fileID: 4871526804130214647, guid: bdd26c4495f9a654abf8fe9dfd734f34, type: 3}
   popupOffset: {x: 0, y: 1, z: 0}
 --- !u!114 &8510919986256461808
 MonoBehaviour:
@@ -212,9 +214,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scoreInfo:
-    points: 0
-    description: 
-    crime: 0
+    points: 5000
+    description: Bomb
+    crime: 1
   timeUntilScore: 1
 --- !u!114 &4620632065684690551
 MonoBehaviour:
@@ -233,6 +235,7 @@ MonoBehaviour:
   rb: {fileID: 0}
   throwMultiplier: 15
   upForceMultiplier: 3
+  rotateTowardsCamera: 0
 --- !u!114 &6954539708561172443
 MonoBehaviour:
   m_ObjectHideFlags: 0

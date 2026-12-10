@@ -1,7 +1,9 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 /// <summary>
-/// Enables filled stars on the HUD as the current level score reaches each star's threshold.
+/// Enables filled stars on the HUD as the current level score reaches each star's threshold,
+/// and swaps the player portrait to match the number of stars earned.
 /// </summary>
 public class HudStarManager : MonoBehaviour
 {
@@ -10,6 +12,12 @@ public class HudStarManager : MonoBehaviour
 
     [Tooltip("Filled star objects, from 1 star through 5 stars.")]
     [SerializeField] GameObject[] stars = new GameObject[5];
+
+    [Tooltip("Player portrait image on the HUD.")]
+    [SerializeField] Image portraitImage;
+
+    [Tooltip("Portrait sprites, from 0 stars through 5 stars.")]
+    [SerializeField] Sprite[] portraits = new Sprite[6];
 
     int currentScore = 0;
     int currentStarLevel = 0;
@@ -68,8 +76,20 @@ public class HudStarManager : MonoBehaviour
         if (synced && earned > currentStarLevel)
             PlayStarGained(earned);
 
+        UpdatePortrait(earned);
+
         currentStarLevel = earned;
         synced = true;
+    }
+
+    void UpdatePortrait(int starLevel)
+    {
+        if (portraitImage == null || portraits == null || portraits.Length == 0)
+            return;
+
+        Sprite portrait = portraits[Mathf.Clamp(starLevel, 0, portraits.Length - 1)];
+        if (portrait != null)
+            portraitImage.sprite = portrait;
     }
 
     void PlayStarGained(int starLevel)
