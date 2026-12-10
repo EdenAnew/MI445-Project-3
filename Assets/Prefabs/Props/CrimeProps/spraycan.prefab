@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 73149023466869309}
   - component: {fileID: 9076881681055293909}
   - component: {fileID: 3825230445576791927}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: spraycan
   m_TagString: Untagged
   m_Icon: {fileID: 0}

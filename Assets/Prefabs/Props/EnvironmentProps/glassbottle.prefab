@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 7295922239858199150}
   - component: {fileID: 9127316689733696779}
   - component: {fileID: -2783071547550004999}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: glassbottle
   m_TagString: Untagged
   m_Icon: {fileID: 0}

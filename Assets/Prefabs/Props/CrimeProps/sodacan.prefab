@@ -18,7 +18,7 @@ GameObject:
   - component: {fileID: 8668991037328598237}
   - component: {fileID: 2615015559037794955}
   - component: {fileID: 354256333478764938}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: sodacan
   m_TagString: Untagged
   m_Icon: {fileID: 0}

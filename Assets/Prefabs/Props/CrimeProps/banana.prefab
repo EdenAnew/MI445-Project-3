@@ -18,7 +18,8 @@ GameObject:
   - component: {fileID: -241004580593687703}
   - component: {fileID: 7620655588979314971}
   - component: {fileID: 4321183122224744139}
-  m_Layer: 0
+  - component: {fileID: -7770943384816941487}
+  m_Layer: 7
   m_Name: banana
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -289,6 +290,24 @@ Rigidbody:
   m_Constraints: 0
   m_CollisionDetection: 0
 --- !u!114 &4321183122224744139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8926831653108106739}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e1406adc05fdc5459eb9d695ba5b6c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localDescriptionText: Banana
+  thrown: 0
+  rb: {fileID: 0}
+  throwMultiplier: 20
+  upForceMultiplier: 5
+  rotateTowardsCamera: 0
+--- !u!114 &-7770943384816941487
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

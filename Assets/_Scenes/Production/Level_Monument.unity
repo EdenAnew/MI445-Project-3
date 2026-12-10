@@ -74473,7 +74473,7 @@ PrefabInstance:
       objectReference: {fileID: 2101021102}
     - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
       propertyPath: gameTimeMinutes
-      value: 4
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4303536437389220518, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
       propertyPath: m_Name
@@ -159467,6 +159467,10 @@ PrefabInstance:
     - target: {fileID: 3079959847313645631, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3889867961107770941, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+      propertyPath: currentDashCharges
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7277694511423696242, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
       propertyPath: m_Name

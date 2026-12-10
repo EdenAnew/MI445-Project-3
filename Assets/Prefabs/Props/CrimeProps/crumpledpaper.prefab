@@ -18,7 +18,7 @@ GameObject:
   - component: {fileID: -2613308331121615062}
   - component: {fileID: -1409765526564028993}
   - component: {fileID: -5275747183821700837}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: crumpledpaper
   m_TagString: Untagged
   m_Icon: {fileID: 0}
