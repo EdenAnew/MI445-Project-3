@@ -204,7 +204,8 @@ public class LevelManager: MonoBehaviour
     /// </summary>
     void CheckForMainCrime(CrimeInfo crime)
     {
-        if(crime.main)
+        Debug.Log("LevelManager got it");
+        if (crime.main)
         {
             mainCrimeCommitted = true;
             Debug.Log("GameManager: The main crime was committed!");

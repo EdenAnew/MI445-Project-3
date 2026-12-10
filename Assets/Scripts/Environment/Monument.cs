@@ -33,10 +33,11 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable
     bool destroyed = false;
     bool desecrated = false;
 
-    private void Start()
+    private void Awake()
     {
         damagable = GetComponent<BigDamagable>();
         crime = GetComponent<Crime>();
+        Debug.Log("Monument Crime Component:" + (crime == null ? " is null" : " is not null"), this);
     }
 
 
@@ -87,8 +88,9 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable
         Debug.Log("Monument Desecrated");
         desecrated = true;
 
+        Debug.Log($"crime null: {crime == null}, scoring null: {desecrationScoring == null}, started: {damagable != null}", this);
         desecrationScoring.Score();
-        crime.CommitCrime();
+        crime.CommitCrime();    
 
     }
 

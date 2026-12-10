@@ -3940,6 +3940,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1119931287981362197, guid: 5bbd5d419a5f61740bdcce99d5554ac4, type: 3}
+      propertyPath: paintableLayers.m_Bits
+      value: 513
+      objectReference: {fileID: 0}
     - target: {fileID: 2284052964920649002, guid: 5bbd5d419a5f61740bdcce99d5554ac4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -38.206394
@@ -10089,7 +10093,7 @@ MonoBehaviour:
   OnDamaged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 833075188}
+      - m_Target: {fileID: 138534866}
         m_TargetAssemblyTypeName: Monument, Assembly-CSharp
         m_MethodName: HandleHealth
         m_Mode: 0
@@ -10130,7 +10134,7 @@ MonoBehaviour:
     damageAmount: 50
     fatal: 0
   - script: {fileID: 967813286}
-    damageAmount: 0
+    damageAmount: 2147483647
     fatal: 1
   conditionalDamageCases:
   - script: {fileID: -5595107012381091787, guid: b22d38fdae74c824cb7e83a3e09415bf, type: 3}
@@ -64366,17 +64370,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 98cf4f8635ac5ea42ab960bdd79402c3, type: 3}
---- !u!114 &833075188 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 9193852642992584553, guid: 5540a428b203bc648b1864577d8c0f5e, type: 3}
-  m_PrefabInstance: {fileID: 1412079239}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 05bad78b806d3ea458303b23e4d6fd0b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &833075189 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1135666174569058971, guid: 5540a428b203bc648b1864577d8c0f5e, type: 3}
@@ -99315,8 +99308,8 @@ MonoBehaviour:
   m_IgnoreNavMeshObstacle: 1
   m_OverrideTileSize: 0
   m_TileSize: 256
-  m_OverrideVoxelSize: 0
-  m_VoxelSize: 0.16666667
+  m_OverrideVoxelSize: 1
+  m_VoxelSize: 0.11111111
   m_MinRegionArea: 2
   m_NavMeshData: {fileID: 23800000, guid: 377cf91661ab42b49b6d2a3914c5d84f, type: 2}
   m_BuildHeightMesh: 0
