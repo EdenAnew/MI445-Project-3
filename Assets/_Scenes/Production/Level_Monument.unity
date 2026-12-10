@@ -10127,7 +10127,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   collisionDamageCases:
   - script: {fileID: 7429982680322619322, guid: dd48b12052fede04a9a892a5e4cce748, type: 3}
-    damageAmount: 15
+    damageAmount: 50
     fatal: 0
   - script: {fileID: 967813286}
     damageAmount: 0
@@ -10140,10 +10140,10 @@ MonoBehaviour:
     damageAmount: 20
     fatal: 0
   - script: {fileID: 7429982680322619322, guid: dd48b12052fede04a9a892a5e4cce748, type: 3}
-    damageAmount: 50
+    damageAmount: 15
     fatal: 0
   - script: {fileID: 1827743202062323897, guid: b9bfd8c6e5999db46917c6593d464a8d, type: 3}
-    damageAmount: 75
+    damageAmount: 50
     fatal: 0
 --- !u!114 &138534866
 MonoBehaviour:
@@ -10160,7 +10160,7 @@ MonoBehaviour:
   desecrationHealth: 200
   desecrationScoring: {fileID: 833075190}
   destructionScoring: {fileID: 833075189}
-  sprayDecalCount: 80
+  sprayDecalCount: 130
 --- !u!43 &139734865
 Mesh:
   m_ObjectHideFlags: 0
@@ -60707,6 +60707,11 @@ Mesh:
     offset: 0
     size: 0
     path: 
+--- !u!1 &762420116 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3494560867457969814, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+  m_PrefabInstance: {fileID: 1547523494}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &768340965 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7369248329519364563, guid: 69d75752c03d8ba4383cec4540c1565d, type: 3}
@@ -74283,9 +74288,17 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
+      propertyPath: bustedPanel
+      value: 
+      objectReference: {fileID: 762420116}
+    - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
       propertyPath: gameTimeText
       value: 
       objectReference: {fileID: 1561731959}
+    - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
+      propertyPath: victoryPanel
+      value: 
+      objectReference: {fileID: 762420116}
     - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
       propertyPath: countdownText
       value: 
@@ -145608,7 +145621,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 705730570434891353, guid: 8d988c1edc501df459ec3b21819ebd60, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1608040334140803416, guid: 8d988c1edc501df459ec3b21819ebd60, type: 3}
       propertyPath: m_LocalPosition.x
@@ -145652,12 +145665,28 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6340963830803277986, guid: 8d988c1edc501df459ec3b21819ebd60, type: 3}
       propertyPath: spawners.Array.size
-      value: 1
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6340963830803277986, guid: 8d988c1edc501df459ec3b21819ebd60, type: 3}
+      propertyPath: enemyAwareOfPlayerTime
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 6340963830803277986, guid: 8d988c1edc501df459ec3b21819ebd60, type: 3}
+      propertyPath: temporaryExcludedLayers.m_Bits
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6340963830803277986, guid: 8d988c1edc501df459ec3b21819ebd60, type: 3}
+      propertyPath: spawners.Array.data[1].spawnTime
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 6340963830803277986, guid: 8d988c1edc501df459ec3b21819ebd60, type: 3}
       propertyPath: spawners.Array.data[0].spawnTransform
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2081833798}
+    - target: {fileID: 6340963830803277986, guid: 8d988c1edc501df459ec3b21819ebd60, type: 3}
+      propertyPath: spawners.Array.data[1].spawnTransform
+      value: 
+      objectReference: {fileID: 1835360996}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -155458,7 +155487,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8215730946102837415, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
   m_PrefabInstance: {fileID: 1547523494}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 762420116}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2082f0cdc3c343eeb60cf5446c89b7dd, type: 3}
