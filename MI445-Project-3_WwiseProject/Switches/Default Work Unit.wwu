@@ -12,6 +12,15 @@
 						<Switch Name="Outside" ID="{5C233E88-670B-4C1A-A864-3B56B40D8F8C}"/>
 					</ChildrenList>
 				</SwitchGroup>
+				<SwitchGroup Name="MaxStars" ID="{2CB51CE1-C2AC-471F-A147-F8034CC25E48}">
+					<PropertyList>
+						<Property Name="UseGameParameter" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Switch Name="No" ID="{9801CBFE-71CC-40BC-98F5-F3A45F5D5759}"/>
+						<Switch Name="Yes" ID="{2AC2665B-E906-4D24-8BA8-F3F92BE74F02}"/>
+					</ChildrenList>
+				</SwitchGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</Switches>

@@ -2555,6 +2555,232 @@
 								<ActiveSource Name="PoliceSirens" ID="{EE020F40-1E77-4F0E-A5AA-258790E37915}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
+						<SwitchContainer Name="StarSounds" ID="{B828A3E1-609E-4D22-9C2A-21AAA271A7E6}" ShortID="605942003">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="DefaultSwitchOrState">
+									<ObjectRef Name="No" ID="{9801CBFE-71CC-40BC-98F5-F3A45F5D5759}" WorkUnitID="{470CE579-8531-4948-B4BD-0789F1A206E9}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+								<Reference Name="SwitchGroupOrStateGroup">
+									<ObjectRef Name="MaxStars" ID="{2CB51CE1-C2AC-471F-A147-F8034CC25E48}" WorkUnitID="{470CE579-8531-4948-B4BD-0789F1A206E9}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="732209__soundbitersfx__walkie-talkie-beep" ID="{4DBDEB92-D2FD-4EEC-86EC-3BF05D605C8B}" ShortID="478265621">
+									<PropertyList>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="732209__soundbitersfx__walkie-talkie-beep" ID="{9D86E317-9589-4C7E-BBC9-4D57B72A0620}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.08022"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.71382"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-6</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>732209__soundbitersfx__walkie-talkie-beep.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="81790402"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<RTPC Name="" ID="{92DB01C9-FDAF-4AC4-9DD5-B5BC401D9687}" ShortID="414782212">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Pitch"/>
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="StarLevel" ID="{AEE9BF2E-90D7-47C7-B2AC-CC6C5D1C4F47}" WorkUnitID="{E4A76D54-685A-415B-A9B1-27BBF2724493}"/>
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{48986C7B-1993-46F4-90BF-818053C3D424}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="65537"/>
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Log3</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>1.99309</XPos>
+																		<YPos>0</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Exp3</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>1.99409</XPos>
+																		<YPos>50</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Exp3</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>2.05084755259287</XPos>
+																		<YPos>50</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Log3</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>2.999</XPos>
+																		<YPos>50</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Log3</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>3</XPos>
+																		<YPos>80</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Exp3</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>3.999</XPos>
+																		<YPos>80</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Log3</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>4</XPos>
+																		<YPos>110</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Exp3</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>5</XPos>
+																		<YPos>0</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="732209__soundbitersfx__walkie-talkie-beep" ID="{9D86E317-9589-4C7E-BBC9-4D57B72A0620}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SirenFadeInOut" ID="{58CCC0D6-53E8-497C-84C2-0DA05C3921D2}" ShortID="429392666">
+									<PropertyList>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>30</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="PoliceSirens" ID="{DF15BD8F-1030-4184-B755-5E81CCD44F13}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="2.26809"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="1.08601"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="5.93606"/>
+												<Property Name="TrimEnd" Type="Real64" Value="8.50523"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>6</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>PoliceSirens.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="914674671"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<EffectSlot Name="" ID="{B24A5137-85EC-4522-8605-DF86BE0F48CE}" ShortID="133040133">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="RoomVerb (Custom)" ID="{DB858FFC-A05F-44F0-975F-30EFAE4E0158}" ShortID="409964483" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+																<PropertyList>
+																	<Property Name="DryLevel" Type="Real32" Value="-10.3"/>
+																	<Property Name="ERLevel" Type="Real32" Value="-4"/>
+																	<Property Name="Quality" Type="int32" Value="12"/>
+																	<Property Name="ReverbLevel" Type="Real32" Value="-17"/>
+																	<Property Name="RoomShape" Type="Real32" Value="66"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="PoliceSirens" ID="{DF15BD8F-1030-4184-B755-5E81CCD44F13}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<GroupingInfo>
+								<GroupingBehaviorList>
+									<GroupingBehavior>
+										<ItemRef Name="732209__soundbitersfx__walkie-talkie-beep" ID="{4DBDEB92-D2FD-4EEC-86EC-3BF05D605C8B}"/>
+									</GroupingBehavior>
+									<GroupingBehavior>
+										<ItemRef Name="SirenFadeInOut" ID="{58CCC0D6-53E8-497C-84C2-0DA05C3921D2}"/>
+									</GroupingBehavior>
+								</GroupingBehaviorList>
+								<GroupingList>
+									<Grouping>
+										<SwitchRef Name="Yes" ID="{2AC2665B-E906-4D24-8BA8-F3F92BE74F02}"/>
+										<ItemList>
+											<ItemRef Name="SirenFadeInOut" ID="{58CCC0D6-53E8-497C-84C2-0DA05C3921D2}"/>
+										</ItemList>
+									</Grouping>
+									<Grouping>
+										<SwitchRef Name="No" ID="{9801CBFE-71CC-40BC-98F5-F3A45F5D5759}"/>
+										<ItemList>
+											<ItemRef Name="732209__soundbitersfx__walkie-talkie-beep" ID="{4DBDEB92-D2FD-4EEC-86EC-3BF05D605C8B}"/>
+										</ItemList>
+									</Grouping>
+								</GroupingList>
+							</GroupingInfo>
+						</SwitchContainer>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

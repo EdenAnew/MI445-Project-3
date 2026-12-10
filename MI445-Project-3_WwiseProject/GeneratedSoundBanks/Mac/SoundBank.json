@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C2949CAE-BE24-4550-80C7-97E345AECE8A}",
     "Language": "SFX",
-    "Hash": "{CD46E4D9-D068-9117-FADD-4E036E8190A4}",
+    "Hash": "{A683F4B5-E5A7-3A3A-D396-D4DD543EE419}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SoundBank",
     "ShortName": "SoundBank",
     "Path": "SoundBank.bnk",
@@ -46,6 +46,14 @@
       "Location": "Memory",
       "ShortName": "521590__fission9__hiking-boot-footsteps-on-stone.wav",
       "CachePath": "B7/{B7F515E7-F7FC-ECB4-4630-FF257A670452}.wem"
+     },
+     {
+      "Id": "81790402",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "732209__soundbitersfx__walkie-talkie-beep.wav",
+      "CachePath": "1E/{1E9DD116-31F8-EF24-4240-F460ECA5A418}.wem"
      },
      {
       "Id": "84450542",
@@ -926,6 +934,44 @@
       }
      },
      {
+      "Id": "3435678966",
+      "Name": "starSound",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\starSound",
+      "GUID": "{B0D105AD-D45E-4431-AED6-30F0E0DA1691}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.6336",
+      "DurationMax": "2.56917",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1040056040",
+         "Id": "979470758",
+         "GUID": "{2AC2665B-E906-4D24-8BA8-F3F92BE74F02}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "914674671"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "1040056040",
+         "Id": "1668749452",
+         "GUID": "{9801CBFE-71CC-40BC-98F5-F3A45F5D5759}",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "81790402"
+         }
+        ]
+       }
+      ]
+     },
+     {
       "Id": "618572120",
       "Name": "swooshDown",
       "ObjectPath": "\\Events\\Default Work Unit\\UI\\swooshDown",
@@ -1016,7 +1062,38 @@
       ]
      }
     ],
+    "GameParameters": [
+     {
+      "Id": "4126932161",
+      "Name": "StarLevel",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\StarLevel",
+      "GUID": "{AEE9BF2E-90D7-47C7-B2AC-CC6C5D1C4F47}",
+      "Min": "0",
+      "Max": "5",
+      "DefaultValue": "0"
+     }
+    ],
     "SwitchGroups": [
+     {
+      "Id": "1040056040",
+      "Name": "MaxStars",
+      "ObjectPath": "\\Switches\\Default Work Unit\\MaxStars",
+      "GUID": "{2CB51CE1-C2AC-471F-A147-F8034CC25E48}",
+      "Switches": [
+       {
+        "Id": "979470758",
+        "Name": "Yes",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MaxStars\\Yes",
+        "GUID": "{2AC2665B-E906-4D24-8BA8-F3F92BE74F02}"
+       },
+       {
+        "Id": "1668749452",
+        "Name": "No",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MaxStars\\No",
+        "GUID": "{9801CBFE-71CC-40BC-98F5-F3A45F5D5759}"
+       }
+      ]
+     },
      {
       "Id": "1229948536",
       "Name": "Environment",
@@ -1040,6 +1117,6 @@
     ]
    }
   ],
-  "FileHash": "{90123DEA-A086-BDA1-E71C-0A23DDEE97D7}"
+  "FileHash": "{60F1921D-F8EF-DC5D-681F-1BCCB7DAA597}"
  }
 }
