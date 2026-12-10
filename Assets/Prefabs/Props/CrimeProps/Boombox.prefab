@@ -49,7 +49,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scoreInfo:
-    points: 25
+    points: 2500
     description: Disturbing the Peace
     crime: 1
 --- !u!114 &7414982360368614938
