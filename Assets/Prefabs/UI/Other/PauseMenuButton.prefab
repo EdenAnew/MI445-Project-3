@@ -146,6 +146,7 @@ GameObject:
   - component: {fileID: 5832446172556363415}
   - component: {fileID: 7535233241425222750}
   - component: {fileID: 4831244658667083457}
+  - component: {fileID: 7122205410221641855}
   m_Layer: 5
   m_Name: PauseMenuButton
   m_TagString: Untagged
@@ -254,4 +255,29 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7535233241425222750}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 7122205410221641855}
+        m_TargetAssemblyTypeName: PlayUISFX, Assembly-CSharp
+        m_MethodName: PlaySFX
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &7122205410221641855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7062811788407718501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1cbeb6219d362f40a29edb9c928763a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sFX: 4
