@@ -16863,7 +16863,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scoreInfo:
-    points: 10
+    points: 100
     description: Trespassing
     crime: 1
   timeUntilScore: 1
@@ -84386,7 +84386,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scoreInfo:
-    points: 10
+    points: 100
     description: Trespassing
     crime: 1
   timeUntilScore: 1
@@ -145385,7 +145385,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scoreInfo:
-    points: 10
+    points: 100
     description: Trespassing
     crime: 1
   timeUntilScore: 1
