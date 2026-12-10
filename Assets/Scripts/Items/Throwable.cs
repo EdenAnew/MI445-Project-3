@@ -10,6 +10,7 @@ public class Throwable : MonoBehaviour, I_Interactable
     [Tooltip("The description text/name for this throwable.")]
     private string localDescriptionText;
     public string DescriptionText { get { return localDescriptionText; } }
+    public bool RotateTowardsCamera { get { return rotateTowardsCamera; } private set { rotateTowardsCamera = value; } }
     public bool thrown;
 
     [HideInInspector]
@@ -21,6 +22,9 @@ public class Throwable : MonoBehaviour, I_Interactable
     [SerializeField]
     [Tooltip("The amount of upward force you'd like for this to have when thrown")]
     float upForceMultiplier;
+    [Tooltip("Whether or not this throwable should be rotated towards the camera.")]
+    [SerializeField]
+    bool rotateTowardsCamera;
 
     private bool held;
     protected virtual bool CurrentlyHeld

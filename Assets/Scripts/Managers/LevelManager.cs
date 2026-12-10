@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Globalization;
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 
 
@@ -20,8 +21,10 @@ public class LevelManager: MonoBehaviour
     private float gameTimeSeconds;
     public TextMeshProUGUI gameTimeText;
 
-    [Header("Score")]
+    [Header("UI")]
     [SerializeField] TextMeshProUGUI scoreText;
+    [SerializeField] GameObject victoryPanel;
+    [SerializeField] GameObject bustedPanel;
 
     [Header("Start Countdown")]
     [Tooltip("Seconds counted down before the level begins (3 = '3, 2, 1, GO!')")]
@@ -140,6 +143,11 @@ public class LevelManager: MonoBehaviour
     /// </summary>
     public void LevelLost()
     {
+        Debug.Log("You just lost.");
+
+        Time.timeScale = 0;
+        startGame = false;
+        bustedPanel.SetActive(true);
         if (levelEnded)
             return;
 
@@ -166,6 +174,9 @@ public class LevelManager: MonoBehaviour
         LevelResults results = new LevelResults(totalScore, (gameTimeMinutes * 60) - gameTimeSeconds);
         SaveManager.instance?.SaveLevelResults(levelInfo, results);
         levelInfo?.SubmitHighscore(totalScore);
+
+        Time.timeScale = 0;
+        victoryPanel.SetActive(true);
 
         // TESTING CODE 1 - PLEASE REMOVE IF NOT COMMENTED
         //testPrerequsites.AttemptUpdateText();
@@ -247,12 +258,14 @@ public class LevelManager: MonoBehaviour
     {
         Crime.OnCrimeCommitted += CheckForMainCrime;
         ScoreManager.OnScoreChanged += ScoreToText;
+        Enemy.onPlayerEnemyCollision += LevelLost;
     }
 
     private void OnDisable()
     {
         Crime.OnCrimeCommitted -= CheckForMainCrime;
         ScoreManager.OnScoreChanged -= ScoreToText;
+        Enemy.onPlayerEnemyCollision -= LevelLost;
     }
 }
 

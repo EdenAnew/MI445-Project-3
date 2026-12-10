@@ -1,6 +1,8 @@
 using UnityEngine;
 using UnityEngine.Events;
 
+[RequireComponent(typeof(Scorable))]
+[RequireComponent(typeof(Crime))]
 public class BreakableObject : MonoBehaviour, IKickable
 {
     [Header("Break Conditions")]
@@ -15,7 +17,16 @@ public class BreakableObject : MonoBehaviour, IKickable
     [Header("Feedback")]
     [SerializeField] private UnityEvent onBreak;
 
+    // Private stuff
+    Crime crimeComponent;
+    Scorable scoringComponent;
     private bool isBroken;
+
+    void Start()
+    {
+        scoringComponent = GetComponent<Scorable>();
+        crimeComponent = GetComponent<Crime>();
+    }
 
     private void OnCollisionEnter(Collision collision)
     {
@@ -54,6 +65,9 @@ public class BreakableObject : MonoBehaviour, IKickable
 
     private void Break()
     {
+        scoringComponent.Score();
+        crimeComponent.CommitCrime();
+
         //added Invoke so we can call sound/other functions if needed
         isBroken = true;
         onBreak?.Invoke();
