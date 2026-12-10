@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 7140806036568560345}
   - component: {fileID: 7295922239858199150}
   - component: {fileID: 9127316689733696779}
+  - component: {fileID: -2783071547550004999}
   m_Layer: 0
   m_Name: glassbottle
   m_TagString: Untagged
@@ -172,3 +173,19 @@ MonoBehaviour:
   popupParticlePool:
   - {fileID: 3564488586542549620, guid: c592628fb4213d4468cb8955536e7e01, type: 3}
   popupOffset: {x: 0, y: 1, z: 0}
+--- !u!114 &-2783071547550004999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7134893693614204315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1528688e5c89781489e3bbb5cf50b394, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  scoreInfo:
+    points: 1000
+    description: Littering
+    crime: 1

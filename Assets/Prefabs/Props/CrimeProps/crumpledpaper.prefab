@@ -194,7 +194,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scoreInfo:
-    points: 10
+    points: 1000
     description: Crumpled Paper Littering
     crime: 1
 --- !u!82 &-1409765526564028993

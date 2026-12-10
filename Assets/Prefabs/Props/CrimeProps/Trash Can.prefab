@@ -269,7 +269,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scoreInfo:
-    points: 10
+    points: 1000
     description: Littering
     crime: 1
 --- !u!114 &8542149732603736124
