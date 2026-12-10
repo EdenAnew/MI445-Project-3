@@ -12,9 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e31c81b1bdbd2cc4bacaad6ac2fcdca0, type: 3}
   m_Name: LevelData_Tutorial
   m_EditorClassIdentifier: 
-  levelID: Level1
-  levelName: Jailbreak
-  minimumScore: 20000
+  levelID: Tutorial
+  levelName: Tutorial
+  sceneName: Tutorial
+  minimumScore: 0
   prerequisiteLevels: []
   levelSplash: {fileID: 0}
   starScoreThresholds: 204e0000409c000060ea000080380100a0860100
