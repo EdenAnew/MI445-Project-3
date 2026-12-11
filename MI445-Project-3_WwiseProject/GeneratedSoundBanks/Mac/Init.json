@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{2C626171-0E00-ED66-72AC-58EB82826E31}",
+    "Hash": "{E77FBE03-4AC0-5C01-BAB8-9C8A1D9BFA97}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -42,7 +42,38 @@
       "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
      }
     ],
+    "GameParameters": [
+     {
+      "Id": "4126932161",
+      "Name": "StarLevel",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\StarLevel",
+      "GUID": "{AEE9BF2E-90D7-47C7-B2AC-CC6C5D1C4F47}",
+      "Min": "0",
+      "Max": "5",
+      "DefaultValue": "0"
+     }
+    ],
     "SwitchGroups": [
+     {
+      "Id": "1040056040",
+      "Name": "MaxStars",
+      "ObjectPath": "\\Switches\\Default Work Unit\\MaxStars",
+      "GUID": "{2CB51CE1-C2AC-471F-A147-F8034CC25E48}",
+      "Switches": [
+       {
+        "Id": "979470758",
+        "Name": "Yes",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MaxStars\\Yes",
+        "GUID": "{2AC2665B-E906-4D24-8BA8-F3F92BE74F02}"
+       },
+       {
+        "Id": "1668749452",
+        "Name": "No",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MaxStars\\No",
+        "GUID": "{9801CBFE-71CC-40BC-98F5-F3A45F5D5759}"
+       }
+      ]
+     },
      {
       "Id": "1229948536",
       "Name": "Environment",
@@ -66,6 +97,6 @@
     ]
    }
   ],
-  "FileHash": "{19CD5876-F8BA-620B-3152-DB9DCB245BE5}"
+  "FileHash": "{A90D7448-F6C9-A499-4472-A00E8E0ED57D}"
  }
 }

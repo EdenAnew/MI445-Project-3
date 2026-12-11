@@ -28,6 +28,11 @@ public class Enemy : MonoBehaviour
     private Rigidbody rb;
     private NavMeshAgent navAgent;
     protected GameObject target;
+
+    // The event used when an enemy collides with the player
+    [HideInInspector]
+    public static event System.Action onPlayerEnemyCollision;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -69,7 +74,7 @@ public class Enemy : MonoBehaviour
     {
         PreventBeingStuck();
         
-        if (knowsWhereThePlayerIsForever || continueTracking || LineOfSight())
+        if (knowsWhereThePlayerIsForever || LineOfSight() || continueTracking)
             FollowTarget();
         else if (lastKnownPosition != Vector3.zero && !LastKnownLocationReached() && updatesInSamePos < updatesAllowedToBeTheSamePos)
             NavigateToNonTarget(lastKnownPosition);
@@ -117,7 +122,11 @@ public class Enemy : MonoBehaviour
     void FollowTarget()
     {
         lastKnownPosition = Vector3.zero;
-        navAgent.SetDestination(target.transform.position);
+
+        // Keeps old path if player not in reachable spot!
+        NavMeshPath navPath = new NavMeshPath();
+        if (navAgent.CalculatePath(target.transform.position, navPath) && navPath.status == NavMeshPathStatus.PathComplete)
+            navAgent.SetDestination(target.transform.position);
     }
 
     /// <summary>
@@ -126,7 +135,9 @@ public class Enemy : MonoBehaviour
     /// <param name="position">The destination the enemy is moving towards</param>
     void NavigateToNonTarget(Vector3 position)
     {
-        navAgent.SetDestination(position);
+        NavMeshPath navPath = new NavMeshPath();
+        if (navAgent.CalculatePath(target.transform.position, navPath) && navAgent.pathStatus == NavMeshPathStatus.PathComplete)
+            navAgent.SetDestination(position);
     }
 
     /// <summary>
@@ -225,6 +236,13 @@ public class Enemy : MonoBehaviour
 
         if (LevelManager.instance != null)
             LevelManager.instance.LevelLost();
+
+        // If the collider is a player (signified by the movement script),
+        // then share player collision event
+        if (collision.gameObject.GetComponent<PlayerMovement>() != null)
+        {
+            onPlayerEnemyCollision?.Invoke();
+        }
     }
 
     /// <summary>
@@ -237,6 +255,26 @@ public class Enemy : MonoBehaviour
 
     }
 
+    /// <summary>
+    /// An enumerator handling temporary no collision with certain layers.
+    /// </summary>
+    /// <param name="playerLayer">The layer the player sits on</param>
+    /// <param name="time">The amount of time for no collision</param>
+    /// <returns></returns>
+    public IEnumerator TemporaryNoCollide(LayerMask noCollideLayers, float time)
+    {
+        Collider enemyCollider = GetComponent<Collider>();
+        if(enemyCollider == null)
+        {
+            yield return new WaitForEndOfFrame();
+        }
+        else
+        {
+            enemyCollider.excludeLayers += noCollideLayers;
+            yield return new WaitForSeconds(time);
+            enemyCollider.excludeLayers -= noCollideLayers;
+        }
+    }
     private void OnEnable()
     {
         EnemyManager.OnEnemyAwarenessTimer += GainPlayerAwareness;

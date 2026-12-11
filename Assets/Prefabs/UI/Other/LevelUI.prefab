@@ -402,6 +402,7 @@ GameObject:
   - component: {fileID: 910000003}
   - component: {fileID: 9100000000000000202}
   - component: {fileID: 9100000000000000203}
+  - component: {fileID: 9100000000000000204}
   m_Layer: 5
   m_Name: LevelUI
   m_TagString: Untagged
@@ -482,6 +483,20 @@ MonoBehaviour:
   starManager: {fileID: 9100000000000000201}
   overview: {fileID: 0}
   lockedAlpha: 0.45
+  clickSound: {fileID: 9100000000000000204}
+--- !u!114 &9100000000000000204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7212394994757094963}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1cbeb6219d362f40a29edb9c928763a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sFX: 4
 --- !u!1 &7590947113425559541
 GameObject:
   m_ObjectHideFlags: 0

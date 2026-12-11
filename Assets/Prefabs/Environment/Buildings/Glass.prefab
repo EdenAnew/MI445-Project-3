@@ -11,6 +11,8 @@ GameObject:
   - component: {fileID: 3838450205275312008}
   - component: {fileID: 579912769259983709}
   - component: {fileID: 5112253936349790471}
+  - component: {fileID: 1019317448606802274}
+  - component: {fileID: 587058215813505653}
   m_Layer: 0
   m_Name: Glass
   m_TagString: Untagged
@@ -70,6 +72,43 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   glass: {fileID: 9205043656802380268}
   brokenGlass: {fileID: 6363615765084211091}
+--- !u!114 &1019317448606802274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5653545014417937774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1528688e5c89781489e3bbb5cf50b394, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  scoreInfo:
+    points: 500
+    description: Broken Window
+    crime: 1
+--- !u!114 &587058215813505653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5653545014417937774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e23cb47846d3c54f9c4a1d147025440, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _crimeInfo:
+    main: 0
+    type: 2
+  popupParticlePool:
+  - {fileID: 8538373771704838008, guid: 7cc85c39569ad2a4395886710162636f, type: 3}
+  - {fileID: 2684794789888846413, guid: 78df15f921b889b4c9e3c0eef61f4931, type: 3}
+  - {fileID: 3564488586542549620, guid: c592628fb4213d4468cb8955536e7e01, type: 3}
+  - {fileID: 1574201218524426449, guid: f3da431d859bf094b84639e98cc855c1, type: 3}
+  popupOffset: {x: 0, y: 1, z: 0}
 --- !u!1001 &6093778229291039426
 PrefabInstance:
   m_ObjectHideFlags: 0

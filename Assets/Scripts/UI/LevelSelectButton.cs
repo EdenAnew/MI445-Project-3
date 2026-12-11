@@ -25,6 +25,9 @@ public class LevelSelectButton : MonoBehaviour, IPointerClickHandler
     [Tooltip("Canvas group alpha used while the level is locked.")]
     [SerializeField] float lockedAlpha = 0.45f;
 
+    [Tooltip("Deep click played when this unlocked pin opens the overview.")]
+    [SerializeField] PlayUISFX clickSound;
+
     void OnEnable()
     {
         ApplyLockState();
@@ -54,6 +57,9 @@ public class LevelSelectButton : MonoBehaviour, IPointerClickHandler
 
         if (!levelData.IsUnlocked())
             return;
+
+        if (clickSound != null)
+            clickSound.PlaySFX();
 
         overview.Show(levelData);
     }

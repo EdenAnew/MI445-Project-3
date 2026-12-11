@@ -11,16 +11,23 @@ Event	ID	Name			Wwise Object Path	Notes
 	2908587290	clickNormal			\Default Work Unit\UI\clickNormal	
 	3120750319	clickCartoon			\Default Work Unit\UI\clickCartoon	
 	3225277938	sirenFade			\Default Work Unit\UI\sirenFade	
+	3435678966	starSound			\Default Work Unit\UI\starSound	
 	3608677771	enemyAlert			\Default Work Unit\Enemy\enemyAlert	
 	3833651337	jump			\Default Work Unit\Player\jump	
 	3946660102	kickHit			\Default Work Unit\Player\kickHit	
 
 Switch Group	ID	Name			Wwise Object Path	Notes
+	1040056040	MaxStars			\Default Work Unit\MaxStars	
 	1229948536	Environment			\Default Work Unit\Environment	
 
 Switch	ID	Name	Switch Group			Notes
+	979470758	Yes	MaxStars			
+	1668749452	No	MaxStars			
 	438105790	Outside	Environment			
 	3553349781	Inside	Environment			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	4126932161	StarLevel			\Default Work Unit\StarLevel	
 
 Effect plug-ins	ID	Name	Type				Notes
 	918358098	RoomVerb (Custom)	Wwise RoomVerb			
@@ -30,6 +37,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	30533545	DeAggroBarks_07	.cache\87\{8744A1BF-B9C0-0614-9AB9-65881BB292B0}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_07		142596
 	42197428	Kick	.cache\FB\{FB912CCE-06D8-74B7-2DF2-6610A65D0C2F}.wem		\Containers\Default Work Unit\Player\KickHit\Kick		109876
 	71786070	EnemyWalk	.cache\B7\{B7F515E7-F7FC-ECB4-4630-FF257A670452}.wem		\Containers\Default Work Unit\Enemy\EnemyWalk\EnemyWalk		11610
+	81790402	732209__soundbitersfx__walkie-talkie-beep	.cache\1E\{1E9DD116-31F8-EF24-4240-F460ECA5A418}.wem		\Containers\Default Work Unit\UI\StarSounds\732209__soundbitersfx__walkie-talkie-beep		111860
 	84450542	Kick_05	.cache\08\{0828D7A0-8F92-966C-9D23-43058A88A82C}.wem		\Containers\Default Work Unit\Player\KickHit\Kick_05		114912
 	86750728	Jump_03	.cache\9A\{9AF08BB5-23ED-5FC8-A409-D50576D736B5}.wem		\Containers\Default Work Unit\Player\Jump\Jump_03		88356
 	104460252	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon	.cache\9C\{9C537300-276F-E9E4-EA61-6F23D32CD2DE}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon		13928
@@ -87,7 +95,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	887703046	AlertBarks_08	.cache\4C\{4C453587-D5FC-874B-6293-77815D8AA580}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_08		51392
 	893755982	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_02	.cache\43\{437CFA30-A36B-56DF-88AE-9193419D7D51}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_02		12706
 	898099279	Kick_01	.cache\15\{15F962DC-0629-1DB3-76DA-3B4180DF30F6}.wem		\Containers\Default Work Unit\Player\KickHit\Kick_01		141980
-	914674671	SirenFadeInOut	.cache\9D\{9D51D47A-DBCF-DDFF-DFE3-2D767E1F2577}.wem		\Containers\Default Work Unit\UI\SirenFadeInOut		453300
+	914674671	SirenFadeInOut	.cache\9D\{9D51D47A-DBCF-DDFF-DFE3-2D767E1F2577}.wem		\Containers\Default Work Unit\UI\StarSounds\SirenFadeInOut		453300
 	928890207	NormalClick	.cache\07\{07070AE7-6F0D-F0B7-3A7E-8B48CE24C214}.wem		\Containers\Default Work Unit\UI\NormalClick		32600
 	931847516	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_04	.cache\0B\{0B1B1519-41B9-99C5-C854-350968832305}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_04		15148
 	939448901	AlertBarks_07	.cache\C2\{C2870A9C-82EC-1D83-5656-FC3F7F9152FB}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_07		94124

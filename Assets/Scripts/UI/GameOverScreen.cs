@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -15,6 +16,9 @@ public class GameOverScreen : MonoBehaviour
     [Header("Defeat")]
     [SerializeField] GameObject defeatTitle;
     [SerializeField] GameObject defeatSwoosh;
+
+    [Header("Results")]
+    [SerializeField] TMP_Text bountyText;
 
     [Header("Buttons")]
     [SerializeField] Button replayButton;
@@ -38,6 +42,9 @@ public class GameOverScreen : MonoBehaviour
         SetActive(victorySwoosh, won);
         SetActive(defeatTitle, !won);
         SetActive(defeatSwoosh, !won);
+
+        if (bountyText != null && ScoreManager.instance != null)
+            bountyText.text = "BOUNTY: $" + ScoreManager.instance.TotalScore.ToString("N0");
 
         transform.SetAsLastSibling();
         gameObject.SetActive(true);
