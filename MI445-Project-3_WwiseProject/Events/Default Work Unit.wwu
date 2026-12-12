@@ -86,12 +86,12 @@
 							<PropertyList>
 								<Property Name="CooldownTime" Type="Real32">
 									<ValueList>
-										<Value>0.8</Value>
+										<Value>0.65</Value>
 									</ValueList>
 								</Property>
 								<Property Name="InstanceLimit" Type="int16">
 									<ValueList>
-										<Value>2</Value>
+										<Value>1</Value>
 									</ValueList>
 								</Property>
 								<Property Name="LimitScope" Type="int16">
@@ -109,8 +109,8 @@
 													<Modifier Name="" ID="{686AB21B-9AA0-484D-BEE7-027FBED212BE}">
 														<PropertyList>
 															<Property Name="Enabled" Type="bool" Value="True"/>
-															<Property Name="Max" Type="Real64" Value="0.5"/>
-															<Property Name="Min" Type="Real64" Value="-0.3"/>
+															<Property Name="Max" Type="Real64" Value="0.2"/>
+															<Property Name="Min" Type="Real64" Value="-0.1"/>
 														</PropertyList>
 													</Modifier>
 												</ModifierInfo>
@@ -129,7 +129,7 @@
 							<PropertyList>
 								<Property Name="CooldownTime" Type="Real32">
 									<ValueList>
-										<Value>3</Value>
+										<Value>5</Value>
 									</ValueList>
 								</Property>
 								<Property Name="InstanceLimit" Type="int16">
@@ -152,7 +152,7 @@
 							<PropertyList>
 								<Property Name="CooldownTime" Type="Real32">
 									<ValueList>
-										<Value>5</Value>
+										<Value>7</Value>
 									</ValueList>
 								</Property>
 								<Property Name="InstanceLimit" Type="int16">
@@ -247,6 +247,54 @@
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="StarSounds" ID="{B828A3E1-609E-4D22-9C2A-21AAA271A7E6}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="countDown" ID="{7DC93A6F-EC7C-4942-BEAD-33CD2639DB34}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{44B137EF-6770-4679-86F0-96E0A6E04325}" ShortID="525922645">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="countdown" ID="{57A0384B-9584-4000-8704-FF44B573DCF9}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{347FD04E-2D60-4988-AF6C-C78962FBC464}" ShortID="717559367">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="countdown_01" ID="{A4C909B7-A720-40F3-8471-8E8EC88901F3}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{A1911913-515B-4A5A-B065-437BD45D1391}" ShortID="1007208093">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="countdown_02" ID="{4A2C09A8-A0D6-4052-BCCA-5800D432BD4D}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{9E972486-172D-4C1C-A696-75DBC398DB30}" ShortID="852720387">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="3"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="pop" ID="{854B759E-B72B-467A-AFAE-4D7AE1C4CFCF}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>

@@ -5,6 +5,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	674522502	Land			\Default Work Unit\Player\Land	
 	1103958200	enemyWalk			\Default Work Unit\Enemy\enemyWalk	
 	1140079467	kickMiss			\Default Work Unit\Player\kickMiss	
+	1505888634	countDown			\Default Work Unit\UI\countDown	
 	1569631265	clickDeep			\Default Work Unit\UI\clickDeep	
 	1569818952	enemyDeaggro			\Default Work Unit\Enemy\enemyDeaggro	
 	1942692385	dash			\Default Work Unit\Player\dash	
@@ -42,6 +43,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	86750728	Jump_03	.cache\9A\{9AF08BB5-23ED-5FC8-A409-D50576D736B5}.wem		\Containers\Default Work Unit\Player\Jump\Jump_03		88356
 	104460252	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon	.cache\9C\{9C537300-276F-E9E4-EA61-6F23D32CD2DE}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon		13928
 	130614333	EnemyWalk_01	.cache\AD\{AD6AE180-D25C-0D61-F4C5-24DB59BB647C}.wem		\Containers\Default Work Unit\Enemy\EnemyWalk\EnemyWalk_01		19104
+	134134960	countdown	.cache\7E\{7E595C76-7670-B060-AF03-030DB6A8051C}.wem		\Containers\Default Work Unit\UI\countdownSound\countdown		36300
 	137762933	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_08	.cache\86\{86399CD7-CF67-D353-61C7-ED69A5657FA4}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_08		14130
 	146008310	EnemyWalk_05	.cache\E5\{E54AF3C9-D9B9-FCFC-AD0B-028405B942DB}.wem		\Containers\Default Work Unit\Enemy\EnemyWalk\EnemyWalk_05		27824
 	150548437	Jump_02	.cache\E1\{E12AAA20-74A6-0DBD-058D-E783AA893A19}.wem		\Containers\Default Work Unit\Player\Jump\Jump_02		83840
@@ -53,6 +55,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	235449258	Jump	.cache\87\{8744E40C-1B50-64A6-7F80-7635E6FE1FE1}.wem		\Containers\Default Work Unit\Player\Jump\Jump		81556
 	236179267	KickMiss	.cache\F5\{F5C7DE0A-B0B1-7E42-9FDE-E858E846BF9D}.wem		\Containers\Default Work Unit\Player\KickMiss		103536
 	262483321	CartoonClick	.cache\9A\{9A6C3EBE-3469-FB18-4699-7B1C93DF8F4D}.wem		\Containers\Default Work Unit\UI\CartoonClick		20820
+	296959246	countdown_02	.cache\74\{74622209-F8E8-9572-EEA6-9C4BEA3BA3DC}.wem		\Containers\Default Work Unit\UI\countdownSound\countdown_02		34128
 	311369634	AlertBarks_02	.cache\A1\{A1A6FDFD-1EFB-041A-1238-223E02661937}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_02		159648
 	361501574	Walk	.cache\93\{93FB86E2-8FB7-3CCA-22FB-F44D15D35A8D}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk		30244
 	375651391	DeepClick	.cache\02\{02BC1FD0-6FD4-A6C1-1F78-295F6EF3DDA4}.wem		\Containers\Default Work Unit\UI\DeepClick		18256
@@ -82,6 +85,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	687024915	Walk_06	.cache\58\{58294CAF-A0A4-4D3A-855B-767102154F31}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk_06		28016
 	705228558	AlertBarks_04	.cache\33\{3311A569-8628-836B-AFD1-793EA2A106B0}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_04		179588
 	732523395	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_06	.cache\19\{19328F48-D7E5-54CB-41B3-D4049910954B}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_06		13724
+	736716782	pop	.cache\A5\{A514C963-7CF4-3355-49C9-682099836FA5}.wem		\Containers\Default Work Unit\UI\pop		86740
 	750266820	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_11	.cache\C4\{C4ACFC52-DF45-9845-8510-CA5AD84117E7}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_11		14130
 	750706449	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_07	.cache\38\{387D2BF2-4504-13B8-444B-B7BB0A93C279}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_07		14130
 	755348855	UISwooshDown	.cache\20\{204EF84E-0510-CED6-41EE-1E61724B4D92}.wem		\Containers\Default Work Unit\UI\UISwooshDown		111116
@@ -106,4 +110,5 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	1030699544	UISwooshUp	.cache\66\{66BB95CA-2D5C-9F51-1C59-3909C68EE821}.wem		\Containers\Default Work Unit\UI\UISwooshUp		70528
 	1033294697	Walk_02	.cache\34\{3453B9D5-9679-C9F2-ECBE-5B9D79692746}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk_02		29182
 	1045842298	Walk_05	.cache\B8\{B808192B-A0E8-55AA-F2CD-0B87B2ACAFF1}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk_05		26368
+	1069937131	countdown_01	.cache\F0\{F0FD6F3E-4D61-44E8-C5B2-D3231B7C6BC6}.wem		\Containers\Default Work Unit\UI\countdownSound\countdown_01		38428
 

@@ -91,6 +91,7 @@ public class LevelManager: MonoBehaviour
     {
         startGame = false;
         countdownFinished = false;
+        AkUnitySoundEngine.PostEvent("countDown", gameObject);
 
         if (countdownText != null)
             countdownText.gameObject.SetActive(true);

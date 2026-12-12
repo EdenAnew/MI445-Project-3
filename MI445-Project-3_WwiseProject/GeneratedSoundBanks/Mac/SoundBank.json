@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C2949CAE-BE24-4550-80C7-97E345AECE8A}",
     "Language": "SFX",
-    "Hash": "{A683F4B5-E5A7-3A3A-D396-D4DD543EE419}",
+    "Hash": "{57E2BE1A-C90D-0C7F-EE42-41884837C39D}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SoundBank",
     "ShortName": "SoundBank",
     "Path": "SoundBank.bnk",
@@ -86,6 +86,14 @@
       "Location": "Memory",
       "ShortName": "521590__fission9__hiking-boot-footsteps-on-stone.wav",
       "CachePath": "AD/{AD6AE180-D25C-0D61-F4C5-24DB59BB647C}.wem"
+     },
+     {
+      "Id": "134134960",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "countdown.wav",
+      "CachePath": "7E/{7E595C76-7670-B060-AF03-030DB6A8051C}.wem"
      },
      {
       "Id": "137762933",
@@ -174,6 +182,14 @@
       "Location": "Memory",
       "ShortName": "MouseClick.wav",
       "CachePath": "9A/{9A6C3EBE-3469-FB18-4699-7B1C93DF8F4D}.wem"
+     },
+     {
+      "Id": "296959246",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "countdown.wav",
+      "CachePath": "74/{74622209-F8E8-9572-EEA6-9C4BEA3BA3DC}.wem"
      },
      {
       "Id": "311369634",
@@ -408,6 +424,14 @@
       "CachePath": "19/{19328F48-D7E5-54CB-41B3-D4049910954B}.wem"
      },
      {
+      "Id": "736716782",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "pop.wav",
+      "CachePath": "A5/{A514C963-7CF4-3355-49C9-682099836FA5}.wem"
+     },
+     {
       "Id": "750266820",
       "Language": "SFX",
       "Streaming": "false",
@@ -598,6 +622,14 @@
       "Location": "Memory",
       "ShortName": "54779__bevangoldswain__running-hard-surface.wav",
       "CachePath": "B8/{B808192B-A0E8-55AA-F2CD-0B87B2ACAFF1}.wem"
+     },
+     {
+      "Id": "1069937131",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "countdown.wav",
+      "CachePath": "F0/{F0FD6F3E-4D61-44E8-C5B2-D3231B7C6BC6}.wem"
      }
     ],
     "Plugins": {
@@ -652,6 +684,29 @@
       "MediaRefs": [
        {
         "Id": "928890207"
+       }
+      ]
+     },
+     {
+      "Id": "1505888634",
+      "Name": "countDown",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\countDown",
+      "GUID": "{7DC93A6F-EC7C-4942-BEAD-33CD2639DB34}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.49118",
+      "DurationMax": "3.49118",
+      "MediaRefs": [
+       {
+        "Id": "134134960"
+       },
+       {
+        "Id": "296959246"
+       },
+       {
+        "Id": "736716782"
+       },
+       {
+        "Id": "1069937131"
        }
       ]
      },
@@ -785,8 +840,8 @@
       "GUID": "{2460AC70-CE8E-4DFE-8F3F-E2730B679CB4}",
       "MaxAttenuation": "50",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0.78884",
+      "DurationMin": "0.019929998",
+      "DurationMax": "0.48883998",
       "MediaRefs": [
        {
         "Id": "71786070"
@@ -1117,6 +1172,6 @@
     ]
    }
   ],
-  "FileHash": "{60F1921D-F8EF-DC5D-681F-1BCCB7DAA597}"
+  "FileHash": "{FF62827A-B25B-1958-1085-1C037FA759F8}"
  }
 }
