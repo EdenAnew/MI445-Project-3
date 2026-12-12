@@ -1482,7 +1482,7 @@
 								<Property Name="GlobalOrPerObject" Type="int16" Value="0"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-5</Value>
+										<Value>4</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -2781,6 +2781,129 @@
 								</GroupingList>
 							</GroupingInfo>
 						</SwitchContainer>
+						<Sound Name="pop" ID="{854B759E-B72B-467A-AFAE-4D7AE1C4CFCF}" ShortID="265390139">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="pop" ID="{8A351F48-6435-4E97-8E8C-CDCF26421AA5}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="12.60802"/>
+										<Property Name="TrimEnd" Type="Real64" Value="13.0992"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>pop.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="736716782"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="pop" ID="{8A351F48-6435-4E97-8E8C-CDCF26421AA5}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<RandomSequenceContainer Name="countdownSound" ID="{16200005-1E1B-4A87-B2D3-490D46C2A50D}" ShortID="551635956">
+							<PropertyList>
+								<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="countdown" ID="{57A0384B-9584-4000-8704-FF44B573DCF9}" ShortID="81831895">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="countdown" ID="{213B8702-B208-47AF-8C5C-33CEA91E7E64}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.09798"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.30322"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>countdown.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="134134960"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="countdown" ID="{213B8702-B208-47AF-8C5C-33CEA91E7E64}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="countdown_01" ID="{A4C909B7-A720-40F3-8471-8E8EC88901F3}" ShortID="160852768">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="countdown" ID="{D3FC4268-86C5-4A4F-A4B8-AD0B7B319F87}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.09894"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.31623"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>countdown.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1069937131"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="countdown" ID="{D3FC4268-86C5-4A4F-A4B8-AD0B7B319F87}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="countdown_02" ID="{4A2C09A8-A0D6-4052-BCCA-5800D432BD4D}" ShortID="1064429315">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="countdown" ID="{1256C0D7-C7E0-4113-AE80-B5981C3D8B4E}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.11213"/>
+												<Property Name="TrimEnd" Type="Real64" Value="3.30505"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>countdown.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="296959246"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="countdown" ID="{1256C0D7-C7E0-4113-AE80-B5981C3D8B4E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
