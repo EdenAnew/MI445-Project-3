@@ -107,10 +107,90 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 27d6dfc30f66caa4a9bed80590e1e001, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7672199726892824792}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 27d6dfc30f66caa4a9bed80590e1e001, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 87171637013196476}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 27d6dfc30f66caa4a9bed80590e1e001, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1224890197884493642}
   m_SourcePrefab: {fileID: 100100000, guid: 27d6dfc30f66caa4a9bed80590e1e001, type: 3}
 --- !u!4 &1358390486783829644 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 27d6dfc30f66caa4a9bed80590e1e001, type: 3}
   m_PrefabInstance: {fileID: 1536643976570356071}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1842579589351963702 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 27d6dfc30f66caa4a9bed80590e1e001, type: 3}
+  m_PrefabInstance: {fileID: 1536643976570356071}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &7672199726892824792
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1842579589351963702}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.7722751, y: 0.47128287, z: 0.72732383}
+  m_Center: {x: 0.00000002980232, y: 0.2356414, z: -0.00000001490116}
+--- !u!54 &87171637013196476
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1842579589351963702}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!114 &1224890197884493642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1842579589351963702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e1406adc05fdc5459eb9d695ba5b6c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localDescriptionText: Gold Bar Thrown
+  thrown: 0
+  rb: {fileID: 0}
+  throwMultiplier: 8
+  upForceMultiplier: 3
+  rotateTowardsCamera: 0

@@ -13,7 +13,8 @@ GameObject:
   - component: {fileID: 1849410231964098025}
   - component: {fileID: 3742442094600546868}
   - component: {fileID: 7542156366739754628}
-  m_Layer: 0
+  - component: {fileID: 1516578938990313720}
+  m_Layer: 7
   m_Name: cardboardbox
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -134,3 +135,21 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &1516578938990313720
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4121771400115319520}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e1406adc05fdc5459eb9d695ba5b6c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localDescriptionText: Cardboard Box Thrown
+  thrown: 0
+  rb: {fileID: 0}
+  throwMultiplier: 10
+  upForceMultiplier: 2
+  rotateTowardsCamera: 0
