@@ -23,6 +23,7 @@
 				<Property Name="Event Action List\{C570BE5F-23F3-4538-BE51-8C78677C5BB5}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{DFF1D3DD-03BA-4F51-8F7A-F9F1D6F7152C}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{F5077032-0A8C-4C9B-907F-8538B197D5EC}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{FB0724A9-B0E0-4D0A-ADD1-251171B6CC47}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{FCA53D56-B890-4CE8-96E2-6C0D9834DEFC}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="EventView\FilterMode1" Type="int32" Value="2"/>
 				<Property Name="EventView\FilterMode2" Type="int32" Value="2"/>
@@ -67,6 +68,18 @@
 				<Property Name="OverrideCacheFolder\Path" Type="string" Value=".cache"/>
 				<Property Name="OverrideOriginalFolder\Active" Type="bool" Value="False"/>
 				<Property Name="OverrideOriginalFolder\Path" Type="string" Value="Originals"/>
+				<Property Name="Paste Objects\Filter Mode" Type="bool" Value="True"/>
+				<Property Name="Paste Objects\Last Source" Type="string" Value="{47D0200D-D063-4A43-B7BC-C63CA990DF5F}"/>
+				<Property Name="Paste Objects\Paste Mode" Type="int32" Value="1"/>
+				<Property Name="Paste Objects\Recent Filter Mode 0" Type="bool" Value="True"/>
+				<Property Name="Paste Objects\Recent Paste Mode 0" Type="int32" Value="1"/>
+				<Property Name="Paste Objects\Recent Source 0" Type="string" Value="{47D0200D-D063-4A43-B7BC-C63CA990DF5F}"/>
+				<Property Name="Paste Objects\Sync Source Mode" Type="bool" Value="True"/>
+				<Property Name="Paste Objects\Sync Target Mode" Type="bool" Value="True"/>
+				<Property Name="Paste Objects\x64_Last Targets" Type="string" Value="5z6FinT0MEK/QIhcXqW7DQ=="/>
+				<Property Name="Paste Objects\x64_Recent Check States 0" Type="string" Value=""/>
+				<Property Name="Paste Objects\x64_Recent List Check States 0" Type="string" Value=""/>
+				<Property Name="Paste Objects\x64_Recent Targets 0" Type="string" Value="5z6FinT0MEK/QIhcXqW7DQ=="/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Audio_FocusedObject" Type="string" Value="{3CB6FDA0-1D04-48F8-A925-9C14FAAEB94F}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentSearch" Type="string" Value=""/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentTab" Type="int32" Value="2"/>
