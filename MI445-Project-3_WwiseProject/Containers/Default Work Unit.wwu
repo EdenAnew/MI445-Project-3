@@ -3236,6 +3236,107 @@
 								<ActiveSource Name="scoreChimeWav" ID="{F808BEA6-0B13-4C10-A3D5-CF629298B8E6}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
+						<Sound Name="defeat" ID="{37A3EAD4-2086-414E-A229-7825B45B4705}" ShortID="753632966">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="defeat" ID="{8EDC43C3-3BCA-431F-95C6-2ED203881A28}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.03654"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.5989"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>defeat.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="670866992"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="defeat" ID="{8EDC43C3-3BCA-431F-95C6-2ED203881A28}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="victoryMusWav" ID="{C839BE64-3EF1-4487-91E2-2C9606FBDF7D}" ShortID="166586531">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="victoryMusWav" ID="{685FE3A2-8517-49A2-99D8-39AC281F3335}">
+									<PropertyList>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>-3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>victoryMusWav.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="324631950"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="victoryMusWav" ID="{685FE3A2-8517-49A2-99D8-39AC281F3335}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="victoryScreamWav" ID="{4182319F-6A74-48CD-B243-A8A39269AA48}" ShortID="747542861">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="victoryScreamWav" ID="{2A1B01B6-4268-4BC6-B8C0-E1EF548C71E2}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="3.64656"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.85676"/>
+										<Property Name="TrimEnd" Type="Real64" Value="4.50332"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>victoryScreamWav.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="348498764"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="victoryScreamWav" ID="{2A1B01B6-4268-4BC6-B8C0-E1EF548C71E2}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
