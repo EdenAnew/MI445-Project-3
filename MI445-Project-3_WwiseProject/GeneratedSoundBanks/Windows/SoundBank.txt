@@ -9,6 +9,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	1569631265	clickDeep			\Default Work Unit\UI\clickDeep	
 	1569818952	enemyDeaggro			\Default Work Unit\Enemy\enemyDeaggro	
 	1942692385	dash			\Default Work Unit\Player\dash	
+	2398231425	score			\Default Work Unit\UI\score	
 	2908587290	clickNormal			\Default Work Unit\UI\clickNormal	
 	3120750319	clickCartoon			\Default Work Unit\UI\clickCartoon	
 	3225277938	sirenFade			\Default Work Unit\UI\sirenFade	
@@ -28,6 +29,7 @@ Switch	ID	Name	Switch Group			Notes
 	3553349781	Inside	Environment			
 
 Game Parameter	ID	Name			Wwise Object Path	Notes
+	2418135853	comboLevel			\Default Work Unit\comboLevel	
 	4126932161	StarLevel			\Default Work Unit\StarLevel	
 
 Effect plug-ins	ID	Name	Type				Notes
@@ -92,6 +94,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	801421337	DeAggroBarks_06	.cache\D1\{D16CD07F-5DE2-7DE0-D03F-9B55117E0162}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_06		168324
 	828224257	Kick_03	.cache\B4\{B4A1BEA8-3297-51D1-7BAF-41513A3841E2}.wem		\Containers\Default Work Unit\Player\KickHit\Kick_03		114924
 	833620424	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_03	.cache\C2\{C24B9CDA-50F2-F70B-C87A-7C3BF4850100}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_03		13316
+	861201498	scoreChimeWav	.cache\9C\{9C22F816-9B13-BEC5-26F9-4CA0F90914ED}.wem		\Containers\Default Work Unit\UI\scoreChimeWav		46804
 	866759915	DeAggroBarks_02	.cache\EE\{EED4A25D-A64E-C543-AA67-2194C2534392}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_02		175356
 	874721959	Walk_01	.cache\49\{499AE9D7-893C-24E8-9C16-21CC199D2ABB}.wem		\Containers\Default Work Unit\Player\Walking\WalkInside\Walk_01		37492
 	877282852	Landing_03	.cache\0B\{0B35C853-0F69-DF89-530D-4C8195457C47}.wem		\Containers\Default Work Unit\Player\Landing\Landing_03		74780

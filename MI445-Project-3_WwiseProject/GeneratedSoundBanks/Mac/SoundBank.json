@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C2949CAE-BE24-4550-80C7-97E345AECE8A}",
     "Language": "SFX",
-    "Hash": "{57E2BE1A-C90D-0C7F-EE42-41884837C39D}",
+    "Hash": "{86F4D43C-FCC4-D9AB-BCA5-925933AD03D9}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SoundBank",
     "ShortName": "SoundBank",
     "Path": "SoundBank.bnk",
@@ -478,6 +478,14 @@
       "Location": "Memory",
       "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
       "CachePath": "C2/{C24B9CDA-50F2-F70B-C87A-7C3BF4850100}.wem"
+     },
+     {
+      "Id": "861201498",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "scoreChimeWav.wav",
+      "CachePath": "9C/{9C22F816-9B13-BEC5-26F9-4CA0F90914ED}.wem"
      },
      {
       "Id": "866759915",
@@ -968,6 +976,20 @@
       ]
      },
      {
+      "Id": "2398231425",
+      "Name": "score",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\score",
+      "GUID": "{182CF4F5-4E17-4A4A-9E71-076E7A0A1A9C}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.26477",
+      "DurationMax": "0.26477",
+      "MediaRefs": [
+       {
+        "Id": "861201498"
+       }
+      ]
+     },
+     {
       "Id": "3225277938",
       "Name": "sirenFade",
       "ObjectPath": "\\Events\\Default Work Unit\\UI\\sirenFade",
@@ -1119,6 +1141,15 @@
     ],
     "GameParameters": [
      {
+      "Id": "2418135853",
+      "Name": "comboLevel",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\comboLevel",
+      "GUID": "{5915494D-48CC-4A1D-B38A-DD4AAFB0918B}",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
       "Id": "4126932161",
       "Name": "StarLevel",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\StarLevel",
@@ -1172,6 +1203,6 @@
     ]
    }
   ],
-  "FileHash": "{FF62827A-B25B-1958-1085-1C037FA759F8}"
+  "FileHash": "{986CF1A5-F429-BF03-A3D2-51D909E26F03}"
  }
 }

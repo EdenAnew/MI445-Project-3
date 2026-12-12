@@ -300,6 +300,28 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="scoreGain" ID="{FB0724A9-B0E0-4D0A-ADD1-251171B6CC47}">
+							<ChildrenList>
+								<Action Name="" ID="{FE643195-8533-44D0-A4FB-3E1E14861C97}" ShortID="440378695">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="scoreDing" ID="{A6062EAE-8A87-4F60-8ABE-D6FDB9CDCFBF}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="score" ID="{182CF4F5-4E17-4A4A-9E71-076E7A0A1A9C}">
+							<ChildrenList>
+								<Action Name="" ID="{2BF3D5EF-88A7-42A9-93D0-A11778025AAF}" ShortID="970472453">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="scoreChimeWav" ID="{8A853EE7-F474-4230-BF40-885C5EA5BB0D}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

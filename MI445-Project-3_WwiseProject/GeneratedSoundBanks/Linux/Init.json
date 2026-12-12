@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{82C4547B-3229-F612-BE95-7DC17EF27EB3}",
+    "Hash": "{CCE42B79-A6EF-02FD-41A8-16BD8202AC9B}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -43,6 +43,15 @@
      }
     ],
     "GameParameters": [
+     {
+      "Id": "2418135853",
+      "Name": "comboLevel",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\comboLevel",
+      "GUID": "{5915494D-48CC-4A1D-B38A-DD4AAFB0918B}",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     },
      {
       "Id": "4126932161",
       "Name": "StarLevel",
@@ -97,6 +106,6 @@
     ]
    }
   ],
-  "FileHash": "{562821D2-6A54-B6E2-B16B-5B5A3E345A29}"
+  "FileHash": "{6D501385-9976-2618-AAD7-1F1A78C81AB0}"
  }
 }

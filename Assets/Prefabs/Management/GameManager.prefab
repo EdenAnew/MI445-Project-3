@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1988756314661946390}
   - component: {fileID: 2497932143662318357}
+  - component: {fileID: 3934418396334277587}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -49,3 +50,24 @@ MonoBehaviour:
   gameTimeMinutes: 5
   gameTimeText: {fileID: 0}
   scoreText: {fileID: 0}
+  victoryPanel: {fileID: 0}
+  bustedPanel: {fileID: 0}
+  countdownSeconds: 3
+  countdownGoText: GO!
+  countdownGoDisplayTime: 0.75
+  countdownText: {fileID: 0}
+  gameOverScreen: {fileID: 0}
+--- !u!114 &3934418396334277587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4303536437389220518}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57558fbcd46a69040a22a2ca261dd092, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  comboTimer: 2.5
+  currentCombo: 0

@@ -13,6 +13,7 @@
 						<ObjectRef Name="dash" ID="{83D93BAA-3A90-4882-A3A9-5FADCB20B3E8}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="countDown" ID="{7DC93A6F-EC7C-4942-BEAD-33CD2639DB34}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="swooshUp" ID="{7A58F696-A526-4A42-A3F0-22E59266283E}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="score" ID="{182CF4F5-4E17-4A4A-9E71-076E7A0A1A9C}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="kickHit" ID="{880A9933-04D5-4A71-8A7F-0240238BCD4E}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="walking" ID="{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="sirenFade" ID="{F5077032-0A8C-4C9B-907F-8538B197D5EC}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
