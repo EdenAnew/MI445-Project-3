@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C2949CAE-BE24-4550-80C7-97E345AECE8A}",
     "Language": "SFX",
-    "Hash": "{86F4D43C-FCC4-D9AB-BCA5-925933AD03D9}",
+    "Hash": "{B8F184AC-7507-BC4B-9E7D-0D1D2F663B56}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SoundBank",
     "ShortName": "SoundBank",
     "Path": "SoundBank.bnk",
@@ -198,6 +198,22 @@
       "Location": "Memory",
       "ShortName": "AlertBarks.wav",
       "CachePath": "A1/{A1A6FDFD-1EFB-041A-1238-223E02661937}.wem"
+     },
+     {
+      "Id": "324631950",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "victoryMusWav.wav",
+      "CachePath": "B8/{B83910AE-62FE-FBCD-8A47-F1587AA9C938}.wem"
+     },
+     {
+      "Id": "348498764",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "victoryScreamWav.wav",
+      "CachePath": "5E/{5E006C00-1CAE-5FFE-58EE-6EEC0407DF27}.wem"
      },
      {
       "Id": "361501574",
@@ -390,6 +406,14 @@
       "Location": "Memory",
       "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
       "CachePath": "0D/{0DCE1FC1-8A81-FB0A-8C99-95ED1B3663B5}.wem"
+     },
+     {
+      "Id": "670866992",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "defeat.wav",
+      "CachePath": "EF/{EF5A2A3C-AE73-F73D-78FD-1CA75972278C}.wem"
      },
      {
       "Id": "674368822",
@@ -766,6 +790,20 @@
       ]
      },
      {
+      "Id": "1593864692",
+      "Name": "defeat",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\defeat",
+      "GUID": "{179A00A7-1438-4CF6-A49C-60475BA731C9}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.56236",
+      "DurationMax": "2.56236",
+      "MediaRefs": [
+       {
+        "Id": "670866992"
+       }
+      ]
+     },
+     {
       "Id": "3608677771",
       "Name": "enemyAlert",
       "ObjectPath": "\\Events\\Default Work Unit\\Enemy\\enemyAlert",
@@ -1077,6 +1115,23 @@
       ]
      },
      {
+      "Id": "2716678721",
+      "Name": "victory",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\victory",
+      "GUID": "{38D333E0-851E-4DD7-B022-987990E84CD4}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.64656",
+      "DurationMax": "3.64656",
+      "MediaRefs": [
+       {
+        "Id": "324631950"
+       },
+       {
+        "Id": "348498764"
+       }
+      ]
+     },
+     {
       "Id": "340271938",
       "Name": "walking",
       "ObjectPath": "\\Events\\Default Work Unit\\Player\\walking",
@@ -1203,6 +1258,6 @@
     ]
    }
   ],
-  "FileHash": "{986CF1A5-F429-BF03-A3D2-51D909E26F03}"
+  "FileHash": "{EB086B6D-D294-24B3-2206-F51714505036}"
  }
 }

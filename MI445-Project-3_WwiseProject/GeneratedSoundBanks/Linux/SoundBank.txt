@@ -8,8 +8,10 @@ Event	ID	Name			Wwise Object Path	Notes
 	1505888634	countDown			\Default Work Unit\UI\countDown	
 	1569631265	clickDeep			\Default Work Unit\UI\clickDeep	
 	1569818952	enemyDeaggro			\Default Work Unit\Enemy\enemyDeaggro	
+	1593864692	defeat			\Default Work Unit\UI\defeat	
 	1942692385	dash			\Default Work Unit\Player\dash	
 	2398231425	score			\Default Work Unit\UI\score	
+	2716678721	victory			\Default Work Unit\UI\victory	
 	2908587290	clickNormal			\Default Work Unit\UI\clickNormal	
 	3120750319	clickCartoon			\Default Work Unit\UI\clickCartoon	
 	3225277938	sirenFade			\Default Work Unit\UI\sirenFade	
@@ -59,6 +61,8 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	262483321	CartoonClick	.cache\9A\{9A6C3EBE-3469-FB18-4699-7B1C93DF8F4D}.wem		\Containers\Default Work Unit\UI\CartoonClick		20820
 	296959246	countdown_02	.cache\74\{74622209-F8E8-9572-EEA6-9C4BEA3BA3DC}.wem		\Containers\Default Work Unit\UI\countdownSound\countdown_02		34128
 	311369634	AlertBarks_02	.cache\A1\{A1A6FDFD-1EFB-041A-1238-223E02661937}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_02		159648
+	324631950	victoryMusWav	.cache\B8\{B83910AE-62FE-FBCD-8A47-F1587AA9C938}.wem		\Containers\Default Work Unit\UI\victoryMusWav		626432
+	348498764	victoryScreamWav	.cache\5E\{5E006C00-1CAE-5FFE-58EE-6EEC0407DF27}.wem		\Containers\Default Work Unit\UI\victoryScreamWav		643348
 	361501574	Walk	.cache\93\{93FB86E2-8FB7-3CCA-22FB-F44D15D35A8D}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk		30244
 	375651391	DeepClick	.cache\02\{02BC1FD0-6FD4-A6C1-1F78-295F6EF3DDA4}.wem		\Containers\Default Work Unit\UI\DeepClick		18256
 	377216009	DeAggroBarks_05	.cache\57\{57E95E33-D4BB-6634-1DBC-DD847F7C1676}.wem		\Containers\Default Work Unit\Enemy\EnemyDeaggro\DeAggroBarks_05		229080
@@ -83,6 +87,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	624638687	Jump_05	.cache\D9\{D98200E3-4A65-D467-299A-DDB709880070}.wem		\Containers\Default Work Unit\Player\Jump\Jump_05		65760
 	626104476	EnemyWalk_02	.cache\55\{55C2FC56-7828-C048-5933-3CFC9D3C1DE7}.wem		\Containers\Default Work Unit\Enemy\EnemyWalk\EnemyWalk_02		21742
 	641251755	855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_09	.cache\0D\{0DCE1FC1-8A81-FB0A-8C99-95ED1B3663B5}.wem		\Containers\Default Work Unit\Player\Dash\855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon_09		13724
+	670866992	defeat	.cache\EF\{EF5A2A3C-AE73-F73D-78FD-1CA75972278C}.wem		\Containers\Default Work Unit\UI\defeat		452096
 	674368822	AlertBarks_06	.cache\0A\{0A6D81C6-C4F9-220E-6A78-B66B4D20B4F4}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_06		262204
 	687024915	Walk_06	.cache\58\{58294CAF-A0A4-4D3A-855B-767102154F31}.wem		\Containers\Default Work Unit\Player\Walking\WalkOutside\Walk_06		28016
 	705228558	AlertBarks_04	.cache\33\{3311A569-8628-836B-AFD1-793EA2A106B0}.wem		\Containers\Default Work Unit\Enemy\EnemyAlert\AlertBarks_04		179588

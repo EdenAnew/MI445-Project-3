@@ -322,6 +322,35 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="defeat" ID="{179A00A7-1438-4CF6-A49C-60475BA731C9}">
+							<ChildrenList>
+								<Action Name="" ID="{B7FDA0C0-8331-47A9-9AB7-002DFB5E207A}" ShortID="880970336">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="defeat" ID="{37A3EAD4-2086-414E-A229-7825B45B4705}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="victory" ID="{38D333E0-851E-4DD7-B022-987990E84CD4}">
+							<ChildrenList>
+								<Action Name="" ID="{4C321E2F-DBE8-47C2-BFC4-FFA64B53635A}" ShortID="346378151">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="victoryMusWav" ID="{C839BE64-3EF1-4487-91E2-2C9606FBDF7D}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{062F6026-2A04-4075-8BE5-72663848C1B7}" ShortID="366681440">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="victoryScreamWav" ID="{4182319F-6A74-48CD-B243-A8A39269AA48}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

@@ -196,7 +196,11 @@ public class LevelManager: MonoBehaviour
 
         Main.END_GAME();
         if (gameOverScreen != null)
+        {
+            AkUnitySoundEngine.PostEvent(won ? "victory" : "defeat", gameObject);
             gameOverScreen.Show(won);
+        }
+            
     }
 
     /// <summary>
