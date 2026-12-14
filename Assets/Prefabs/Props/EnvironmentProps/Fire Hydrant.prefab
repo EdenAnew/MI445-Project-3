@@ -107,6 +107,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cd88ded06c0e9ed4ba411216b08413f8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7212157800584069367}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cd88ded06c0e9ed4ba411216b08413f8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8258017251507834620}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cd88ded06c0e9ed4ba411216b08413f8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8933186940648948512}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cd88ded06c0e9ed4ba411216b08413f8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7333901269125691890}
   m_SourcePrefab: {fileID: 100100000, guid: cd88ded06c0e9ed4ba411216b08413f8, type: 3}
 --- !u!1 &7233604188101064110 stripped
 GameObject:
@@ -135,6 +144,67 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -3756691635320159239, guid: cd88ded06c0e9ed4ba411216b08413f8, type: 3}
+--- !u!114 &8258017251507834620
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7233604188101064110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1528688e5c89781489e3bbb5cf50b394, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  scoreInfo:
+    points: 1000
+    description: Fire Hydrant Destroyed
+    crime: 1
+--- !u!114 &8933186940648948512
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7233604188101064110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e23cb47846d3c54f9c4a1d147025440, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _crimeInfo:
+    main: 0
+    type: 2
+  popupParticlePool:
+  - {fileID: 2684794789888846413, guid: 78df15f921b889b4c9e3c0eef61f4931, type: 3}
+  - {fileID: 7898814767737335659, guid: bc4aaac357831b04ebc5cd8a8fe63bea, type: 3}
+  - {fileID: 3564488586542549620, guid: c592628fb4213d4468cb8955536e7e01, type: 3}
+  - {fileID: 2882268308788286523, guid: 2085addca16d82a42b8370ab57b577f7, type: 3}
+  - {fileID: 6199174249386104647, guid: f6f6dc77d84596f41b50e538e341e408, type: 3}
+  - {fileID: 1574201218524426449, guid: f3da431d859bf094b84639e98cc855c1, type: 3}
+  popupOffset: {x: 0, y: 1, z: 0}
+--- !u!114 &7333901269125691890
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7233604188101064110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efca5c89deff12c448a5cac61f5d2b57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canBeKicked: 1
+  canBeDashed: 1
+  canBeHitWithObjects: 0
+  throwableLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  minThrowableSpeed: 0
+  onBreak:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &8009999398374928148 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cd88ded06c0e9ed4ba411216b08413f8, type: 3}

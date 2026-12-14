@@ -12,6 +12,8 @@ GameObject:
   - component: {fileID: 545398310470885438}
   - component: {fileID: 2117605268160026810}
   - component: {fileID: 9058503744684777657}
+  - component: {fileID: 3725884861969566758}
+  - component: {fileID: 1288437151978128225}
   m_Layer: 0
   m_Name: toolbox
   m_TagString: Untagged
@@ -106,3 +108,48 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 5169198934608203653, guid: ae4033f84fb641a459366ff0dcf9f8a2, type: 3}
+--- !u!54 &3725884861969566758
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9190341240913516826}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!114 &1288437151978128225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9190341240913516826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e1406adc05fdc5459eb9d695ba5b6c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  localDescriptionText: Toolbox Thrown
+  thrown: 0
+  rb: {fileID: 0}
+  throwMultiplier: 7
+  upForceMultiplier: 2
+  rotateTowardsCamera: 0

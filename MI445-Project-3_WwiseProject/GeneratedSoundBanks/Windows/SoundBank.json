@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C2949CAE-BE24-4550-80C7-97E345AECE8A}",
     "Language": "SFX",
-    "Hash": "{A683F4B5-E5A7-3A3A-D396-D4DD543EE419}",
+    "Hash": "{B8F184AC-7507-BC4B-9E7D-0D1D2F663B56}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SoundBank",
     "ShortName": "SoundBank",
     "Path": "SoundBank.bnk",
@@ -86,6 +86,14 @@
       "Location": "Memory",
       "ShortName": "521590__fission9__hiking-boot-footsteps-on-stone.wav",
       "CachePath": "AD/{AD6AE180-D25C-0D61-F4C5-24DB59BB647C}.wem"
+     },
+     {
+      "Id": "134134960",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "countdown.wav",
+      "CachePath": "7E/{7E595C76-7670-B060-AF03-030DB6A8051C}.wem"
      },
      {
       "Id": "137762933",
@@ -176,12 +184,36 @@
       "CachePath": "9A/{9A6C3EBE-3469-FB18-4699-7B1C93DF8F4D}.wem"
      },
      {
+      "Id": "296959246",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "countdown.wav",
+      "CachePath": "74/{74622209-F8E8-9572-EEA6-9C4BEA3BA3DC}.wem"
+     },
+     {
       "Id": "311369634",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "AlertBarks.wav",
       "CachePath": "A1/{A1A6FDFD-1EFB-041A-1238-223E02661937}.wem"
+     },
+     {
+      "Id": "324631950",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "victoryMusWav.wav",
+      "CachePath": "B8/{B83910AE-62FE-FBCD-8A47-F1587AA9C938}.wem"
+     },
+     {
+      "Id": "348498764",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "victoryScreamWav.wav",
+      "CachePath": "5E/{5E006C00-1CAE-5FFE-58EE-6EEC0407DF27}.wem"
      },
      {
       "Id": "361501574",
@@ -376,6 +408,14 @@
       "CachePath": "0D/{0DCE1FC1-8A81-FB0A-8C99-95ED1B3663B5}.wem"
      },
      {
+      "Id": "670866992",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "defeat.wav",
+      "CachePath": "EF/{EF5A2A3C-AE73-F73D-78FD-1CA75972278C}.wem"
+     },
+     {
       "Id": "674368822",
       "Language": "SFX",
       "Streaming": "false",
@@ -406,6 +446,14 @@
       "Location": "Memory",
       "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
       "CachePath": "19/{19328F48-D7E5-54CB-41B3-D4049910954B}.wem"
+     },
+     {
+      "Id": "736716782",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "pop.wav",
+      "CachePath": "A5/{A514C963-7CF4-3355-49C9-682099836FA5}.wem"
      },
      {
       "Id": "750266820",
@@ -454,6 +502,14 @@
       "Location": "Memory",
       "ShortName": "855286__oldome__swooshes-swish-small-variations-stick-woosh-swing-weapon.wav",
       "CachePath": "C2/{C24B9CDA-50F2-F70B-C87A-7C3BF4850100}.wem"
+     },
+     {
+      "Id": "861201498",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "scoreChimeWav.wav",
+      "CachePath": "9C/{9C22F816-9B13-BEC5-26F9-4CA0F90914ED}.wem"
      },
      {
       "Id": "866759915",
@@ -598,6 +654,14 @@
       "Location": "Memory",
       "ShortName": "54779__bevangoldswain__running-hard-surface.wav",
       "CachePath": "B8/{B808192B-A0E8-55AA-F2CD-0B87B2ACAFF1}.wem"
+     },
+     {
+      "Id": "1069937131",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "countdown.wav",
+      "CachePath": "F0/{F0FD6F3E-4D61-44E8-C5B2-D3231B7C6BC6}.wem"
      }
     ],
     "Plugins": {
@@ -656,6 +720,29 @@
       ]
      },
      {
+      "Id": "1505888634",
+      "Name": "countDown",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\countDown",
+      "GUID": "{7DC93A6F-EC7C-4942-BEAD-33CD2639DB34}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.49118",
+      "DurationMax": "3.49118",
+      "MediaRefs": [
+       {
+        "Id": "134134960"
+       },
+       {
+        "Id": "296959246"
+       },
+       {
+        "Id": "736716782"
+       },
+       {
+        "Id": "1069937131"
+       }
+      ]
+     },
+     {
       "Id": "1942692385",
       "Name": "dash",
       "ObjectPath": "\\Events\\Default Work Unit\\Player\\dash",
@@ -699,6 +786,20 @@
        },
        {
         "Id": "931847516"
+       }
+      ]
+     },
+     {
+      "Id": "1593864692",
+      "Name": "defeat",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\defeat",
+      "GUID": "{179A00A7-1438-4CF6-A49C-60475BA731C9}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.56236",
+      "DurationMax": "2.56236",
+      "MediaRefs": [
+       {
+        "Id": "670866992"
        }
       ]
      },
@@ -785,8 +886,8 @@
       "GUID": "{2460AC70-CE8E-4DFE-8F3F-E2730B679CB4}",
       "MaxAttenuation": "50",
       "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0.78884",
+      "DurationMin": "0.019929998",
+      "DurationMax": "0.48883998",
       "MediaRefs": [
        {
         "Id": "71786070"
@@ -913,6 +1014,20 @@
       ]
      },
      {
+      "Id": "2398231425",
+      "Name": "score",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\score",
+      "GUID": "{182CF4F5-4E17-4A4A-9E71-076E7A0A1A9C}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.26477",
+      "DurationMax": "0.26477",
+      "MediaRefs": [
+       {
+        "Id": "861201498"
+       }
+      ]
+     },
+     {
       "Id": "3225277938",
       "Name": "sirenFade",
       "ObjectPath": "\\Events\\Default Work Unit\\UI\\sirenFade",
@@ -1000,6 +1115,23 @@
       ]
      },
      {
+      "Id": "2716678721",
+      "Name": "victory",
+      "ObjectPath": "\\Events\\Default Work Unit\\UI\\victory",
+      "GUID": "{38D333E0-851E-4DD7-B022-987990E84CD4}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.64656",
+      "DurationMax": "3.64656",
+      "MediaRefs": [
+       {
+        "Id": "324631950"
+       },
+       {
+        "Id": "348498764"
+       }
+      ]
+     },
+     {
       "Id": "340271938",
       "Name": "walking",
       "ObjectPath": "\\Events\\Default Work Unit\\Player\\walking",
@@ -1064,6 +1196,15 @@
     ],
     "GameParameters": [
      {
+      "Id": "2418135853",
+      "Name": "comboLevel",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\comboLevel",
+      "GUID": "{5915494D-48CC-4A1D-B38A-DD4AAFB0918B}",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
       "Id": "4126932161",
       "Name": "StarLevel",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\StarLevel",
@@ -1117,6 +1258,6 @@
     ]
    }
   ],
-  "FileHash": "{3273A031-7CA5-CD68-3336-345B3461F6A2}"
+  "FileHash": "{FCE3A2BB-02D9-B4F4-68D8-8E481459281A}"
  }
 }

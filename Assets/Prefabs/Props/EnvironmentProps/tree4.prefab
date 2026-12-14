@@ -13,6 +13,9 @@ GameObject:
   - component: {fileID: 6097834300581773726}
   - component: {fileID: 1307459318602000880}
   - component: {fileID: 5815743908154601479}
+  - component: {fileID: -946750909983759154}
+  - component: {fileID: 1641434923120371520}
+  - component: {fileID: 6123693964704092676}
   m_Layer: 0
   m_Name: tree4
   m_TagString: Untagged
@@ -128,3 +131,63 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.3730662, y: 1.89, z: 1.4437251}
   m_Center: {x: 0, y: 4.16, z: 0.00000008940697}
+--- !u!114 &-946750909983759154
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6997812804029516231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1528688e5c89781489e3bbb5cf50b394, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  scoreInfo:
+    points: 1000
+    description: Small Tree Destroyed
+    crime: 1
+--- !u!114 &1641434923120371520
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6997812804029516231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e23cb47846d3c54f9c4a1d147025440, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _crimeInfo:
+    main: 0
+    type: 2
+  popupParticlePool:
+  - {fileID: 2684794789888846413, guid: 78df15f921b889b4c9e3c0eef61f4931, type: 3}
+  - {fileID: 7898814767737335659, guid: bc4aaac357831b04ebc5cd8a8fe63bea, type: 3}
+  - {fileID: 1574201218524426449, guid: f3da431d859bf094b84639e98cc855c1, type: 3}
+  - {fileID: 2882268308788286523, guid: 2085addca16d82a42b8370ab57b577f7, type: 3}
+  - {fileID: 8170638932147737218, guid: a4d3ae2795d61e841b499d167c70d24f, type: 3}
+  popupOffset: {x: 0, y: 1, z: 0}
+--- !u!114 &6123693964704092676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6997812804029516231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efca5c89deff12c448a5cac61f5d2b57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canBeKicked: 1
+  canBeDashed: 1
+  canBeHitWithObjects: 1
+  throwableLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  minThrowableSpeed: 0
+  onBreak:
+    m_PersistentCalls:
+      m_Calls: []
