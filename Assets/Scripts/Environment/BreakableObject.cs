@@ -69,7 +69,8 @@ public class BreakableObject : MonoBehaviour, IKickable
     {
         scoringComponent.Score();
         crimeComponent.CommitCrime();
-        breakParticles.Play();
+        if (breakParticles != null) breakParticles.Play();
+        
 
         //added Invoke so we can call sound/other functions if needed
         isBroken = true;
