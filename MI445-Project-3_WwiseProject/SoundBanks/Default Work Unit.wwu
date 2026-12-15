@@ -29,6 +29,16 @@
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>
 				</SoundBank>
+				<SoundBank Name="Ambience" ID="{6E6A6E7C-7019-4615-8E9A-22E68163805C}">
+					<ObjectInclusionList>
+						<ObjectRef Name="ambienceStop" ID="{B3A53D50-7282-4289-8266-1461910579DE}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="ambienceResume" ID="{1948583E-5ADF-433C-9754-D94ECECE9DA3}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="ambiencePlay" ID="{13BF4E8D-38B1-464F-BE5A-33BA1A632DED}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="ambiencePause" ID="{DC512975-50F3-4F9C-8933-6C79957ABF21}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundBanks>

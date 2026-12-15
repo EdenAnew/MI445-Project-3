@@ -3339,6 +3339,2961 @@
 						</Sound>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Ambience" ID="{B6C60E53-393F-4554-81BF-3DE491BBFEDF}" ShortID="1071867286">
+					<ChildrenList>
+						<BlendContainer Name="MonumentAmbience" ID="{6B943A7C-4E43-44E6-B7DA-2DEDD2C4E1F9}" ShortID="390096382">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-4</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<RandomSequenceContainer Name="SoundBEdPeaceful" ID="{12B0A24A-35EA-4DA0-ABB2-4B8EA82AFB57}" ShortID="806691884">
+									<PropertyList>
+										<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="NYAmbience" ID="{F437823F-7CD8-40FB-9DAB-3D612250888C}" ShortID="3419373">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>25</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="NYAmbience" ID="{0BE80013-3CC5-480B-95B8-5D9D95AE6F98}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="349.71411"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>NYAmbience.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="855547918"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="NYAmbience" ID="{0BE80013-3CC5-480B-95B8-5D9D95AE6F98}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="NYAmbience_01" ID="{9A0AD388-D72F-4801-8493-4B48FCAA9494}" ShortID="880819404">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>25</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="NYAmbience" ID="{30BA0359-17D7-48A3-93EA-E592FD10CAAC}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="26.99118"/>
+														<Property Name="TrimEnd" Type="Real64" Value="350.59415"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>NYAmbience.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="474077870"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="NYAmbience" ID="{30BA0359-17D7-48A3-93EA-E592FD10CAAC}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="NYAmbience_02" ID="{DEE240E8-66A6-4E3C-981C-2ED849E73B89}" ShortID="144092585">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>25</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="NYAmbience" ID="{3AF224CB-56BE-4B69-B36E-E61261C21884}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="49.2882"/>
+														<Property Name="TrimEnd" Type="Real64" Value="348.83386"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>NYAmbience.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="848802461"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="NYAmbience" ID="{3AF224CB-56BE-4B69-B36E-E61261C21884}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="NYAmbience_03" ID="{1EEA0B5B-0CD6-4F35-9EA4-D14AD63D6EEE}" ShortID="404568915">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>25</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="NYAmbience" ID="{502E93FB-D5D9-4453-9C59-EDAF6202BEED}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="75.98595"/>
+														<Property Name="TrimEnd" Type="Real64" Value="350.30079"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>NYAmbience.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="808784133"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="NYAmbience" ID="{502E93FB-D5D9-4453-9C59-EDAF6202BEED}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="NYAmbience_04" ID="{7DA16043-78C8-4C14-95D0-36055EFA5C51}" ShortID="585364526">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>25</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="NYAmbience" ID="{1F725889-9801-4E3B-BD90-3E0928C6FDCC}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="104.44402"/>
+														<Property Name="TrimEnd" Type="Real64" Value="350.59405"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>NYAmbience.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="523903155"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="NYAmbience" ID="{1F725889-9801-4E3B-BD90-3E0928C6FDCC}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="NYAmbience_05" ID="{6A23B9ED-51AD-47F0-8B3D-910E5BCD0120}" ShortID="983835851">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>25</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="NYAmbience" ID="{B85C2F68-3026-47B6-AD3E-EA07CE257DC9}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="133.1955"/>
+														<Property Name="TrimEnd" Type="Real64" Value="350.59407"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>NYAmbience.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="42412670"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="NYAmbience" ID="{B85C2F68-3026-47B6-AD3E-EA07CE257DC9}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="NYAmbience_06" ID="{8D422E84-EC01-44A3-85E1-93E258B6C6EE}" ShortID="87070867">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>25</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="NYAmbience" ID="{3A708A78-E623-4D9C-BF5E-0F7EE0D8D063}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="185.12445"/>
+														<Property Name="TrimEnd" Type="Real64" Value="350.5941"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>NYAmbience.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="42880110"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="NYAmbience" ID="{3A708A78-E623-4D9C-BF5E-0F7EE0D8D063}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="NYAmbience_07" ID="{E59B8FF2-E0D3-40C9-B089-8EF4CB3CAD5F}" ShortID="546969285">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>25</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="NYAmbience" ID="{4DFC4F86-76E5-4B64-837C-1FF598906CA5}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="217.39643"/>
+														<Property Name="TrimEnd" Type="Real64" Value="350.88742"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>NYAmbience.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="245228874"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="NYAmbience" ID="{4DFC4F86-76E5-4B64-837C-1FF598906CA5}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="NYAmbience_08" ID="{E30837ED-AD71-4264-972F-B5ED3F830F8D}" ShortID="177618488">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>25</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="NYAmbience" ID="{728E738E-936D-4EC7-B4EF-FF06DC7B6186}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="257.88331"/>
+														<Property Name="TrimEnd" Type="Real64" Value="350.30076"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>NYAmbience.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="931255253"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="NYAmbience" ID="{728E738E-936D-4EC7-B4EF-FF06DC7B6186}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="NYAmbience_09" ID="{DC9B32D8-84AE-4394-AE8A-BA4D49688A80}" ShortID="609133613">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Lowpass" Type="int16">
+													<ValueList>
+														<Value>25</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="NYAmbience" ID="{0E5B8677-8E87-4682-8D54-A349C5C7F456}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="301.01062"/>
+														<Property Name="TrimEnd" Type="Real64" Value="349.71409"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>NYAmbience.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="831868797"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="NYAmbience" ID="{0E5B8677-8E87-4682-8D54-A349C5C7F456}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="SoundBEdChatter" ID="{C1C28705-99B1-4E4F-AD20-4D445126BF42}" ShortID="136777271">
+									<PropertyList>
+										<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="ambientChatter" ID="{CE12EBE4-3992-4AC1-A1BA-08A7A110992B}" ShortID="314523613">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{9CE65282-9245-4D39-BB96-C42AA1A34C46}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="770884724"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{9CE65282-9245-4D39-BB96-C42AA1A34C46}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_01" ID="{8DEC6C3B-A89A-4573-998B-FDE18D35664C}" ShortID="316563361">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{C4956EE0-62CD-4190-9926-0A37579A2B26}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="4.70316"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1007928640"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{C4956EE0-62CD-4190-9926-0A37579A2B26}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_02" ID="{49FA9239-45E2-4881-A447-EA1CB9E5706E}" ShortID="349057135">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{622D5EA3-151A-49C8-A429-3A0100CD70D8}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="9.19254"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="74768041"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{622D5EA3-151A-49C8-A429-3A0100CD70D8}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_03" ID="{C06780E4-BAF3-4424-9F8F-6882B1AAA9A5}" ShortID="167269603">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{1D0EF59A-E230-4870-B52E-DF7B2144D45C}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="12.93369"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="829946331"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{1D0EF59A-E230-4870-B52E-DF7B2144D45C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_04" ID="{667D9885-B3CC-4876-96A2-C0E565871E63}" ShortID="135389582">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{F00E0778-9BDC-43AD-A008-4AD33AA978AE}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="17.1024"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="694384979"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{F00E0778-9BDC-43AD-A008-4AD33AA978AE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_05" ID="{E9841BC1-49DD-4426-8626-04098D0FFEE4}" ShortID="136270227">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{AD041B27-3321-4C48-B7DD-1111D996D00A}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="20.62977"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="552275559"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{AD041B27-3321-4C48-B7DD-1111D996D00A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_06" ID="{65548301-27DD-40CD-848C-25CB94F3A642}" ShortID="652950741">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{9E0A13F8-D428-408B-B319-5133C0545703}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="25.22604"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="191088134"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{9E0A13F8-D428-408B-B319-5133C0545703}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_07" ID="{BBB7F67C-79EB-4CF4-9BDD-1BB8F74BA647}" ShortID="281523241">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{66D53EAE-50A5-481B-8991-BB0A0319ED1A}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="28.68215"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="534546868"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{66D53EAE-50A5-481B-8991-BB0A0319ED1A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_08" ID="{CC08D33D-FE7F-4C2A-A212-7DE5DE64C281}" ShortID="223924479">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{2C944916-0808-4339-AABC-E99F49E112B1}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="33.63472"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="737695221"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{2C944916-0808-4339-AABC-E99F49E112B1}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_09" ID="{D957533E-8080-4B5B-9683-E19642F5EB4E}" ShortID="499326238">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{AA6664C0-CF32-43A9-B70E-2353D7580D63}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="36.94831"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1215678"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{AA6664C0-CF32-43A9-B70E-2353D7580D63}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_10" ID="{8B026F8E-F9A9-4AAE-A437-21503931C856}" ShortID="546997879">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{360B3E54-89C4-47B0-8AEB-CB2308AF6582}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="41.11702"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="792898858"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{360B3E54-89C4-47B0-8AEB-CB2308AF6582}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_11" ID="{23B1AEB2-ACBD-4930-ADC5-15E7DA2A56A8}" ShortID="646819026">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{164DE151-6CBB-4FF5-8E0D-F66891E98FFA}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="44.96506"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="102409034"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{164DE151-6CBB-4FF5-8E0D-F66891E98FFA}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="ambientChatter_12" ID="{748D1389-DDAE-4876-9319-41A53D67D393}" ShortID="605568418">
+											<PropertyList>
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="ambientChatter" ID="{7A4E5D57-D8D2-404D-B227-E463E501455F}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="50.41645"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>ambientChatter.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="52233449"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="ambientChatter" ID="{7A4E5D57-D8D2-404D-B227-E463E501455F}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="BirdCall" ID="{57D20564-1E99-46F7-9E21-987063E9752F}" ShortID="1035511897">
+									<PropertyList>
+										<Property Name="3DPosition" Type="int16" Value="2"/>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="InitialDelay" Type="Real64">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{6B91B01C-F51D-4175-921E-CEC8301B312E}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{7EC1212D-9E0A-4405-8D34-CEA778BF3D7A}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="25"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{2F39AEC6-6D73-432E-917D-EF581BEF3FF0}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="15"/>
+															<Property Name="Min" Type="Real64" Value="-15"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+										<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.2">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{0328F2D6-FE47-4ACA-84E0-CDF885A756CC}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-16</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{41A2DCF0-1DED-4559-8860-DB01E160764F}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="3"/>
+															<Property Name="Min" Type="Real64" Value="-6"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="collaredDove" ID="{EDBCF822-2533-4052-A1A4-50CD247A9ED8}" ShortID="176439117">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="collaredDove" ID="{3E69C1AB-E231-4347-BB1D-47BBEF77A13C}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="0"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.97322"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-16</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>collaredDove.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="422809639"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="collaredDove" ID="{3E69C1AB-E231-4347-BB1D-47BBEF77A13C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdchirp" ID="{C9AD5428-71FF-4E80-9FC3-FAC7E29C99B7}" ShortID="469358504">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdchirp" ID="{5500463B-9F57-40E3-9FE4-EA9263DE4C78}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="13.22153"/>
+														<Property Name="TrimEnd" Type="Real64" Value="14.29373"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-15</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdchirp.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="475550394"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdchirp" ID="{5500463B-9F57-40E3-9FE4-EA9263DE4C78}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="DoveinChimney" ID="{7A7E4B77-6757-4D5E-8F38-0A22BD749560}" ShortID="112196828">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="DoveinChimney" ID="{2E67D2EC-E1DD-44EE-B6B1-46F11657CDF1}">
+													<PropertyList>
+														<Property Name="LoopBegin" Type="Real64" Value="0"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="1.31819"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>12</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>DoveinChimney.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="83285316"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="DoveinChimney" ID="{2E67D2EC-E1DD-44EE-B6B1-46F11657CDF1}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav" ID="{9E4BE805-11D0-4518-8557-4CC4C10CD795}" ShortID="217738353">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{6D8CCF82-863D-4947-943E-E2988F6C62ED}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="0.30042"/>
+														<Property Name="TrimEnd" Type="Real64" Value="2.13336"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="316893321"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{6D8CCF82-863D-4947-943E-E2988F6C62ED}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdchirp_01" ID="{69255261-AAD4-43B6-BFE0-F16D69DD0594}" ShortID="435137248">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdchirp" ID="{0869BC2F-5934-4C4A-A401-E95759F0C5B4}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="16.8811"/>
+														<Property Name="TrimEnd" Type="Real64" Value="19.00072"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-12</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdchirp.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="913329135"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdchirp" ID="{0869BC2F-5934-4C4A-A401-E95759F0C5B4}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav_01" ID="{3BC990B5-D8A0-4C87-AF1E-73804483A805}" ShortID="199821058">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{2417E62A-8045-46BB-B90D-926F710F701E}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="2.10318"/>
+														<Property Name="TrimEnd" Type="Real64" Value="3.24491"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1024406592"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{2417E62A-8045-46BB-B90D-926F710F701E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav_02" ID="{D23CF47F-2A63-4A39-9C4B-C2E788720A9E}" ShortID="1027137864">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{657291E5-CE90-40EB-A3A0-48F3861A1DA2}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="3.47029"/>
+														<Property Name="TrimEnd" Type="Real64" Value="4.80708"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="95610224"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{657291E5-CE90-40EB-A3A0-48F3861A1DA2}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav_03" ID="{0D5A031C-8741-4265-94E0-27F809B3B745}" ShortID="35609959">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{3B2C6772-FA70-4C2F-90AB-0FBED3DD00AA}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="7.85696"/>
+														<Property Name="TrimEnd" Type="Real64" Value="10.63604"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="889984854"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{3B2C6772-FA70-4C2F-90AB-0FBED3DD00AA}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav_04" ID="{65A1A353-E8A9-4CE3-9BC4-61A16D769B8E}" ShortID="522637493">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{1D17FBDE-5CD8-48DF-95F6-153BA1AD9894}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="10.66621"/>
+														<Property Name="TrimEnd" Type="Real64" Value="11.46231"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="339782946"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{1D17FBDE-5CD8-48DF-95F6-153BA1AD9894}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav_05" ID="{510D5F7D-14DA-45E1-A2CE-66F9017F3173}" ShortID="751670944">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{C8D0E6A6-8959-49EC-B1CE-32E3D04462EF}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="11.46237"/>
+														<Property Name="TrimEnd" Type="Real64" Value="12.13823"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="6791634"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{C8D0E6A6-8959-49EC-B1CE-32E3D04462EF}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav_06" ID="{9B8AA62C-D594-4977-9BFA-22F7B8D43F47}" ShortID="72952837">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{B118E68A-D2F6-4DDA-B6F1-EF7B89DD4EBD}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="12.13832"/>
+														<Property Name="TrimEnd" Type="Real64" Value="12.90429"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="66926087"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{B118E68A-D2F6-4DDA-B6F1-EF7B89DD4EBD}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav_07" ID="{2B14A74D-9319-4B14-BCFD-2F814BC85DEA}" ShortID="406539040">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{97DF163A-E453-47D3-AC58-62D749968C98}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="12.87432"/>
+														<Property Name="TrimEnd" Type="Real64" Value="14.22621"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="883020050"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{97DF163A-E453-47D3-AC58-62D749968C98}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav_08" ID="{A020ED93-CF55-48F4-BC4C-B002D6A7EDF2}" ShortID="748191825">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{D9DDA960-CA73-466C-9715-788D495253F5}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="14.16628"/>
+														<Property Name="TrimEnd" Type="Real64" Value="15.89367"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="853003971"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{D9DDA960-CA73-466C-9715-788D495253F5}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav_09" ID="{16897429-E808-4E4F-A75B-C1F66035899A}" ShortID="252251924">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{132CB1A2-1619-43D3-A2BF-9ACD5C44D459}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="15.89377"/>
+														<Property Name="TrimEnd" Type="Real64" Value="17.20078"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="964191402"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{132CB1A2-1619-43D3-A2BF-9ACD5C44D459}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav_10" ID="{842FBDAA-0FF2-479A-B911-0197CFECC998}" ShortID="349844267">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{3DCEB52D-DE95-4BD7-92F0-0791397F195F}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="21.0165"/>
+														<Property Name="TrimEnd" Type="Real64" Value="22.38458"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1034309041"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{3DCEB52D-DE95-4BD7-92F0-0791397F195F}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="birdRealWav_11" ID="{14126E78-95F5-4161-8EF1-78F2032E45F1}" ShortID="852518628">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="birdRealWav" ID="{CDB653EF-095F-438B-8DC9-9AEB0B89E2C6}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="22.41354"/>
+														<Property Name="TrimEnd" Type="Real64" Value="24.8034"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>birdRealWav.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="12448830"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="birdRealWav" ID="{CDB653EF-095F-438B-8DC9-9AEB0B89E2C6}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="collaredDove_01" ID="{8134D772-E282-44D2-AF9D-8E0F7E836543}" ShortID="1071279243">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="collaredDove" ID="{93941524-F892-4C67-AA6B-21D03FB4C4C3}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.02063"/>
+														<Property Name="TrimEnd" Type="Real64" Value="1.53259"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>-16</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>collaredDove.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="337469681"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="collaredDove" ID="{93941524-F892-4C67-AA6B-21D03FB4C4C3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="DoveinChimney_01" ID="{837ABEC4-A429-4144-ADC4-13F45C776FCA}" ShortID="130044847">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="DoveinChimney" ID="{F819D4F3-B5D3-4BBB-A21C-368B8E1F2BE7}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.40254"/>
+														<Property Name="TrimEnd" Type="Real64" Value="2.44138"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>12</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>DoveinChimney.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="677506160"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="DoveinChimney" ID="{F819D4F3-B5D3-4BBB-A21C-368B8E1F2BE7}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<PositioningInfo>
+										<Position Name="" ID="{C65E0B8B-4E74-44AA-B055-02A04ABE61FE}">
+											<PropertyList>
+												<Property Name="NewPathForEachSound" Type="bool" Value="True"/>
+												<Property Name="PlayMechanismRandomOrSequence" Type="int16" Value="1"/>
+											</PropertyList>
+											<ChildrenList>
+												<Path2D Name="BirdCall_Path" ID="{601CA77F-CADA-42AB-8B69-5D92997DC6EB}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+														<Property Name="RandomZ" Type="Real64" Value="50"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-0</XPos>
+															<YPos>56.21469</YPos>
+															<ZPos>100</ZPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="BirdCall_Path_01" ID="{92051764-8263-4ADF-AE65-D23A96EE9390}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+														<Property Name="RandomZ" Type="Real64" Value="50"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-62.94416</XPos>
+															<YPos>34.18079</YPos>
+															<ZPos>100</ZPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="BirdCall_Path_02" ID="{56B92137-9DB4-43D4-BA2F-9647BDBB26A5}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+														<Property Name="RandomZ" Type="Real64" Value="50"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-58.88325</XPos>
+															<YPos>-5.9322</YPos>
+															<ZPos>100</ZPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="BirdCall_Path_03" ID="{9D6F6EC2-092C-4958-B921-E35695D5CD26}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+														<Property Name="RandomZ" Type="Real64" Value="50"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-29.94924</XPos>
+															<YPos>-61.8644</YPos>
+															<ZPos>100</ZPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="BirdCall_Path_04" ID="{64E61262-7314-4974-9558-615E0CE8F922}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+														<Property Name="RandomZ" Type="Real64" Value="50"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>11.16751</XPos>
+															<YPos>-69.774</YPos>
+															<ZPos>100</ZPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="BirdCall_Path_05" ID="{F891D5AB-A76C-40C3-B24B-A559D803E48C}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+														<Property Name="RandomZ" Type="Real64" Value="50"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>65.98985</XPos>
+															<YPos>-13.27682</YPos>
+															<ZPos>100</ZPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="BirdCall_Path_06" ID="{3128FFEF-1576-48EB-99EE-F29CFA95B4B4}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+														<Property Name="RandomZ" Type="Real64" Value="50"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>58.88325</XPos>
+															<YPos>60.73447</YPos>
+															<ZPos>100</ZPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+											</ChildrenList>
+										</Position>
+									</PositioningInfo>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="CarHonking" ID="{046E6252-206A-44A1-8100-3BB8EB5E872B}" ShortID="888617341">
+									<PropertyList>
+										<Property Name="3DPosition" Type="int16" Value="2"/>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="InitialDelay" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{DEC93BF8-B984-4FC4-825A-5C295333D614}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{03733EF4-2DC2-497D-A297-65BFEB9B94FD}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="25"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{5638E089-7CB8-4B91-BA48-AEEA884E1968}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="10"/>
+															<Property Name="Min" Type="Real64" Value="-10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+										<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="5">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{D82C221E-0E72-4EED-AF95-6D401C1870DA}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="30"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-6</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{4DE1F21E-DF77-4C2A-A418-EA1D14C9F830}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Min" Type="Real64" Value="-6"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="carHorn2" ID="{E94D0741-31DF-4EBC-A251-E7FE959D74E9}" ShortID="807971563">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="carHorn2" ID="{504D24FE-C89F-4281-884F-95072CBAA581}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="1.48152"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>3</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>carHorn2.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="5115104"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="carHorn2" ID="{504D24FE-C89F-4281-884F-95072CBAA581}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="carHorn3" ID="{49BF9B16-0977-478E-8702-D5B5DA68FBC7}" ShortID="921839723">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="carHorn3" ID="{DDC3B204-D783-4BAC-8F0A-44EE1B59B4FA}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.74448"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="1.62991"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>carHorn3.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="109594502"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="carHorn3" ID="{DDC3B204-D783-4BAC-8F0A-44EE1B59B4FA}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="carHorn" ID="{6DA72671-8644-4AD0-B28F-91316495851F}" ShortID="782047119">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="carHorn" ID="{8B8F5534-DB8E-43CD-866E-C4A06A05A061}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.17455"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.26544"/>
+														<Property Name="TrimEnd" Type="Real64" Value="1.69659"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>carHorn.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="477081462"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="carHorn" ID="{8B8F5534-DB8E-43CD-866E-C4A06A05A061}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="carHorn_01" ID="{6AFB7971-21C8-4792-B593-6A776696A875}" ShortID="68133555">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="carHorn" ID="{2FDB918D-5ADF-435A-9146-F7BFCBDEA7C3}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.09243"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.62733"/>
+														<Property Name="TrimEnd" Type="Real64" Value="2.61302"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>carHorn.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="967180873"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="carHorn" ID="{2FDB918D-5ADF-435A-9146-F7BFCBDEA7C3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="carHorn_02" ID="{3FFAAC66-1B4F-4BA3-9122-E29B512D9A52}" ShortID="528815594">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="carHorn" ID="{10AD7891-DF55-4BD9-AEFD-0C8280225E77}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.09243"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.24225"/>
+														<Property Name="TrimEnd" Type="Real64" Value="2.66183"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>carHorn.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="608856032"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="carHorn" ID="{10AD7891-DF55-4BD9-AEFD-0C8280225E77}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="carHorn3_01" ID="{E2578B3E-6850-41CF-A546-A01EC989CE37}" ShortID="804695717">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="carHorn3" ID="{8B1B3D8C-A5DF-4A34-87D8-52C42618F318}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.21506"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.74448"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="4.12813"/>
+														<Property Name="TrimEnd" Type="Real64" Value="5.90692"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>carHorn3.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="491332384"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="carHorn3" ID="{8B1B3D8C-A5DF-4A34-87D8-52C42618F318}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="carHorn3_02" ID="{D9777CD1-67ED-496F-B65E-B64EE0C436A1}" ShortID="744480846">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="carHorn3" ID="{E864DABF-4054-47EE-96A9-DF51EF0BB03E}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.21504"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.33913"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="8.26454"/>
+														<Property Name="TrimEnd" Type="Real64" Value="9.0754"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>carHorn3.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="194675390"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="carHorn3" ID="{E864DABF-4054-47EE-96A9-DF51EF0BB03E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="carHorn3_03" ID="{33B0995C-34B0-4E3D-A034-21E33CCC09E2}" ShortID="372240745">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="carHorn3" ID="{CEE7A9CB-8BDE-4591-A64D-AB73BC076E9A}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.12407"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.33913"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="11.66463"/>
+														<Property Name="TrimEnd" Type="Real64" Value="12.44237"/>
+														<Property Name="VolumeOffset" Type="Real64">
+															<ValueList>
+																<Value>6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>carHorn3.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="1025660394"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="carHorn3" ID="{CEE7A9CB-8BDE-4591-A64D-AB73BC076E9A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<PositioningInfo>
+										<Position Name="" ID="{443B9CA5-2754-4B7C-BFC8-61B198F995A9}">
+											<PropertyList>
+												<Property Name="NewPathForEachSound" Type="bool" Value="True"/>
+												<Property Name="PlayMechanismRandomOrSequence" Type="int16" Value="1"/>
+											</PropertyList>
+											<ChildrenList>
+												<Path2D Name="CarsPassing_Path_Left" ID="{9DA87452-247A-4672-BF0F-55AE6CE38832}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-23.35025</XPos>
+															<YPos>87.85311</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>-64.97462</XPos>
+															<YPos>18.0791</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>-64.467</XPos>
+															<YPos>-36.72316</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>5</XPos>
+															<YPos>-95.48022</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_RIght" ID="{691C5A0A-7FD4-4EE2-897E-EDFB8C908475}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>15.22843</XPos>
+															<YPos>87.85311</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>67.00508</XPos>
+															<YPos>27.68362</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>68.02031</XPos>
+															<YPos>-29.9435</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>-13.70558</XPos>
+															<YPos>-94.91525</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_Center" ID="{2B2D5225-A2D1-4BE1-8C5C-68810F378F1A}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>0</XPos>
+															<YPos>86.72317</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>0</XPos>
+															<YPos>16.38419</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>1E-05</XPos>
+															<YPos>-36.72316</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>0</XPos>
+															<YPos>-95.48022</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_FrontRL" ID="{9CC63E35-EDD3-4771-9832-4DF7BB865191}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>87</XPos>
+															<YPos>46.61017</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>36.54822</XPos>
+															<YPos>83.05086</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>-44.67004</XPos>
+															<YPos>84.1808</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>-92.89341</XPos>
+															<YPos>29.37854</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_Front_LR" ID="{79FCF670-680C-4FB0-A56D-BAD3E96F08CE}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-100</XPos>
+															<YPos>46.0452</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>-34.51777</XPos>
+															<YPos>72.31639</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>29.94925</XPos>
+															<YPos>71.18644</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>78.17259</XPos>
+															<YPos>17.51413</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_Back_LR" ID="{100EC794-E753-4658-A433-122D02F147E2}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-89.3401</XPos>
+															<YPos>-71.46892</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>-24.36549</XPos>
+															<YPos>-99.43502</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>38.57869</XPos>
+															<YPos>-95.48023</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>87.30965</XPos>
+															<YPos>-44.63276</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_Back_RL" ID="{225338CA-9F63-4F65-9C5A-6768F8444ACF}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>66.49746</XPos>
+															<YPos>-65.81921</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>15.73604</XPos>
+															<YPos>-80.22598</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>-35.53298</XPos>
+															<YPos>-78.53107</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>-82.2335</XPos>
+															<YPos>-21.46892</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_CrossLR" ID="{275C0CDC-59E2-4FC1-840D-ACB6A48C6245}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>66.49746</XPos>
+															<YPos>-65.81921</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>25.88832</XPos>
+															<YPos>-28.81355</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>-28.42638</XPos>
+															<YPos>23.16385</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>-77.66497</XPos>
+															<YPos>70.62148</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_CrossRL" ID="{5D66EB18-9A53-4F7C-882F-9353EF020E02}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-83.24873</XPos>
+															<YPos>-76.55367</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>-38.07107</XPos>
+															<YPos>-22.59886</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>22.84265</XPos>
+															<YPos>29.37854</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>71.06599</XPos>
+															<YPos>72.88137</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+											</ChildrenList>
+										</Position>
+									</PositioningInfo>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="CarsPassing" ID="{FD0128A8-1D17-42EC-8DA9-3EE32FACF2CA}" ShortID="68590431">
+									<PropertyList>
+										<Property Name="3DPosition" Type="int16" Value="2"/>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="InitialDelay" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{186A4CF9-DFE5-448E-8C6C-5A1A1F48EB0B}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="10"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{868E3562-8321-434C-9D9B-3302FD1912F9}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="25"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{8C6D905F-54D2-4A07-A269-B15FF590290F}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="25"/>
+															<Property Name="Min" Type="Real64" Value="-25"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+										<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="5">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{48634C66-EBEE-4EFA-88B2-B22DE647F20C}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="30"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-6</Value>
+											</ValueList>
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{487C0416-C86A-48FF-B438-351A0A7E8257}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Min" Type="Real64" Value="-6"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="CarsPassing" ID="{4E42A51F-619B-445F-82BC-9CEC446A34E7}" ShortID="690512111">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="CarsPassing" ID="{B19F44F1-F3AA-4964-B90F-BA7A4C63034C}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.76279"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="1.37304"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimEnd" Type="Real64" Value="5.53008"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>CarsPassing.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="804751810"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="CarsPassing" ID="{B19F44F1-F3AA-4964-B90F-BA7A4C63034C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="CarsPassing_01" ID="{6F24BD81-E008-4972-B8A2-23735DBA7E26}" ShortID="912199011">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="CarsPassing" ID="{A781D95C-F3A4-468E-9DF1-17FA6DD0C6A3}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.76279"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="1.37304"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="5.49215"/>
+														<Property Name="TrimEnd" Type="Real64" Value="12.20457"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>CarsPassing.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="819866765"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="CarsPassing" ID="{A781D95C-F3A4-468E-9DF1-17FA6DD0C6A3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="CarsPassing_02" ID="{E4FA1AA5-2200-4F4A-BB9B-AA29963830DC}" ShortID="848439939">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="CarsPassing" ID="{B966DEE0-DA41-4A23-9E19-934B7ED9626D}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.76279"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="1.37304"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="10.94616"/>
+														<Property Name="TrimEnd" Type="Real64" Value="18.61209"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>CarsPassing.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="171162194"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="CarsPassing" ID="{B966DEE0-DA41-4A23-9E19-934B7ED9626D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="CarsPassing_03" ID="{C868A3AD-192A-405A-B2E3-9148E9F89BD1}" ShortID="1031064557">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="CarsPassing" ID="{914EC9FC-F2E2-4118-9854-3FEC6B53DD2B}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.76279"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="1.37304"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="18.23089"/>
+														<Property Name="TrimEnd" Type="Real64" Value="23.91353"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>CarsPassing.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="369257541"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="CarsPassing" ID="{914EC9FC-F2E2-4118-9854-3FEC6B53DD2B}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="CarsPassing_04" ID="{C1AC4085-B5FF-4FA3-8315-FA2EA2634C64}" ShortID="328773599">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="CarsPassing" ID="{95261754-EA3A-45F8-AD57-E01877457C52}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.76279"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="1.37304"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="22.65512"/>
+														<Property Name="TrimEnd" Type="Real64" Value="29.29126"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>CarsPassing.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="764392994"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="CarsPassing" ID="{95261754-EA3A-45F8-AD57-E01877457C52}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="CarsPassing_05" ID="{469A329D-2817-4F9E-90C8-32DD258FA395}" ShortID="36976243">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="CarsPassing" ID="{3F295A39-EEC8-4BE9-9959-D4F8D2A3DF55}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.76279"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="1.37304"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="29.02449"/>
+														<Property Name="TrimEnd" Type="Real64" Value="34.21131"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>CarsPassing.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="916747467"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="CarsPassing" ID="{3F295A39-EEC8-4BE9-9959-D4F8D2A3DF55}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="CarsPassing_06" ID="{70470D6C-2057-4035-A4B5-390926E2E414}" ShortID="713888375">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="CarsPassing" ID="{0E932194-5D4E-4E4D-8610-B72FE23076CC}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.76279"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="1.37304"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="41.30545"/>
+														<Property Name="TrimEnd" Type="Real64" Value="47.63652"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>CarsPassing.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="319021388"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="CarsPassing" ID="{0E932194-5D4E-4E4D-8610-B72FE23076CC}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="CarsPassing_07" ID="{EBDE293A-7FB4-446B-98B7-65E6883AA2C8}" ShortID="478263330">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="CarsPassing" ID="{BBD675D4-362B-4292-A652-929DDE1BB4A8}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.76279"/>
+														<Property Name="FadeOutDuration" Type="Real64" Value="1.37304"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="54.46354"/>
+														<Property Name="TrimEnd" Type="Real64" Value="61.17603"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>CarsPassing.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="438915983"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="CarsPassing" ID="{BBD675D4-362B-4292-A652-929DDE1BB4A8}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<PositioningInfo>
+										<Position Name="" ID="{5E77E1DA-5F21-48BD-BB5C-7B482C62A2FD}">
+											<PropertyList>
+												<Property Name="NewPathForEachSound" Type="bool" Value="True"/>
+												<Property Name="PlayMechanismRandomOrSequence" Type="int16" Value="1"/>
+											</PropertyList>
+											<ChildrenList>
+												<Path2D Name="CarsPassing_Path_Left" ID="{F91CA509-2A57-433E-BEC3-C79299463EFD}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-23.35025</XPos>
+															<YPos>87.85311</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>-64.97462</XPos>
+															<YPos>18.0791</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>-64.467</XPos>
+															<YPos>-36.72316</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>5</XPos>
+															<YPos>-95.48022</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_RIght" ID="{8CEF54BC-CD7F-42AF-8777-1E459D60A7BA}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>15.22843</XPos>
+															<YPos>87.85311</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>67.00508</XPos>
+															<YPos>27.68362</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>68.02031</XPos>
+															<YPos>-29.9435</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>-13.70558</XPos>
+															<YPos>-94.91525</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_Center" ID="{1ACC16E7-692D-4573-8988-777D37A69D62}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>0</XPos>
+															<YPos>86.72317</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>0</XPos>
+															<YPos>16.38419</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>1E-05</XPos>
+															<YPos>-36.72316</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>0</XPos>
+															<YPos>-95.48022</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_FrontRL" ID="{74522BDB-A193-4ABD-86A2-FD55C2E1CFA0}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>87</XPos>
+															<YPos>46.61017</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>36.54822</XPos>
+															<YPos>83.05086</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>-44.67004</XPos>
+															<YPos>84.1808</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>-92.89341</XPos>
+															<YPos>29.37854</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_Front_LR" ID="{CBF99D4C-07B3-4C79-A528-E93A8351BA7F}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-100</XPos>
+															<YPos>46.0452</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>-34.51777</XPos>
+															<YPos>72.31639</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>29.94925</XPos>
+															<YPos>71.18644</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>78.17259</XPos>
+															<YPos>17.51413</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_Back_LR" ID="{DA3049FB-4747-4B1B-B33E-C369358EE0D3}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-89.3401</XPos>
+															<YPos>-71.46892</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>-24.36549</XPos>
+															<YPos>-99.43502</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>38.57869</XPos>
+															<YPos>-95.48023</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>87.30965</XPos>
+															<YPos>-44.63276</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_Back_RL" ID="{057D298A-CCF4-4450-9B76-DD4A1E9B3A09}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>66.49746</XPos>
+															<YPos>-65.81921</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>15.73604</XPos>
+															<YPos>-80.22598</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>-35.53298</XPos>
+															<YPos>-78.53107</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>-82.2335</XPos>
+															<YPos>-21.46892</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_CrossLR" ID="{B4E3E0BD-71CF-432D-9E85-BE7522317241}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>66.49746</XPos>
+															<YPos>-65.81921</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>25.88832</XPos>
+															<YPos>-28.81355</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>-28.42638</XPos>
+															<YPos>23.16385</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>-77.66497</XPos>
+															<YPos>70.62148</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+												<Path2D Name="CarsPassing_Path_CrossRL" ID="{F8DED2EC-C81F-43DC-BA08-A5A327510197}">
+													<PropertyList>
+														<Property Name="RandomX" Type="Real64" Value="15"/>
+														<Property Name="RandomY" Type="Real64" Value="15"/>
+													</PropertyList>
+													<PointList>
+														<Point>
+															<XPos>-83.24873</XPos>
+															<YPos>-76.55367</YPos>
+															<Flags>12</Flags>
+															<Time>0</Time>
+														</Point>
+														<Point>
+															<XPos>-38.07107</XPos>
+															<YPos>-22.59886</YPos>
+															<Flags>0</Flags>
+															<Time>1666</Time>
+														</Point>
+														<Point>
+															<XPos>22.84265</XPos>
+															<YPos>29.37854</YPos>
+															<Flags>0</Flags>
+															<Time>3333</Time>
+														</Point>
+														<Point>
+															<XPos>71.06599</XPos>
+															<YPos>72.88137</YPos>
+															<Flags>0</Flags>
+															<Time>5000</Time>
+														</Point>
+													</PointList>
+												</Path2D>
+											</ChildrenList>
+										</Position>
+									</PositioningInfo>
+								</RandomSequenceContainer>
+							</ChildrenList>
+						</BlendContainer>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>
