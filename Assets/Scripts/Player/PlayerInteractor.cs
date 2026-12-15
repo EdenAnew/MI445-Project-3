@@ -14,6 +14,8 @@ public class PlayerInteractor : MonoBehaviour
     //public TextMeshProUGUI uiText;
     bool interactPressed = false, interactAllowed = true;
 
+    public static event System.Action onViewInteractable;
+
     void Update()
     {
         interactPressed = LevelManager.GameActive && Input.GetKeyDown(KeyCode.E);
@@ -37,6 +39,7 @@ public class PlayerInteractor : MonoBehaviour
     /// <param name="interactable">interactable Object with I_Interactable interface attached</param>
     void InteractionWithObject(I_Interactable interactable)
     {
+        onViewInteractable?.Invoke();
         if (interactPressed && interactAllowed)
         {
             interactable.Interacted(this.gameObject);

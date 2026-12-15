@@ -50,11 +50,6 @@ public class Throwable : MonoBehaviour, I_Interactable
         }
     }
 
-    public void BroadcastDescriptionText()
-    {
-        Debug.Log(localDescriptionText);
-    }
-
     /// <summary>
     /// Movement properties when this object is dropped
     /// </summary>
@@ -73,5 +68,10 @@ public class Throwable : MonoBehaviour, I_Interactable
         rb.AddForce(throwDirection * throwMultiplier + Vector3.up * upForceMultiplier, ForceMode.Impulse);
         CurrentlyHeld = false;
         thrown = true;
+    }
+    
+    public void BroadcastUIInfo()
+    {
+        // If you want anything special to be broadcasted by throwable type, put it here.
     }
 }
