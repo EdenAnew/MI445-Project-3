@@ -150666,6 +150666,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6340963830803277986, guid: 8d988c1edc501df459ec3b21819ebd60, type: 3}
+      propertyPath: enemy
+      value: 
+      objectReference: {fileID: 8312544063694510553, guid: dc9818896c0ffcf4a83ebe0ce343815e, type: 3}
+    - target: {fileID: 6340963830803277986, guid: 8d988c1edc501df459ec3b21819ebd60, type: 3}
       propertyPath: spawners.Array.size
       value: 6
       objectReference: {fileID: 0}
