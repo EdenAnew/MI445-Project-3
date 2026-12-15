@@ -12,9 +12,9 @@ GameObject:
   - component: {fileID: 7273473669788902002}
   - component: {fileID: 5679451218687154448}
   - component: {fileID: 4116023178716239654}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: building_small_closed
-  m_TagString: Untagged
+  m_TagString: Ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 4613555370799799769}
   - component: {fileID: 8452196571103101525}
   - component: {fileID: 5026973418401936298}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: stackofpapers
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.07729328, z: 0, w: 0.99700844}
   m_LocalPosition: {x: -0, y: -0.0000000018626451, z: 9.465238}
-  m_LocalScale: {x: 0.20007996, y: 0.20008, z: 0.20007996}
+  m_LocalScale: {x: 0.20007995, y: 0.20008, z: 0.20007995}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -105,7 +105,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -5053925668127403250, guid: fab4564ceec9d4a40b3ab3211ca97c28, type: 3}
 --- !u!54 &8452196571103101525
