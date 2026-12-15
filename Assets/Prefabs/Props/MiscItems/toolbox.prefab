@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 9058503744684777657}
   - component: {fileID: 3725884861969566758}
   - component: {fileID: 1288437151978128225}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: toolbox
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -105,7 +105,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 5169198934608203653, guid: ae4033f84fb641a459366ff0dcf9f8a2, type: 3}
 --- !u!54 &3725884861969566758

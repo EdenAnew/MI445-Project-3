@@ -12,9 +12,9 @@ GameObject:
   - component: {fileID: 6411790215682782300}
   - component: {fileID: 7400695220914279155}
   - component: {fileID: 5149490041683124046}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: building_shopB_open
-  m_TagString: Untagged
+  m_TagString: Ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

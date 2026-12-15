@@ -1,0 +1,714 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "85412153",
+    "Type": "User",
+    "GUID": "{6E6A6E7C-7019-4615-8E9A-22E68163805C}",
+    "Language": "SFX",
+    "Hash": "{968BC126-6E53-FCEC-0E37-C055A3A656C8}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Ambience",
+    "ShortName": "Ambience",
+    "Path": "Ambience.bnk",
+    "Media": [
+     {
+      "Id": "1215678",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/1215678.wem",
+      "CachePath": "7D/{7DF08457-E779-5E38-BB78-94645559D5C6}.wem"
+     },
+     {
+      "Id": "5115104",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "carHorn2.wav",
+      "CachePath": "63/{63774BBD-E4FE-DAFD-FC72-214B0D0B317C}.wem"
+     },
+     {
+      "Id": "6791634",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "30/{303AA877-2F9D-1217-C9D2-718079213F8F}.wem"
+     },
+     {
+      "Id": "12448830",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "EF/{EFD59FA6-79F7-E794-7067-EA3C6A2E6750}.wem"
+     },
+     {
+      "Id": "42412670",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "NYAmbience.wav",
+      "Path": "Media/42412670.wem",
+      "CachePath": "16/{16B38D63-15D8-0A92-A754-4D00F3D49255}.wem"
+     },
+     {
+      "Id": "42880110",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "NYAmbience.wav",
+      "Path": "Media/42880110.wem",
+      "CachePath": "51/{51ABB6D7-7762-E216-86E3-C338C2BD0652}.wem"
+     },
+     {
+      "Id": "52233449",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/52233449.wem",
+      "CachePath": "07/{07D3490F-9AB1-BBF6-48D2-EB4A33927E9E}.wem"
+     },
+     {
+      "Id": "66926087",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "B5/{B5E68395-7319-42DF-2D36-2693ED8D3A30}.wem"
+     },
+     {
+      "Id": "74768041",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/74768041.wem",
+      "CachePath": "95/{956D0EF7-3F85-120D-967B-90EEEAD37416}.wem"
+     },
+     {
+      "Id": "83285316",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "DoveinChimney.wav",
+      "CachePath": "50/{504CCB07-A497-FCE0-7A9E-B55BA8F20871}.wem"
+     },
+     {
+      "Id": "95610224",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "D1/{D1B3BCC9-C86E-1A5F-E3FC-5603C1BB28D9}.wem"
+     },
+     {
+      "Id": "102409034",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/102409034.wem",
+      "CachePath": "93/{932B92E9-A262-F615-0EF4-18C67DFCA74A}.wem"
+     },
+     {
+      "Id": "109594502",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "carHorn3.wav",
+      "CachePath": "9E/{9ECDB689-0CC4-6697-6783-0BED67AC1DC7}.wem"
+     },
+     {
+      "Id": "171162194",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CarsPassing.wav",
+      "CachePath": "A5/{A586E04E-0D32-847E-B4ED-69E65F82B112}.wem"
+     },
+     {
+      "Id": "191088134",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/191088134.wem",
+      "CachePath": "DC/{DC46E742-C95E-0590-2785-AB58C05B494D}.wem"
+     },
+     {
+      "Id": "194675390",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "carHorn3.wav",
+      "CachePath": "84/{846C69DB-E77E-191C-3B9B-66C4BF5BFC05}.wem"
+     },
+     {
+      "Id": "245228874",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "NYAmbience.wav",
+      "Path": "Media/245228874.wem",
+      "CachePath": "0C/{0C41D8BF-5C44-1A3F-45B3-B252512900BB}.wem"
+     },
+     {
+      "Id": "316893321",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "05/{05BEC663-957F-78CF-0E14-C1047112D8BB}.wem"
+     },
+     {
+      "Id": "319021388",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CarsPassing.wav",
+      "CachePath": "61/{612B58C6-A730-F512-55CB-2BD667E23F17}.wem"
+     },
+     {
+      "Id": "337469681",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "collaredDove.wav",
+      "CachePath": "F7/{F75B6DD5-C023-895E-0962-9EBE7B822F5D}.wem"
+     },
+     {
+      "Id": "339782946",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "C6/{C6811759-DBCA-D77A-1594-7FDA0EC202C0}.wem"
+     },
+     {
+      "Id": "369257541",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CarsPassing.wav",
+      "CachePath": "98/{98969BC9-C0B4-C0E4-D5E9-63927007C9D3}.wem"
+     },
+     {
+      "Id": "422809639",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "collaredDove.wav",
+      "CachePath": "70/{704A82FF-63DC-5EA8-5161-A1FCBF5C1D16}.wem"
+     },
+     {
+      "Id": "438915983",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CarsPassing.wav",
+      "CachePath": "E1/{E1BC86E1-58A7-A060-BBEC-09F8B4C736B3}.wem"
+     },
+     {
+      "Id": "474077870",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "NYAmbience.wav",
+      "Path": "Media/474077870.wem",
+      "CachePath": "BF/{BFB55A7E-83EB-C4DC-3D90-04A677D02833}.wem"
+     },
+     {
+      "Id": "475550394",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdchirp.wav",
+      "CachePath": "80/{80EE5CBB-9F20-6804-D911-95855C5F2783}.wem"
+     },
+     {
+      "Id": "477081462",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "carHorn.wav",
+      "CachePath": "19/{19C56F8C-096E-2A08-109B-4637C0596D74}.wem"
+     },
+     {
+      "Id": "491332384",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "carHorn3.wav",
+      "CachePath": "09/{091F7A15-31DF-CD9C-F1C1-5905E5CB68D1}.wem"
+     },
+     {
+      "Id": "523903155",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "NYAmbience.wav",
+      "Path": "Media/523903155.wem",
+      "CachePath": "49/{49664963-3B0E-EC0B-467F-9571723CE909}.wem"
+     },
+     {
+      "Id": "534546868",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/534546868.wem",
+      "CachePath": "6E/{6ED56FB1-5F7B-79C3-C603-9FB268216024}.wem"
+     },
+     {
+      "Id": "552275559",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/552275559.wem",
+      "CachePath": "88/{88D10F61-6BBF-1475-3E08-C42839ABD7B3}.wem"
+     },
+     {
+      "Id": "608856032",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "carHorn.wav",
+      "CachePath": "E0/{E00E6F0B-570A-6DAD-7222-5C321E4FA3EA}.wem"
+     },
+     {
+      "Id": "677506160",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "DoveinChimney.wav",
+      "CachePath": "27/{2724A936-EE0F-A3E1-4C9A-B63E9E80BD77}.wem"
+     },
+     {
+      "Id": "694384979",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/694384979.wem",
+      "CachePath": "17/{17E896B5-513B-636D-A69A-8525377554BC}.wem"
+     },
+     {
+      "Id": "737695221",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/737695221.wem",
+      "CachePath": "83/{83527598-7F36-9B70-A95E-1C646FD7928E}.wem"
+     },
+     {
+      "Id": "764392994",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CarsPassing.wav",
+      "CachePath": "3A/{3A49C352-5144-D5F9-854F-CC4407CC29B9}.wem"
+     },
+     {
+      "Id": "770884724",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/770884724.wem",
+      "CachePath": "90/{900AC0E8-D849-DC26-E9B3-577611A356A7}.wem"
+     },
+     {
+      "Id": "792898858",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/792898858.wem",
+      "CachePath": "13/{138F9E3D-1608-4D81-BA80-548D32F8FA24}.wem"
+     },
+     {
+      "Id": "804751810",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CarsPassing.wav",
+      "CachePath": "77/{77137A6D-9FA3-F908-B0F9-76BB7629E4EF}.wem"
+     },
+     {
+      "Id": "808784133",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "NYAmbience.wav",
+      "Path": "Media/808784133.wem",
+      "CachePath": "10/{104988BE-D69C-D3E0-49DD-AF7932F6D18F}.wem"
+     },
+     {
+      "Id": "819866765",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CarsPassing.wav",
+      "CachePath": "20/{209E2DB5-B883-F779-2226-1BA19F7ED8B6}.wem"
+     },
+     {
+      "Id": "829946331",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/829946331.wem",
+      "CachePath": "16/{1655653F-9E55-437F-DE52-9B1FBAAB09C2}.wem"
+     },
+     {
+      "Id": "831868797",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "NYAmbience.wav",
+      "Path": "Media/831868797.wem",
+      "CachePath": "29/{29D2C74B-0F2D-CE7A-6285-EBD4DDA6E8F7}.wem"
+     },
+     {
+      "Id": "848802461",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "NYAmbience.wav",
+      "Path": "Media/848802461.wem",
+      "CachePath": "12/{1265BF46-2F1E-C54D-1765-AF84EE1931F7}.wem"
+     },
+     {
+      "Id": "853003971",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "D9/{D9BAC227-5BD5-18A8-781B-8E1641CCF027}.wem"
+     },
+     {
+      "Id": "855547918",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "NYAmbience.wav",
+      "Path": "Media/855547918.wem",
+      "CachePath": "3F/{3FDEC87C-FE53-1CA3-BB69-D724D2E2A905}.wem"
+     },
+     {
+      "Id": "883020050",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "3E/{3E2856E5-E05B-820A-5B86-816FF8AE9400}.wem"
+     },
+     {
+      "Id": "889984854",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "D6/{D624A613-F140-D2DA-0079-FA6B87210C7C}.wem"
+     },
+     {
+      "Id": "913329135",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdchirp.wav",
+      "CachePath": "BF/{BFD1C691-7775-5F73-5DB2-AFE6DAF0A274}.wem"
+     },
+     {
+      "Id": "916747467",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CarsPassing.wav",
+      "CachePath": "BB/{BB2168BC-C0AA-0AC1-C6E4-A5FF9C7E4774}.wem"
+     },
+     {
+      "Id": "931255253",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "NYAmbience.wav",
+      "Path": "Media/931255253.wem",
+      "CachePath": "80/{80E8D2A9-59FC-4975-DAEF-244F0DCB04A8}.wem"
+     },
+     {
+      "Id": "964191402",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "DC/{DC962A34-517D-FCF7-4534-F0FAD2CB3358}.wem"
+     },
+     {
+      "Id": "967180873",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "carHorn.wav",
+      "CachePath": "28/{280D0D1F-EAB3-6CFB-37F7-123ECD6C3A56}.wem"
+     },
+     {
+      "Id": "1007928640",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "ambientChatter.wav",
+      "Path": "Media/1007928640.wem",
+      "CachePath": "6C/{6C819DA1-E6F2-0152-0CD8-FDFF2C2B87F5}.wem"
+     },
+     {
+      "Id": "1024406592",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "95/{95EE7577-A5C3-D558-863D-94112CC1326D}.wem"
+     },
+     {
+      "Id": "1025660394",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "carHorn3.wav",
+      "CachePath": "C0/{C09DAF1A-E12E-DBC9-DAD2-860BAA292797}.wem"
+     },
+     {
+      "Id": "1034309041",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "birdRealWav.wav",
+      "CachePath": "41/{413195B1-59B7-DD49-0B07-0CC273C99D7A}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3039859777",
+      "Name": "ambiencePause",
+      "ObjectPath": "\\Events\\Default Work Unit\\Ambience\\ambiencePause",
+      "GUID": "{DC512975-50F3-4F9C-8933-6C79957ABF21}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "1305708715",
+      "Name": "ambiencePlay",
+      "ObjectPath": "\\Events\\Default Work Unit\\Ambience\\ambiencePlay",
+      "GUID": "{13BF4E8D-38B1-464F-BE5A-33BA1A632DED}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "1215678"
+       },
+       {
+        "Id": "5115104"
+       },
+       {
+        "Id": "6791634"
+       },
+       {
+        "Id": "12448830"
+       },
+       {
+        "Id": "42412670"
+       },
+       {
+        "Id": "42880110"
+       },
+       {
+        "Id": "52233449"
+       },
+       {
+        "Id": "66926087"
+       },
+       {
+        "Id": "74768041"
+       },
+       {
+        "Id": "83285316"
+       },
+       {
+        "Id": "95610224"
+       },
+       {
+        "Id": "102409034"
+       },
+       {
+        "Id": "109594502"
+       },
+       {
+        "Id": "171162194"
+       },
+       {
+        "Id": "191088134"
+       },
+       {
+        "Id": "194675390"
+       },
+       {
+        "Id": "245228874"
+       },
+       {
+        "Id": "316893321"
+       },
+       {
+        "Id": "319021388"
+       },
+       {
+        "Id": "337469681"
+       },
+       {
+        "Id": "339782946"
+       },
+       {
+        "Id": "369257541"
+       },
+       {
+        "Id": "422809639"
+       },
+       {
+        "Id": "438915983"
+       },
+       {
+        "Id": "474077870"
+       },
+       {
+        "Id": "475550394"
+       },
+       {
+        "Id": "477081462"
+       },
+       {
+        "Id": "491332384"
+       },
+       {
+        "Id": "523903155"
+       },
+       {
+        "Id": "534546868"
+       },
+       {
+        "Id": "552275559"
+       },
+       {
+        "Id": "608856032"
+       },
+       {
+        "Id": "677506160"
+       },
+       {
+        "Id": "694384979"
+       },
+       {
+        "Id": "737695221"
+       },
+       {
+        "Id": "764392994"
+       },
+       {
+        "Id": "770884724"
+       },
+       {
+        "Id": "792898858"
+       },
+       {
+        "Id": "804751810"
+       },
+       {
+        "Id": "808784133"
+       },
+       {
+        "Id": "819866765"
+       },
+       {
+        "Id": "829946331"
+       },
+       {
+        "Id": "831868797"
+       },
+       {
+        "Id": "848802461"
+       },
+       {
+        "Id": "853003971"
+       },
+       {
+        "Id": "855547918"
+       },
+       {
+        "Id": "883020050"
+       },
+       {
+        "Id": "889984854"
+       },
+       {
+        "Id": "913329135"
+       },
+       {
+        "Id": "916747467"
+       },
+       {
+        "Id": "931255253"
+       },
+       {
+        "Id": "964191402"
+       },
+       {
+        "Id": "967180873"
+       },
+       {
+        "Id": "1007928640"
+       },
+       {
+        "Id": "1024406592"
+       },
+       {
+        "Id": "1025660394"
+       },
+       {
+        "Id": "1034309041"
+       }
+      ]
+     },
+     {
+      "Id": "138832960",
+      "Name": "ambienceResume",
+      "ObjectPath": "\\Events\\Default Work Unit\\Ambience\\ambienceResume",
+      "GUID": "{1948583E-5ADF-433C-9754-D94ECECE9DA3}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "128372033",
+      "Name": "ambienceStop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Ambience\\ambienceStop",
+      "GUID": "{B3A53D50-7282-4289-8266-1461910579DE}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{228AFD06-3054-244F-2FFD-BE4D106CFAE0}"
+ }
+}

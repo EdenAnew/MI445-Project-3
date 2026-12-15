@@ -12,9 +12,9 @@ GameObject:
   - component: {fileID: 1806804183387455225}
   - component: {fileID: 6576935448457317785}
   - component: {fileID: 4223762496677296192}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: building_skyscraperB
-  m_TagString: Untagged
+  m_TagString: Ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

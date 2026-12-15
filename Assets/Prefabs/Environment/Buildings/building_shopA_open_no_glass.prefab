@@ -2837,9 +2837,9 @@ GameObject:
   - component: {fileID: 5043367241800609119}
   - component: {fileID: 6355130182299031235}
   - component: {fileID: 8144484809986025890}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: building_shopA_open_no_glass
-  m_TagString: Untagged
+  m_TagString: Ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

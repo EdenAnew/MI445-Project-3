@@ -81,6 +81,7 @@ public class LevelManager: MonoBehaviour
             Debug.LogWarning("LevelManager: No GameOverScreen in the scene, so no victory/defeat screen will show.");
 
         StartCoroutine(StartCountdown());
+        AkUnitySoundEngine.PostEvent("ambiencePlay", gameObject);
     }
 
     /// <summary>
@@ -197,6 +198,7 @@ public class LevelManager: MonoBehaviour
         Main.END_GAME();
         if (gameOverScreen != null)
         {
+            AkUnitySoundEngine.PostEvent("ambienceStop", gameObject);
             AkUnitySoundEngine.PostEvent(won ? "victory" : "defeat", gameObject);
             gameOverScreen.Show(won);
         }
