@@ -353,6 +353,68 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Ambience" ID="{6C049906-4187-49E6-A094-94D1ECAA05A9}" ShortID="851675053">
+					<ChildrenList>
+						<Event Name="ambiencePlay" ID="{13BF4E8D-38B1-464F-BE5A-33BA1A632DED}">
+							<ChildrenList>
+								<Action Name="" ID="{BCCB7BB6-195D-4BBE-9259-3C2FEA0B1798}" ShortID="727259323">
+									<PropertyList>
+										<Property Name="FadeTime" Type="Real64" Value="3"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="MonumentAmbience" ID="{6B943A7C-4E43-44E6-B7DA-2DEDD2C4E1F9}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="ambienceStop" ID="{B3A53D50-7282-4289-8266-1461910579DE}">
+							<ChildrenList>
+								<Action Name="" ID="{E2AE3895-3551-47E2-8C98-0CEB5B2D0084}" ShortID="574523714">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="MonumentAmbience" ID="{6B943A7C-4E43-44E6-B7DA-2DEDD2C4E1F9}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="ambiencePause" ID="{DC512975-50F3-4F9C-8933-6C79957ABF21}">
+							<ChildrenList>
+								<Action Name="" ID="{B17275E2-C6A4-4D4F-A12D-29D9721BA7B5}" ShortID="957709597">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="7"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="MonumentAmbience" ID="{6B943A7C-4E43-44E6-B7DA-2DEDD2C4E1F9}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="ambienceResume" ID="{1948583E-5ADF-433C-9754-D94ECECE9DA3}">
+							<ChildrenList>
+								<Action Name="" ID="{E3CDB238-9C32-4C01-A4D9-A3480070BDB7}" ShortID="283087538">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="9"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="MonumentAmbience" ID="{6B943A7C-4E43-44E6-B7DA-2DEDD2C4E1F9}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

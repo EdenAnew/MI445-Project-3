@@ -21,6 +21,7 @@ public class Main : MonoBehaviour
             _Paused = value;
             Time.timeScale = (_Paused) ? 0 : 1;
             S.pauseUI.SetActive(_Paused);
+            AkUnitySoundEngine.PostEvent(_Paused ? "ambiencePause" : "ambienceResume", S.gameObject);
         }
     }
 

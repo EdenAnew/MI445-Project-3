@@ -1,0 +1,67 @@
+Event	ID	Name			Wwise Object Path	Notes
+	128372033	ambienceStop			\Default Work Unit\Ambience\ambienceStop	
+	138832960	ambienceResume			\Default Work Unit\Ambience\ambienceResume	
+	1305708715	ambiencePlay			\Default Work Unit\Ambience\ambiencePlay	
+	3039859777	ambiencePause			\Default Work Unit\Ambience\ambiencePause	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	5115104	carHorn2	.cache\63\{63774BBD-E4FE-DAFD-FC72-214B0D0B317C}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarHonking\carHorn2		261436
+	6791634	birdRealWav_05	.cache\30\{303AA877-2F9D-1217-C9D2-718079213F8F}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_05		119316
+	12448830	birdRealWav_11	.cache\EF\{EFD59FA6-79F7-E794-7067-EA3C6A2E6750}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_11		421668
+	66926087	birdRealWav_06	.cache\B5\{B5E68395-7319-42DF-2D36-2693ED8D3A30}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_06		135212
+	83285316	DoveinChimney	.cache\50\{504CCB07-A497-FCE0-7A9E-B55BA8F20871}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\DoveinChimney		253188
+	95610224	birdRealWav_02	.cache\D1\{D1B3BCC9-C86E-1A5F-E3FC-5603C1BB28D9}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_02		235904
+	109594502	carHorn3	.cache\9E\{9ECDB689-0CC4-6697-6783-0BED67AC1DC7}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarHonking\carHorn3		287612
+	171162194	CarsPassing_02	.cache\A5\{A586E04E-0D32-847E-B4ED-69E65F82B112}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarsPassing\CarsPassing_02		1471952
+	194675390	carHorn3_02	.cache\84\{846C69DB-E77E-191C-3B9B-66C4BF5BFC05}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarHonking\carHorn3_02		143132
+	316893321	birdRealWav	.cache\05\{05BEC663-957F-78CF-0E14-C1047112D8BB}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav		323424
+	319021388	CarsPassing_06	.cache\61\{612B58C6-A730-F512-55CB-2BD667E23F17}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarsPassing\CarsPassing_06		1215660
+	337469681	collaredDove_01	.cache\F7\{F75B6DD5-C023-895E-0962-9EBE7B822F5D}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\collaredDove_01		90404
+	339782946	birdRealWav_04	.cache\C6\{C6811759-DBCA-D77A-1594-7FDA0EC202C0}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_04		140528
+	369257541	CarsPassing_03	.cache\98\{98969BC9-C0B4-C0E4-D5E9-63927007C9D3}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarsPassing\CarsPassing_03		1091160
+	422809639	collaredDove	.cache\70\{704A82FF-63DC-5EA8-5161-A1FCBF5C1D16}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\collaredDove		171772
+	438915983	CarsPassing_07	.cache\E1\{E1BC86E1-58A7-A060-BBEC-09F8B4C736B3}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarsPassing\CarsPassing_07		1288892
+	475550394	birdchirp	.cache\80\{80EE5CBB-9F20-6804-D911-95855C5F2783}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdchirp		189228
+	477081462	carHorn	.cache\19\{19C56F8C-096E-2A08-109B-4637C0596D74}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarHonking\carHorn		76152
+	491332384	carHorn3_01	.cache\09\{091F7A15-31DF-CD9C-F1C1-5905E5CB68D1}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarHonking\carHorn3_01		313872
+	608856032	carHorn_02	.cache\E0\{E00E6F0B-570A-6DAD-7222-5C321E4FA3EA}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarHonking\carHorn_02		250512
+	677506160	DoveinChimney_01	.cache\27\{2724A936-EE0F-A3E1-4C9A-B63E9E80BD77}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\DoveinChimney_01		199552
+	764392994	CarsPassing_04	.cache\3A\{3A49C352-5144-D5F9-854F-CC4407CC29B9}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarsPassing\CarsPassing_04		1274232
+	804751810	CarsPassing	.cache\77\{77137A6D-9FA3-F908-B0F9-76BB7629E4EF}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarsPassing\CarsPassing		1061872
+	819866765	CarsPassing_01	.cache\20\{209E2DB5-B883-F779-2226-1BA19F7ED8B6}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarsPassing\CarsPassing_01		1288880
+	853003971	birdRealWav_08	.cache\D9\{D9BAC227-5BD5-18A8-781B-8E1641CCF027}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_08		304808
+	883020050	birdRealWav_07	.cache\3E\{3E2856E5-E05B-820A-5B86-816FF8AE9400}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_07		238568
+	889984854	birdRealWav_03	.cache\D6\{D624A613-F140-D2DA-0079-FA6B87210C7C}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_03		490324
+	913329135	birdchirp_01	.cache\BF\{BFD1C691-7775-5F73-5DB2-AFE6DAF0A274}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdchirp_01		373996
+	916747467	CarsPassing_05	.cache\BB\{BB2168BC-C0AA-0AC1-C6E4-A5FF9C7E4774}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarsPassing\CarsPassing_05		995964
+	964191402	birdRealWav_09	.cache\DC\{DC962A34-517D-FCF7-4534-F0FAD2CB3358}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_09		230652
+	967180873	carHorn_01	.cache\28\{280D0D1F-EAB3-6CFB-37F7-123ECD6C3A56}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarHonking\carHorn_01		173972
+	1024406592	birdRealWav_01	.cache\95\{95EE7577-A5C3-D558-863D-94112CC1326D}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_01		201500
+	1025660394	carHorn3_03	.cache\C0\{C09DAF1A-E12E-DBC9-DAD2-860BAA292797}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarHonking\carHorn3_03		137292
+	1034309041	birdRealWav_10	.cache\41\{413195B1-59B7-DD49-0B07-0CC273C99D7A}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_10		241424
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	1215678	ambientChatter_09	.cache\7D\{7DF08457-E779-5E38-BB78-94645559D5C6}.wem	1215678.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_09	
+	42412670	NYAmbience_05	.cache\16\{16B38D63-15D8-0A92-A754-4D00F3D49255}.wem	42412670.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdPeaceful\NYAmbience_05	
+	42880110	NYAmbience_06	.cache\51\{51ABB6D7-7762-E216-86E3-C338C2BD0652}.wem	42880110.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdPeaceful\NYAmbience_06	
+	52233449	ambientChatter_12	.cache\07\{07D3490F-9AB1-BBF6-48D2-EB4A33927E9E}.wem	52233449.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_12	
+	74768041	ambientChatter_02	.cache\95\{956D0EF7-3F85-120D-967B-90EEEAD37416}.wem	74768041.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_02	
+	102409034	ambientChatter_11	.cache\93\{932B92E9-A262-F615-0EF4-18C67DFCA74A}.wem	102409034.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_11	
+	191088134	ambientChatter_06	.cache\DC\{DC46E742-C95E-0590-2785-AB58C05B494D}.wem	191088134.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_06	
+	245228874	NYAmbience_07	.cache\0C\{0C41D8BF-5C44-1A3F-45B3-B252512900BB}.wem	245228874.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdPeaceful\NYAmbience_07	
+	474077870	NYAmbience_01	.cache\BF\{BFB55A7E-83EB-C4DC-3D90-04A677D02833}.wem	474077870.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdPeaceful\NYAmbience_01	
+	523903155	NYAmbience_04	.cache\49\{49664963-3B0E-EC0B-467F-9571723CE909}.wem	523903155.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdPeaceful\NYAmbience_04	
+	534546868	ambientChatter_07	.cache\6E\{6ED56FB1-5F7B-79C3-C603-9FB268216024}.wem	534546868.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_07	
+	552275559	ambientChatter_05	.cache\88\{88D10F61-6BBF-1475-3E08-C42839ABD7B3}.wem	552275559.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_05	
+	694384979	ambientChatter_04	.cache\17\{17E896B5-513B-636D-A69A-8525377554BC}.wem	694384979.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_04	
+	737695221	ambientChatter_08	.cache\83\{83527598-7F36-9B70-A95E-1C646FD7928E}.wem	737695221.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_08	
+	770884724	ambientChatter	.cache\90\{900AC0E8-D849-DC26-E9B3-577611A356A7}.wem	770884724.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter	
+	792898858	ambientChatter_10	.cache\13\{138F9E3D-1608-4D81-BA80-548D32F8FA24}.wem	792898858.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_10	
+	808784133	NYAmbience_03	.cache\10\{104988BE-D69C-D3E0-49DD-AF7932F6D18F}.wem	808784133.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdPeaceful\NYAmbience_03	
+	829946331	ambientChatter_03	.cache\16\{1655653F-9E55-437F-DE52-9B1FBAAB09C2}.wem	829946331.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_03	
+	831868797	NYAmbience_09	.cache\29\{29D2C74B-0F2D-CE7A-6285-EBD4DDA6E8F7}.wem	831868797.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdPeaceful\NYAmbience_09	
+	848802461	NYAmbience_02	.cache\12\{1265BF46-2F1E-C54D-1765-AF84EE1931F7}.wem	848802461.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdPeaceful\NYAmbience_02	
+	855547918	NYAmbience	.cache\3F\{3FDEC87C-FE53-1CA3-BB69-D724D2E2A905}.wem	855547918.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdPeaceful\NYAmbience	
+	931255253	NYAmbience_08	.cache\80\{80E8D2A9-59FC-4975-DAEF-244F0DCB04A8}.wem	931255253.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdPeaceful\NYAmbience_08	
+	1007928640	ambientChatter_01	.cache\6C\{6C819DA1-E6F2-0152-0CD8-FDFF2C2B87F5}.wem	1007928640.wem	\Containers\Default Work Unit\Ambience\MonumentAmbience\SoundBEdChatter\ambientChatter_01	
+
