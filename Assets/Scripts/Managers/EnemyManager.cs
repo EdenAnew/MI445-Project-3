@@ -17,6 +17,11 @@ public class EnemyManager : MonoBehaviour
     [Tooltip("The prefab for the enemies.")]
     private GameObject enemy;
 
+    [Header("UI")]
+    [SerializeField]
+    [Tooltip("The distance enemies must be from the player before a vignette will appear.")]
+    private float vignetteDistance = 1f;
+
     [Header("Enemy Player Awareness")]
 
     [SerializeField]
@@ -77,6 +82,7 @@ public class EnemyManager : MonoBehaviour
         }
         else
         {
+            enemyScript.VignetteDistance = vignetteDistance;
             enemyScript.StartCoroutine(enemyScript.TemporaryNoCollide(temporaryExcludedLayers, noCollideTime));
             if (enemiesKnow)
             {

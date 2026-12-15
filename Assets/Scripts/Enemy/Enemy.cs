@@ -25,9 +25,19 @@ public class Enemy : MonoBehaviour
     private Vector3 positionLastFrame;
     protected Vector3 lastKnownPosition;
     private Vector3 wanderPosition;
+
     private Rigidbody rb;
     private NavMeshAgent navAgent;
+
     protected GameObject target;
+
+    // For UI. Not its own script because we have 2 days left.
+    public float VignetteDistance { private get { return _vignetteDistance; } set { _vignetteDistance = value; } }
+    private float _vignetteDistance = 1f;
+
+    // The event used when an enemy is close enough to the player that there should be a vignette
+    [HideInInspector]
+    public static event System.Action onWithinVignetteDistance;
 
     // The event used when an enemy collides with the player
     [HideInInspector]
@@ -43,6 +53,8 @@ public class Enemy : MonoBehaviour
     {
         if (movementAllowed)
             HandleMovement();
+
+        HandleDistanceInformation();
     }
 
     public virtual void Setup()
@@ -58,6 +70,18 @@ public class Enemy : MonoBehaviour
 
         wanderPosition = Vector3.zero;
         lastKnownPosition = Vector3.zero;
+    }
+
+    /// <summary>
+    /// Handles calculating the distance between target and enemy, used for UI events upon a certain distance.
+    /// </summary>
+    void HandleDistanceInformation()
+    {
+        float distance = Vector3.Distance(transform.position, target.transform.position);
+        if(distance < _vignetteDistance)
+        {
+            onWithinVignetteDistance?.Invoke();
+        }
     }
 
     /// <summary>
@@ -231,12 +255,6 @@ public class Enemy : MonoBehaviour
     /// </summary>
     private void OnCollisionEnter(Collision collision)
     {
-        if (collision.collider.GetComponentInParent<PlayerMovement>() == null)
-            return;
-
-        if (LevelManager.instance != null)
-            LevelManager.instance.LevelLost();
-
         // If the collider is a player (signified by the movement script),
         // then share player collision event
         if (collision.gameObject.GetComponent<PlayerMovement>() != null)
