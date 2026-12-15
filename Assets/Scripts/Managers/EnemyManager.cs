@@ -74,7 +74,7 @@ public class EnemyManager : MonoBehaviour
     {
         yield return new WaitForSeconds(spawners[index].spawnTime);
         GameObject enemyInstance = Instantiate(enemy, spawners[index].spawnTransform.position, Quaternion.identity);
-        Enemy enemyScript = enemyInstance.GetComponent<Enemy>();
+        Enemy enemyScript = enemyInstance.GetComponentInChildren<Enemy>();
         
         if (enemyScript == null)
         {
