@@ -14,10 +14,6 @@ public class Littering : MonoBehaviour
     Crime crimeComponent;
     AudioSource audioComponent;
 
-    [Tooltip("Any particles that you'd like to emit when this counts as littered.")]
-    [SerializeField]
-    private ParticleSystem particles;
-
     [SerializeField] private bool alreadyScored;
 
     string descriptionText = "Potentially unused for now.";
@@ -42,13 +38,6 @@ public class Littering : MonoBehaviour
             scoringComponent.Score();
             crimeComponent.CommitCrime();
             alreadyScored = true;
-            if (particles != null)
-            {
-                particles.Play();
-                // Detaches particles from this prefab, but keeps its position.
-                particles.transform.SetParent(this.transform.parent, true);
-            }
-                
 
             Debug.Log("you littered");
         }
