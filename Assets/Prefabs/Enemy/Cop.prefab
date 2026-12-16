@@ -151,7 +151,7 @@ NavMeshAgent:
   m_GameObject: {fileID: 5910018325477211750}
   m_Enabled: 1
   m_AgentTypeID: 0
-  m_Radius: 2.96
+  m_Radius: 1.55
   m_Speed: 3.5
   m_Acceleration: 8
   avoidancePriority: 50
@@ -226,9 +226,9 @@ CapsuleCollider:
   m_Enabled: 1
   serializedVersion: 2
   m_Radius: 2.07
-  m_Height: 10.76
+  m_Height: 10
   m_Direction: 1
-  m_Center: {x: 0, y: 3.97, z: 0}
+  m_Center: {x: 0, y: 5, z: 0}
 --- !u!4 &6435444813506438364 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 8021ae4f0f3ac8341b52c794e2b3be86, type: 3}
