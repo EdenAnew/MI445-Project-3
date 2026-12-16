@@ -16,6 +16,9 @@ public class TrespassTrigger : MonoBehaviour
     {
         crimeComponent = GetComponent<Crime>();
         scoringComponent = GetComponent<ScorableTimed>();
+
+        if (trespassIcon != null)
+            trespassIcon.SetActive(false);
     }
 
     private void OnTriggerEnter(Collider other)
@@ -25,7 +28,7 @@ public class TrespassTrigger : MonoBehaviour
         {
             crimeComponent.CommitCrime();
             scoringComponent.StartScoring();
-            trespassIcon.SetActive(true);
+            if (trespassIcon != null) trespassIcon.SetActive(true);
         }
     }
 
@@ -34,9 +37,8 @@ public class TrespassTrigger : MonoBehaviour
         if (other.tag == "Player")
         {
             scoringComponent.StopScoring();
-            trespassIcon.SetActive(false);
+            if (trespassIcon != null) trespassIcon.SetActive(false);
         }
     }
 
-    
 }
