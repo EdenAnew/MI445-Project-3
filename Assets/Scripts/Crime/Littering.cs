@@ -10,14 +10,15 @@ using Random = UnityEngine.Random;
 [RequireComponent(typeof(AudioSource))]
 public class Littering : MonoBehaviour
 {
-    [Tooltip(
-        "Any peace disturber can have multiple, randomized potential sound clips. If you only want one sound, leave one in array.")]
-    public AudioClip[] potentialSoundClips;
-
     Scorable scoringComponent;
     Crime crimeComponent;
     AudioSource audioComponent;
-   [SerializeField] private bool alreadyScored;
+
+    [Tooltip("Any particles that you'd like to emit when this counts as littered.")]
+    [SerializeField]
+    private ParticleSystem particles;
+
+    [SerializeField] private bool alreadyScored;
 
     string descriptionText = "Potentially unused for now.";
 
@@ -41,6 +42,9 @@ public class Littering : MonoBehaviour
             scoringComponent.Score();
             crimeComponent.CommitCrime();
             alreadyScored = true;
+            if (particles != null)
+                particles.Play();
+
             Debug.Log("you littered");
         }
     }

@@ -33,7 +33,7 @@ public class PeaceDisturber : MonoBehaviour, I_Interactable
         AkUnitySoundEngine.PostEvent("DisturbingThePeace", gameObject);
     }
 
-    public void BroadcastDescriptionText()
+    public void BroadcastUIInfo()
     {
         // Unused for now
     }
