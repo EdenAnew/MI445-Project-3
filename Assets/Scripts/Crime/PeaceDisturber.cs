@@ -17,6 +17,8 @@ public class PeaceDisturber : MonoBehaviour, I_Interactable
     string descriptionText = "Potentially unused for now.";
     public string DescriptionText {  get { return descriptionText; } }
 
+    bool scored = false;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -27,7 +29,13 @@ public class PeaceDisturber : MonoBehaviour, I_Interactable
 
     public void Interacted(GameObject caller = null)
     {
-        scoringComponent.Score();
+        if(!scored)
+        {
+            scoringComponent.Score();
+            scored = true;
+        }
+        
+        // No need for check here. Crimes are always only committed once.
         crimeComponent.CommitCrime();
 
         if(potentialSoundClips.Length == 0)
