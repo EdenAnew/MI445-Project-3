@@ -30,16 +30,7 @@ public class PeaceDisturber : MonoBehaviour, I_Interactable
         scoringComponent.Score();
         crimeComponent.CommitCrime();
 
-        if(potentialSoundClips.Length == 0)
-        {
-            Debug.LogWarning("PeaceDisturber object \"" + gameObject.name + "\" currently has no sound clips attached.");
-        }
-        else
-        {
-            int soundClipToPlay = Random.Range(0, potentialSoundClips.Length);
-            audioComponent.clip = potentialSoundClips[soundClipToPlay];
-            audioComponent.Play();
-        }
+        AkUnitySoundEngine.PostEvent("DisturbingThePeace", gameObject);
     }
 
     public void BroadcastDescriptionText()

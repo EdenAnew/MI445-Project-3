@@ -39,6 +39,19 @@
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>
 				</SoundBank>
+				<SoundBank Name="Props" ID="{B47523C2-38AE-455A-981E-E0E7AA9AC7FF}">
+					<ObjectInclusionList>
+						<ObjectRef Name="SprayPaintSpray" ID="{C1A37092-08F5-401C-AE74-A9A9DA8C4367}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SprayPaintShake" ID="{4330F55F-4322-4073-A315-276AB35955E8}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="DisturbingThePeace" ID="{5FC39C1C-8D3A-44BD-9773-A2C929AA5701}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="SprayPaintEmpty" ID="{ED45F1AF-B95A-4942-8E56-151052BC953C}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="TrashCanHit" ID="{0FE052EA-55DC-4B15-A46C-6FCC9383EA21}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="WindowShatter" ID="{84B28695-DE46-4CAA-96C6-5EDA6E189A33}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Explosion" ID="{04110DEA-BFF8-4CF2-8CCF-77DA0D3C5D12}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundBanks>

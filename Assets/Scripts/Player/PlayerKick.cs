@@ -86,5 +86,6 @@ public class PlayerKick : MonoBehaviour
         kickHit = true;
         Vector3 dir = (camTransform.forward + kickUpwardForce * Vector3.up).normalized;
         rb.AddForce(dir * kickForce, ForceMode.Impulse);
+        if (other.CompareTag("Trashcan") || other.CompareTag("oilbarrel")) AkUnitySoundEngine.PostEvent("TrashCanHit", other.gameObject);
     }
 }
