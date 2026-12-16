@@ -49,9 +49,4 @@ public class PeaceDisturber : MonoBehaviour, I_Interactable
     {
         // Unused for now
     }
-
-    public void BroadcastUIInfo()
-    {
-        throw new System.NotImplementedException();
-    }
 }
