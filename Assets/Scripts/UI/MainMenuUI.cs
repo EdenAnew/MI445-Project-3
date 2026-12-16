@@ -9,6 +9,10 @@ public class MainMenuUI : MonoBehaviour
     [SerializeField] CinemachineVirtualCamera[] stations;
     [SerializeField] GraphicRaycaster[] raycasters;
     [SerializeField] CinemachineBrain brain;
+    [Tooltip("Scroller on the credits canvas text. Plays when the credits station is focused, stops when it isn't.")]
+    [SerializeField] CreditsScroller creditsScroller;
+    [Tooltip("Index in Stations of the credits camera.")]
+    [SerializeField] int creditsIndex;
 
     int current;
 
@@ -29,6 +33,12 @@ public class MainMenuUI : MonoBehaviour
                 raycasters[i].enabled = i == index;
         }
         current = index;
+
+        if (creditsScroller != null)
+        {
+            if (index == creditsIndex) creditsScroller.Play();
+            else creditsScroller.Stop();
+        }
     }
 }
 
