@@ -95,6 +95,8 @@ public class Spraycan : Throwable
     Scorable scoring;
     Crime crime;
 
+    uint sprayPlayID;
+
     private void Awake()
     {
         decalParent = new GameObject();
@@ -122,8 +124,11 @@ public class Spraycan : Throwable
     // Update is called once per frame
     void Update()
     {
+        if(sprayInput.WasReleasedThisFrame()) StoppedSpraying();
+
         if(paintCapacity > capacityCount)
         {
+            if(CurrentlyHeld && sprayInput.WasPressedThisFrame()) sprayPlayID = AkUnitySoundEngine.PostEvent("SprayPaintSpray", gameObject);
             if (CurrentlyHeld && sprayInput.IsPressed() && allowedToSpray)
             {
                 Debug.Log("You clicked spray and were allowed to spray!");
@@ -133,8 +138,9 @@ public class Spraycan : Throwable
             }
         }
         else
-        {   
-            // Play SFX
+        {
+            StoppedSpraying();
+            AkUnitySoundEngine.PostEvent("SprayPaintEmpty", gameObject);
         }
         
     }
@@ -174,6 +180,11 @@ public class Spraycan : Throwable
 
             if (hit.collider.gameObject.TryGetComponent<ISprayable>(out ISprayable sprayable)) sprayable.Sprayed();
         }
+    }
+
+    void StoppedSpraying()
+    {
+        AkUnitySoundEngine.StopPlayingID(sprayPlayID, 50, AkCurveInterpolation.AkCurveInterpolation_Linear);
     }
 
     /// <summary>

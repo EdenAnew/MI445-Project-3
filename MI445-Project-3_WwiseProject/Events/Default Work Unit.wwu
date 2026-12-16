@@ -553,6 +553,27 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="SprayPaintSprayStop" ID="{6C8E60F9-AB03-46E6-AFC0-B7FFC98F7564}">
+							<PropertyList>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{A698D3DD-6A1E-4A20-8747-09ACFA2AD24E}" ShortID="788348493">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SprayPainting" ID="{66127D86-25B4-442D-B877-2D02AB9F91AB}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

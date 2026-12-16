@@ -9,6 +9,8 @@ TagManager:
   - BuildingTrigger
   - oilbarrel
   - GameManager
+  - Trashcan
+  - Spraycan
   layers:
   - Default
   - TransparentFX

@@ -1,7 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
-using UnityEngine;
 using TMPro;
+using UnityEngine;
+using UnityEngine.InputSystem.HID;
 
 public class PlayerInteractor : MonoBehaviour
 {
@@ -28,7 +29,7 @@ public class PlayerInteractor : MonoBehaviour
         {
             I_Interactable interactable = hit.collider.gameObject.GetComponent<I_Interactable>();
             if (interactable != null)
-                InteractionWithObject(interactable);
+                InteractionWithObject(interactable, hit.collider.gameObject);
         }
     }
 
@@ -37,7 +38,7 @@ public class PlayerInteractor : MonoBehaviour
     /// Broadcasts the description text of the object and calls the objects interacted event.
     /// </summary>
     /// <param name="interactable">interactable Object with I_Interactable interface attached</param>
-    void InteractionWithObject(I_Interactable interactable)
+    void InteractionWithObject(I_Interactable interactable, GameObject target)
     {
         onViewInteractable?.Invoke();
         if (interactPressed && interactAllowed)
@@ -45,6 +46,8 @@ public class PlayerInteractor : MonoBehaviour
             interactable.Interacted(this.gameObject);
             interactAllowed = false;
             Invoke(nameof(ResetInteract), 0.2f);
+            if(target.CompareTag("Spraycan")) AkUnitySoundEngine.PostEvent("SprayPaintShake", gameObject);
+
         }
     }
 
