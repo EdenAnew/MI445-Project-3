@@ -125,6 +125,7 @@ MonoBehaviour:
     points: 1000
     description: Plantbox Destroyed
     crime: 0
+    type: 0
 --- !u!114 &8551047325171615317
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -170,3 +171,4 @@ MonoBehaviour:
   onBreak:
     m_PersistentCalls:
       m_Calls: []
+  breakParticles: {fileID: 2211810010193696942, guid: 9b84414159ef6cc4fb48d941b370a921, type: 3}

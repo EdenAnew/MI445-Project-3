@@ -49795,7 +49795,13 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 3772777057385950722, guid: da69c9535a40e4144886b8006b146043, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1703770210}
+    - targetCorrespondingSourceObject: {fileID: 3772777057385950722, guid: da69c9535a40e4144886b8006b146043, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1719387436}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: da69c9535a40e4144886b8006b146043, type: 3}
 --- !u!4 &1005135405 stripped
@@ -107551,12 +107557,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1703770204}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.43046024, y: 0.43046024, z: -0.5609848, w: 0.56098485}
-  m_LocalPosition: {x: -46.78, y: 12.190472, z: 63.53}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0.70710677, y: 0.7071068, z: -0, w: 0.00000005960465}
+  m_LocalPosition: {x: -2.7597811, y: 36.57236, z: 20.39516}
+  m_LocalScale: {x: 5, y: 5, z: 5}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1005135405}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1714945542
 GameObject:
@@ -108489,16 +108495,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1719387433}
-  m_LocalRotation: {x: -0, y: 0.13052548, z: -0, w: -0.99144495}
-  m_LocalPosition: {x: 0, y: 0, z: 63.68887}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0, y: -0.7071061, z: -0, w: -0.7071075}
+  m_LocalPosition: {x: 0, y: 0, z: 14.87698}
+  m_LocalScale: {x: 5, y: 5, z: 5}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1005135405}
   m_LocalEulerAnglesHint: {x: 0, y: -375, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -45.68, y: 12.026}
+  m_AnchoredPosition: {x: -3.4159927, y: 35.750004}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!43 &1719565218
@@ -129522,7 +129528,6 @@ SceneRoots:
   - {fileID: 41975708}
   - {fileID: 267044329}
   - {fileID: 699046406}
-  - {fileID: 1703770210}
   - {fileID: 736553329}
   - {fileID: 1318102855}
   - {fileID: 1086442573}
@@ -129533,6 +129538,5 @@ SceneRoots:
   - {fileID: 273798639}
   - {fileID: 1263777288}
   - {fileID: 467624193}
-  - {fileID: 1719387436}
   - {fileID: 770948871}
   - {fileID: 1259137684}
