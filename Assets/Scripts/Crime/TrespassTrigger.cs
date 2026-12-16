@@ -25,7 +25,10 @@ public class TrespassTrigger : MonoBehaviour
         {
             crimeComponent.CommitCrime();
             scoringComponent.StartScoring();
-            trespassIcon.SetActive(true);
+            if (trespassIcon != null)
+                trespassIcon.SetActive(true);
+            else
+                Debug.Log("You need a tresspass icon on gameobject: " + gameObject.name);
         }
     }
 
@@ -34,7 +37,10 @@ public class TrespassTrigger : MonoBehaviour
         if (other.tag == "Player")
         {
             scoringComponent.StopScoring();
-            trespassIcon.SetActive(false);
+            if (trespassIcon != null)
+                trespassIcon.SetActive(false);
+            else
+                Debug.Log("You need a tresspass icon on gameobject: " + gameObject.name);
         }
     }
 

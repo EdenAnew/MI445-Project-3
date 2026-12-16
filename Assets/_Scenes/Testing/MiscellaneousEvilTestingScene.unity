@@ -565,6 +565,7 @@ MonoBehaviour:
     points: 3000
     description: Destroyed The Monument
     crime: 1
+    type: 0
 --- !u!114 &42961230
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -683,6 +684,7 @@ MonoBehaviour:
     points: 1000
     description: Desecrated The Monument
     crime: 1
+    type: 0
 --- !u!1 &49283934
 GameObject:
   m_ObjectHideFlags: 0
@@ -1159,9 +1161,6 @@ MonoBehaviour:
   startGame: 0
   gameTimeMinutes: 2
   gameTimeText: {fileID: 0}
-  scoreText: {fileID: 0}
-  victoryPanel: {fileID: 0}
-  bustedPanel: {fileID: 0}
   countdownSeconds: 3
   countdownGoText: GO!
   countdownGoDisplayTime: 0.75
@@ -1505,6 +1504,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2957af57e1413a44291af4b2d20bec6e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  trespassIcon: {fileID: 0}
 --- !u!65 &465089116
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1592,6 +1592,7 @@ MonoBehaviour:
     points: 10
     description: Trespassing
     crime: 1
+    type: 0
   timeUntilScore: 1
 --- !u!114 &465089120
 MonoBehaviour:
@@ -1762,6 +1763,7 @@ MonoBehaviour:
     points: 20
     description: Holding the enemy
     crime: 1
+    type: 0
   timeUntilScore: 1
 --- !u!114 &469225765
 MonoBehaviour:
@@ -7643,7 +7645,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &717877088
 Transform:
   m_ObjectHideFlags: 0
@@ -7672,6 +7674,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemy: {fileID: 4276509808724336243, guid: 9c89dd345e59e894d9089c24c382b545, type: 3}
+  vignetteDistance: 1
   enemyAwareOfPlayerTime: 30
   noCollideTime: 2
   temporaryExcludedLayers:
@@ -9416,6 +9419,7 @@ MonoBehaviour:
     points: 10
     description: Disturbing the Peace
     crime: 1
+    type: 0
 --- !u!114 &1796675981
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9950,6 +9954,7 @@ MonoBehaviour:
     points: 10
     description: Disturbing the Peace
     crime: 1
+    type: 0
 --- !u!114 &1979146612
 MonoBehaviour:
   m_ObjectHideFlags: 0
