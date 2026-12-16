@@ -140,7 +140,9 @@ public class Spraycan : Throwable
         else
         {
             StoppedSpraying();
-            AkUnitySoundEngine.PostEvent("SprayPaintEmpty", gameObject);
+
+            if (CurrentlyHeld && sprayInput.IsPressed())
+                AkUnitySoundEngine.PostEvent("SprayPaintEmpty", gameObject);
         }
         
     }
