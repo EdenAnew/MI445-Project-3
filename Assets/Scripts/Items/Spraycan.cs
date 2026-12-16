@@ -26,6 +26,9 @@ public class Spraycan : Throwable
     [Tooltip("The number of times you need to successfully spray before you score/commit a crime.")]
     private int scoreCrimeCount = 200;
 
+    [SerializeField]
+    [Tooltip("The amount of paint this holds before this spraycan will stop spraying, in number of decals.")]
+    private int paintCapacity = 1200;
 
 
     [Header("Decal Settings")]
@@ -47,7 +50,7 @@ public class Spraycan : Throwable
     private float spawnInterval = 0.05f;
 
     [SerializeField]
-    [Tooltip("The max number of spray decals that can exist in the scene.")]
+    [Tooltip("The max number of spray decals that can exist in the scene, technically. Think of this as an object spawn limit, not the capacity within this specific instance.")]
     private int maxNumberOfDecals = 100;
 
     // Parent for decals
@@ -85,6 +88,9 @@ public class Spraycan : Throwable
     // Used to call scoring events
     private int scoringCrimeCounter = 0;
 
+    // Used for capacity
+    private int capacityCount = 0;
+
     //Score and Crime
     Scorable scoring;
     Crime crime;
@@ -116,13 +122,21 @@ public class Spraycan : Throwable
     // Update is called once per frame
     void Update()
     {
-        if(CurrentlyHeld && sprayInput.IsPressed() && allowedToSpray)
+        if(paintCapacity > capacityCount)
         {
-            Debug.Log("You clicked spray and were allowed to spray!");
-            Spray();
-            AllowToSprayAgain();
-            TryResetZOffset();
+            if (CurrentlyHeld && sprayInput.IsPressed() && allowedToSpray)
+            {
+                Debug.Log("You clicked spray and were allowed to spray!");
+                Spray();
+                AllowToSprayAgain();
+                TryResetZOffset();
+            }
         }
+        else
+        {   
+            // Play SFX
+        }
+        
     }
 
     /// <summary>
@@ -155,6 +169,8 @@ public class Spraycan : Throwable
             instanceMaterial.color = decalColor;
 
             HandleScoringCrimeEvents();
+
+            capacityCount++;
 
             if (hit.collider.gameObject.TryGetComponent<ISprayable>(out ISprayable sprayable)) sprayable.Sprayed();
         }
