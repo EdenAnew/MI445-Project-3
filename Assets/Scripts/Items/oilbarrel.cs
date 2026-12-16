@@ -8,6 +8,7 @@ public class oilbarrel : MonoBehaviour
     
     [SerializeField] private float radius = 5f;
     [SerializeField] private float force = 700f;
+    [SerializeField] private GameObject explosionPrefab;
     public bool startbombtimer;
 
     void Update()
@@ -21,6 +22,7 @@ public class oilbarrel : MonoBehaviour
     public  IEnumerator StartBombTimer()
     {
         yield return new WaitForSeconds(oilbombTime);
+        Instantiate(explosionPrefab, transform.position, Quaternion.identity);
         Explode();
         
     }
