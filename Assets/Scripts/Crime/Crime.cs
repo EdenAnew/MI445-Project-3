@@ -20,6 +20,8 @@ public enum CrimeType
     PropertyDestruction,
     IllegalItem,
     Trespassing,
+    Spraying,
+    AttackingAnOfficer,
     Main
 }
 

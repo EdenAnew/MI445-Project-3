@@ -43,6 +43,8 @@ GameObject:
   - component: {fileID: 7212832806639762156}
   - component: {fileID: 8863920666747289117}
   - component: {fileID: 1119931287981362197}
+  - component: {fileID: 2857914332900969017}
+  - component: {fileID: 2606011946722027031}
   m_Layer: 7
   m_Name: SpraycanImplementation
   m_TagString: Untagged
@@ -140,11 +142,45 @@ MonoBehaviour:
   paintableLayers:
     serializedVersion: 2
     m_Bits: 513
+  scoreCrimeCount: 50
   decalPrefab: {fileID: 7704905424781048489, guid: d8ecc20b9551c894a9b8d39d70ca989d, type: 3}
   decalColor: {r: 0, g: 0, b: 0, a: 1}
   decalScaler: 0.25
   spawnInterval: 0.1
   maxNumberOfDecals: 400
+--- !u!114 &2857914332900969017
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8461388824781156758}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1528688e5c89781489e3bbb5cf50b394, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  scoreInfo:
+    points: 20
+    description: Spraying
+    crime: 1
+--- !u!114 &2606011946722027031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8461388824781156758}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e23cb47846d3c54f9c4a1d147025440, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _crimeInfo:
+    main: 0
+    type: 5
+  popupParticlePool: []
+  popupOffset: {x: 0, y: 1, z: 0}
 --- !u!1001 &2277996294289552756
 PrefabInstance:
   m_ObjectHideFlags: 0

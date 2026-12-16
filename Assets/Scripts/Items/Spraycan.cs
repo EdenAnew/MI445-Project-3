@@ -4,6 +4,8 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Pool;
 
+[RequireComponent(typeof(Scorable))]
+[RequireComponent(typeof(Crime))]
 public class Spraycan : Throwable
 {
     [Header("Spray Stuff")]
@@ -19,6 +21,10 @@ public class Spraycan : Throwable
     [SerializeField]
     [Tooltip("The layers you can paint on.")]
     private LayerMask paintableLayers;
+
+    [SerializeField]
+    [Tooltip("The number of times you need to successfully spray before you score/commit a crime.")]
+    private int scoreCrimeCount = 200;
 
 
 
@@ -72,8 +78,16 @@ public class Spraycan : Throwable
     // Used so not every decal is fighting forever
     private const float ZOffsetConstant = 0.00001f;
     private float zOffset = ZOffsetConstant;
+    
     // Used to reset z offset
-    private int numberOfCalls = 0;
+    private int zFightCounter = 0;
+
+    // Used to call scoring events
+    private int scoringCrimeCounter = 0;
+
+    //Score and Crime
+    Scorable scoring;
+    Crime crime;
 
     private void Awake()
     {
@@ -94,6 +108,9 @@ public class Spraycan : Throwable
             defaultCapacity: maxNumberOfDecals,
             maxSize: maxNumberOfDecals
         );
+
+        scoring = GetComponent<Scorable>();
+        crime = GetComponent<Crime>();
     }
 
     // Update is called once per frame
@@ -137,6 +154,8 @@ public class Spraycan : Throwable
 
             instanceMaterial.color = decalColor;
 
+            HandleScoringCrimeEvents();
+
             if (hit.collider.gameObject.TryGetComponent<ISprayable>(out ISprayable sprayable)) sprayable.Sprayed();
         }
     }
@@ -157,11 +176,26 @@ public class Spraycan : Throwable
     /// </summary>
     void TryResetZOffset()
     {
-        numberOfCalls++;
-        // Resets zOffset to original value
+        zFightCounter = (zFightCounter + 1) % maxNumberOfDecals;
+
+        // Resets zOffset to original value when it hits maxNumberOfDecals
         // Which the oldest thing in the pool should have the first time this is called
-        if (numberOfCalls >= maxNumberOfDecals)
+        if (zFightCounter == 0)
             zOffset = ZOffsetConstant;
+    }
+
+    /// <summary>
+    /// Handles the logic for scoring and committing crimes
+    /// </summary>
+    void HandleScoringCrimeEvents()
+    {
+        scoringCrimeCounter++;
+        if(scoringCrimeCounter >= scoreCrimeCount)
+        {
+            scoring.Score();
+            crime.CommitCrime();
+            scoringCrimeCounter = 0;
+        }
     }
 
     /// <summary>
