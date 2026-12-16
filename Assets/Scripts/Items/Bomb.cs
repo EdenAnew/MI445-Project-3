@@ -52,7 +52,7 @@ public class Bomb : MonoBehaviour
             }
 
         }
-        
+        AkUnitySoundEngine.PostEvent("Explosion", gameObject);
         Destroy(gameObject);
     }
 

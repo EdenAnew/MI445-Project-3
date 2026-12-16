@@ -221,6 +221,7 @@ MonoBehaviour:
     points: 500
     description: Bomb
     crime: 1
+    type: 0
   timeUntilScore: 1
 --- !u!114 &4620632065684690551
 MonoBehaviour:
@@ -252,6 +253,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 221cd0f814c7013428bd07d48dead6fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bombTime: 3
+  bombTime: 0.2
   radius: 5
   force: 1200

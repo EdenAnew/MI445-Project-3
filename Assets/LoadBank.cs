@@ -8,5 +8,6 @@ public class LoadBank : MonoBehaviour
     {
         AkUnitySoundEngine.LoadBank("SoundBank", out uint bankID);
         AkUnitySoundEngine.LoadBank("Ambience", out uint ambienceID);
+        AkUnitySoundEngine.LoadBank("Props", out uint propID);
     }
 }

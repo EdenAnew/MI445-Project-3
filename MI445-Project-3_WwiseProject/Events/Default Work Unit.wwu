@@ -415,6 +415,146 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Props" ID="{11351717-1BE5-4F70-9FD7-3A3F9AC6B53A}" ShortID="729109229">
+					<ChildrenList>
+						<Event Name="TrashCanHit" ID="{0FE052EA-55DC-4B15-A46C-6FCC9383EA21}">
+							<PropertyList>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{6FE78D12-B96C-4FB6-884E-0C48D3DAE9A3}" ShortID="1066297387">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="TrashcanSounds" ID="{7CBC082D-8E69-40E0-B773-9E40F6064C7B}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Explosion" ID="{04110DEA-BFF8-4CF2-8CCF-77DA0D3C5D12}">
+							<PropertyList>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{679CD461-AB56-43EF-8D4A-7B89E6638D2E}" ShortID="692793426">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Explosion" ID="{6146D1C0-30AC-4F6D-A6F2-3409B5594082}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="WindowShatter" ID="{84B28695-DE46-4CAA-96C6-5EDA6E189A33}">
+							<PropertyList>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{9206344C-F6BE-4B91-8C00-AA17644EF79F}" ShortID="1059337785">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="GlassShattering" ID="{91F2B3F6-1CA5-460B-98F6-B89CC20D4B5E}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="DisturbingThePeace" ID="{5FC39C1C-8D3A-44BD-9773-A2C929AA5701}">
+							<PropertyList>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{D3DDD9A9-9540-4A84-932C-B2F39A349877}" ShortID="686870228">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BoomBoxScream" ID="{FD2C9C7C-DED7-4CE5-A7C6-82AC2CF0B3F5}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SprayPaintSpray" ID="{C1A37092-08F5-401C-AE74-A9A9DA8C4367}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{00AD6E93-BDDF-4E34-9081-96FB201C548C}" ShortID="722072004">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SprayPainting" ID="{66127D86-25B4-442D-B877-2D02AB9F91AB}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SprayPaintShake" ID="{4330F55F-4322-4073-A315-276AB35955E8}">
+							<PropertyList>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{07041746-1395-48E2-B75E-6F9F4DF3815F}" ShortID="1028488294">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SprayPaintShake" ID="{1A7B9BFB-FD4F-445A-A363-4CABDEE9D433}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="SprayPaintEmpty" ID="{ED45F1AF-B95A-4942-8E56-151052BC953C}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{42458A1E-C33A-4632-A813-18CD86CF2830}" ShortID="458843981">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="EmptySprayCan" ID="{3B4EC20D-7735-46D5-AD94-DF86EE0C70BB}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
