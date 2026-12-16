@@ -17,7 +17,7 @@ public class BreakableObject : MonoBehaviour, IKickable
     [Header("Feedback")]
     [SerializeField] private UnityEvent onBreak;
     [Header("Particles")]
-    [SerializeField] private ParticleSystem breakParticles;
+    [SerializeField] private GameObject breakParticles;
 
     // Private stuff
     Crime crimeComponent;
@@ -69,7 +69,8 @@ public class BreakableObject : MonoBehaviour, IKickable
     {
         scoringComponent.Score();
         crimeComponent.CommitCrime();
-        if (breakParticles != null) breakParticles.Play();
+        if(breakParticles != null) Instantiate(breakParticles, transform.position, Quaternion.identity);
+      
         
 
         //added Invoke so we can call sound/other functions if needed
