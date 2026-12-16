@@ -120574,6 +120574,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1738601723}
     m_Modifications:
+    - target: {fileID: 598958133923676462, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -731
+      objectReference: {fileID: 0}
     - target: {fileID: 730091552214619051, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0

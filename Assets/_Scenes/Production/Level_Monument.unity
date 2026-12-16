@@ -9974,6 +9974,7 @@ MonoBehaviour:
     points: 10000
     description: Desecrated The Monument
     crime: 1
+    type: 0
 --- !u!114 &138534862
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9990,6 +9991,7 @@ MonoBehaviour:
     points: 30000
     description: Destroyed The Monument
     crime: 1
+    type: 0
 --- !u!114 &138534863
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16839,6 +16841,7 @@ MonoBehaviour:
     points: 100
     description: Trespassing
     crime: 1
+    type: 0
   timeUntilScore: 1
 --- !u!114 &204605514
 MonoBehaviour:
@@ -16852,6 +16855,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2957af57e1413a44291af4b2d20bec6e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  trespassIcon: {fileID: 1561731961}
 --- !u!65 &204605515
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -75220,6 +75224,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 69d75752c03d8ba4383cec4540c1565d, type: 3}
+--- !u!114 &946284148 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3510665173191248029, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+  m_PrefabInstance: {fileID: 2122309350}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c287a086d7aa01a4f811c41e2f7da57c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &951492108
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -84221,6 +84236,7 @@ MonoBehaviour:
     points: 100
     description: Trespassing
     crime: 1
+    type: 0
   timeUntilScore: 1
 --- !u!114 &1101015516
 MonoBehaviour:
@@ -84234,6 +84250,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2957af57e1413a44291af4b2d20bec6e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  trespassIcon: {fileID: 1561731961}
 --- !u!65 &1101015517
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -126211,6 +126228,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7989839589693891129, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
+      propertyPath: interactor
+      value: 
+      objectReference: {fileID: 946284148}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -126243,6 +126264,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &1561731961 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4467795125629374776, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
+  m_PrefabInstance: {fileID: 1561731957}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1562255883
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -149848,6 +149874,7 @@ MonoBehaviour:
     points: 100
     description: Trespassing
     crime: 1
+    type: 0
   timeUntilScore: 1
 --- !u!114 &1910450884
 MonoBehaviour:
@@ -149861,6 +149888,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2957af57e1413a44291af4b2d20bec6e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  trespassIcon: {fileID: 1561731961}
 --- !u!65 &1910450885
 BoxCollider:
   m_ObjectHideFlags: 0
