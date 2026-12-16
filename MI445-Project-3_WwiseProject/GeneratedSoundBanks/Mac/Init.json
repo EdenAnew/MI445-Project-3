@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{28E48348-00C0-0F18-463F-DE4C1366C47B}",
+    "Hash": "{A44518BF-36FD-7815-2818-6E7E3562576D}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -43,6 +43,15 @@
      }
     ],
     "GameParameters": [
+     {
+      "Id": "438105790",
+      "Name": "Outside",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Outside",
+      "GUID": "{83FD7B53-6BB7-4EAC-89F1-3BE58C86C0B2}",
+      "Min": "0",
+      "Max": "1",
+      "DefaultValue": "0"
+     },
      {
       "Id": "2418135853",
       "Name": "comboLevel",
@@ -106,6 +115,6 @@
     ]
    }
   ],
-  "FileHash": "{425FE129-5066-FFCA-5E86-FF205859C800}"
+  "FileHash": "{F1A834CD-7B47-C799-1B78-FD8C46C008FB}"
  }
 }

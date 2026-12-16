@@ -14,6 +14,9 @@ public class PlayerInteractor : MonoBehaviour
     //public TextMeshProUGUI uiText;
     bool interactPressed = false, interactAllowed = true;
 
+    /// <summary>True while the player's ray is on an interactable within range.</summary>
+    public bool LookingAtInteractable { get; private set; }
+
     void Update()
     {
         interactPressed = LevelManager.GameActive && Input.GetKeyDown(KeyCode.E);
@@ -21,10 +24,12 @@ public class PlayerInteractor : MonoBehaviour
         Vector3 rayLocation = camPos.transform.position;
         Debug.DrawLine(camPos.transform.position, camPos.transform.position + camPos.transform.TransformDirection(Vector3.forward) * interactDistance, Color.red);
 
+        LookingAtInteractable = false;
         RaycastHit hit;
         if (Physics.Raycast(camPos.transform.position, camPos.transform.TransformDirection(Vector3.forward), out hit, interactDistance))
         {
             I_Interactable interactable = hit.collider.gameObject.GetComponent<I_Interactable>();
+            LookingAtInteractable = interactable != null;
             if (interactable != null)
                 InteractionWithObject(interactable);
         }

@@ -9,10 +9,16 @@ public class TrespassTrigger : MonoBehaviour
     private ScorableTimed scoringComponent;
     private Crime crimeComponent;
 
+    [Tooltip("HUD trespassing icon. Shown while the player is inside this trigger.")]
+    [SerializeField] private GameObject trespassIcon;
+
     private void Start()
     {
         crimeComponent = GetComponent<Crime>();
         scoringComponent = GetComponent<ScorableTimed>();
+
+        if (trespassIcon != null)
+            trespassIcon.SetActive(false);
     }
 
     private void OnTriggerEnter(Collider other)
@@ -22,6 +28,7 @@ public class TrespassTrigger : MonoBehaviour
         {
             crimeComponent.CommitCrime();
             scoringComponent.StartScoring();
+            if (trespassIcon != null) trespassIcon.SetActive(true);
         }
     }
 
@@ -30,8 +37,8 @@ public class TrespassTrigger : MonoBehaviour
         if (other.tag == "Player")
         {
             scoringComponent.StopScoring();
+            if (trespassIcon != null) trespassIcon.SetActive(false);
         }
     }
 
-    
 }

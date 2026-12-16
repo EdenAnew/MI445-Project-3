@@ -4,6 +4,9 @@ Event	ID	Name			Wwise Object Path	Notes
 	1305708715	ambiencePlay			\Default Work Unit\Ambience\ambiencePlay	
 	3039859777	ambiencePause			\Default Work Unit\Ambience\ambiencePause	
 
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	438105790	Outside			\Default Work Unit\Outside	
+
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	5115104	carHorn2	.cache\63\{63774BBD-E4FE-DAFD-FC72-214B0D0B317C}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\CarHonking\carHorn2		261436
 	6791634	birdRealWav_05	.cache\30\{303AA877-2F9D-1217-C9D2-718079213F8F}.wem		\Containers\Default Work Unit\Ambience\MonumentAmbience\BirdCall\birdRealWav_05		119316

@@ -20,7 +20,8 @@ public enum CrimeType
     PropertyDestruction,
     IllegalItem,
     Trespassing,
-    Main
+    Main,
+    Other 
 }
 
 public class Crime : MonoBehaviour
