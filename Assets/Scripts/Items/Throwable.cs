@@ -26,6 +26,8 @@ public class Throwable : MonoBehaviour, I_Interactable
     [SerializeField]
     bool rotateTowardsCamera;
 
+    const float VelocityNearZeroCheck = 0.05f;
+
     private bool held;
     protected virtual bool CurrentlyHeld
     {
@@ -68,10 +70,33 @@ public class Throwable : MonoBehaviour, I_Interactable
         rb.AddForce(throwDirection * throwMultiplier + Vector3.up * upForceMultiplier, ForceMode.Impulse);
         CurrentlyHeld = false;
         thrown = true;
+        StartCoroutine(nameof(StopThrowingCheck));
     }
     
     public void BroadcastUIInfo()
     {
         // If you want anything special to be broadcasted by throwable type, put it here.
+    }
+
+    /// <summary>
+    /// Checks if the velocity of the rigidbody is near zero.
+    /// If it is, thrown is set to false.
+    /// 
+    /// Only called after something is thrown.
+    /// </summary>
+    /// <returns></returns>
+    IEnumerator StopThrowingCheck()
+    {
+        // Used because physics wont update its values until a fixed update anyways
+        WaitForFixedUpdate waitForFixedUpdate = new WaitForFixedUpdate();
+
+        do
+        {
+            yield return waitForFixedUpdate;
+        }
+        while(rb.velocity.magnitude >= VelocityNearZeroCheck);
+
+        Debug.Log("THE VELOCITY IS LOW!");
+        thrown = false;
     }
 }

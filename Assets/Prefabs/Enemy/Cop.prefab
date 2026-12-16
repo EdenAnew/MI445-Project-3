@@ -144,6 +144,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8021ae4f0f3ac8341b52c794e2b3be86, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7099036475943289577}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8021ae4f0f3ac8341b52c794e2b3be86, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7970516743630873127}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8021ae4f0f3ac8341b52c794e2b3be86, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1374729266335237686}
   m_SourcePrefab: {fileID: 100100000, guid: 8021ae4f0f3ac8341b52c794e2b3be86, type: 3}
 --- !u!1 &5910018325477211750 stripped
 GameObject:
@@ -237,6 +243,39 @@ CapsuleCollider:
   m_Height: 7.7803106
   m_Direction: 1
   m_Center: {x: 0, y: 3.65, z: 0}
+--- !u!114 &7970516743630873127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5910018325477211750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1528688e5c89781489e3bbb5cf50b394, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  scoreInfo:
+    points: 1000
+    description: Hit an Officer
+    crime: 1
+--- !u!114 &1374729266335237686
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5910018325477211750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e23cb47846d3c54f9c4a1d147025440, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _crimeInfo:
+    main: 0
+    type: 6
+  popupParticlePool: []
+  popupOffset: {x: 0, y: 1, z: 0}
 --- !u!4 &6435444813506438364 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 8021ae4f0f3ac8341b52c794e2b3be86, type: 3}

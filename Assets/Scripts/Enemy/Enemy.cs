@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
 
+[RequireComponent(typeof(Scorable))]
+[RequireComponent(typeof(Crime))]
 [RequireComponent(typeof(Rigidbody))]
 [RequireComponent(typeof(NavMeshAgent))]
 public class Enemy : MonoBehaviour
@@ -43,6 +45,9 @@ public class Enemy : MonoBehaviour
     [HideInInspector]
     public static event System.Action onPlayerEnemyCollision;
 
+    Scorable scoring;
+    Crime crime;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -70,6 +75,9 @@ public class Enemy : MonoBehaviour
 
         wanderPosition = Vector3.zero;
         lastKnownPosition = Vector3.zero;
+
+        scoring = GetComponent<Scorable>();
+        crime = GetComponent<Crime>();
     }
 
     /// <summary>
@@ -261,6 +269,24 @@ public class Enemy : MonoBehaviour
         {
             onPlayerEnemyCollision?.Invoke();
         }
+        else
+        {
+            Throwable throwObj = collision.gameObject.GetComponent<Throwable>();
+            if (throwObj != null && throwObj.thrown && movementAllowed)
+            {
+                Debug.Log("YOU HIT A COP!");
+                movementAllowed = false;
+
+                // So the object cant hit multiple cops at once
+                throwObj.thrown = false;
+
+                navAgent.SetDestination(transform.position);
+                StartCoroutine(nameof(Knockout));
+
+                scoring.Score();
+                crime.CommitCrime();
+            }
+        }
     }
 
     /// <summary>
@@ -293,6 +319,13 @@ public class Enemy : MonoBehaviour
             enemyCollider.excludeLayers -= noCollideLayers;
         }
     }
+
+    IEnumerator Knockout()
+    {
+        yield return new WaitForSeconds(knockoutTime);
+        movementAllowed = true;
+    }
+
     private void OnEnable()
     {
         EnemyManager.OnEnemyAwarenessTimer += GainPlayerAwareness;
