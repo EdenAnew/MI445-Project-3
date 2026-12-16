@@ -23,6 +23,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float momentum = 0.2f;
     [Tooltip("How long player has to press 'Jump' after leaving ground")]
     [SerializeField] float coyoteTimeGracePeriod;
+    [Tooltip("How long player can press jump before hitting ground")]
+    [SerializeField] private float jumpBufferGracePeriod = 0.1f;
 
     [Header("Dash")]
     [Tooltip("How fast the dash is")]
@@ -66,6 +68,8 @@ public class PlayerMovement : MonoBehaviour
     float nextDashTime;
     float dashStartTime;
     private bool jumping = false;
+    private bool jumpInputPressed = false;
+
     Vector3 dashDir;
     [SerializeField]private bool wasGrounded = true;
     private int indexFootstep = 0;
@@ -76,6 +80,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 movementInputVector = Vector2.zero;
     private Vector3 calculatedVelocity = Vector3.zero;
     float coyoteTimer;
+    float bufferTimer;
 
     private InputMap inputMap;
     private InputAction movementInput;
@@ -131,7 +136,16 @@ public class PlayerMovement : MonoBehaviour
     {
         UpdateMovementPhysics();
         Gravity();
-        if (!wasGrounded) coyoteTimer -= Time.fixedDeltaTime;
+
+        if (!wasGrounded)
+            coyoteTimer -= Time.fixedDeltaTime;
+
+        bufferTimer -= Time.fixedDeltaTime;
+        if(bufferTimer <= 0)
+        {
+            bufferTimer = 0;
+            jumpInputPressed = false;
+        }
     }
 
     private void UpdateMovementInputs()
@@ -145,10 +159,18 @@ public class PlayerMovement : MonoBehaviour
 
         // check inputs
         movementInputVector = movementInput.ReadValue<Vector2>();
-        if (jumpInput.WasPressedThisFrame() && coyoteTimer > 0 && !dashing)
+        if (jumpInput.WasPressedThisFrame())
+        {
+            jumpInputPressed = true;
+            bufferTimer = jumpBufferGracePeriod;
+        }
+
+        if (jumpInputPressed && bufferTimer > 0 && coyoteTimer > 0 && !dashing)
         {
             jumping = true;
+            jumpInputPressed = false;
             coyoteTimer = 0;
+            bufferTimer = 0;
             AkUnitySoundEngine.PostEvent("jump", groundSensorGO);
         }
 

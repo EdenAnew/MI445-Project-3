@@ -407,6 +407,7 @@ MonoBehaviour:
   jumpImpulse: 8
   momentum: 0.1
   coyoteTimeGracePeriod: 0.15
+  jumpBufferGracePeriod: 0.1
   dashSpeed: 30
   dashDuration: 0.1
   dashcooldown: 0
