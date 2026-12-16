@@ -15732,7 +15732,7 @@ PrefabInstance:
       objectReference: {fileID: 1445316055}
     - target: {fileID: 297415008037635056, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_VersionIndex
-      value: 215
+      value: 218
       objectReference: {fileID: 0}
     - target: {fileID: 463457095431108709, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_Mesh
@@ -47386,7 +47386,7 @@ PrefabInstance:
       objectReference: {fileID: 1389518528}
     - target: {fileID: 297415008037635056, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_VersionIndex
-      value: 215
+      value: 218
       objectReference: {fileID: 0}
     - target: {fileID: 463457095431108709, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_Mesh
@@ -49840,6 +49840,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   enemy: {fileID: 4276509808724336243, guid: 9c89dd345e59e894d9089c24c382b545, type: 3}
   enemyAwareOfPlayerTime: 30
+  noCollideTime: 1
+  temporaryExcludedLayers:
+    serializedVersion: 2
+    m_Bits: 0
   spawners:
   - spawnTransform: {fileID: 11692491}
     spawnTime: 1
