@@ -13,9 +13,14 @@ public class PeaceDisturber : MonoBehaviour, I_Interactable
     Scorable scoringComponent;
     Crime crimeComponent;
     AudioSource audioComponent;
+    [Tooltip("The particle effect called when this is interacted with.")]
+    [SerializeField]
+    private ParticleSystem particles;
 
     string descriptionText = "Potentially unused for now.";
     public string DescriptionText {  get { return descriptionText; } }
+
+    bool scored = false;
 
     // Start is called before the first frame update
     void Start()
@@ -27,6 +32,15 @@ public class PeaceDisturber : MonoBehaviour, I_Interactable
 
     public void Interacted(GameObject caller = null)
     {
+        if (!scored)
+        {
+            scoringComponent.Score();
+            scored = true;
+            // Play particles once?
+            if (particles != null)
+                particles.Play();
+        }
+
         scoringComponent.Score();
         crimeComponent.CommitCrime();
 

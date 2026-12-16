@@ -43,7 +43,12 @@ public class Littering : MonoBehaviour
             crimeComponent.CommitCrime();
             alreadyScored = true;
             if (particles != null)
+            {
                 particles.Play();
+                // Detaches particles from this prefab, but keeps its position.
+                particles.transform.SetParent(this.transform.parent, true);
+            }
+                
 
             Debug.Log("you littered");
         }
