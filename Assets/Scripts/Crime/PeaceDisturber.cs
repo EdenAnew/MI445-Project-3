@@ -42,8 +42,8 @@ public class PeaceDisturber : MonoBehaviour, I_Interactable
         }
     }
 
-    public void BroadcastDescriptionText()
+    public void BroadcastUIInfo()
     {
-        // Unused for now
+        // If you want anything special to be broadcasted for peace disturbers, put it here.
     }
 }

@@ -16,5 +16,5 @@ public interface I_Interactable
     /// <summary>
     /// Used to send the description text to the UI/UIManager.
     /// </summary>
-    void BroadcastDescriptionText();
+    void BroadcastUIInfo();
 }
