@@ -12,6 +12,8 @@ public struct ScoreInfo
     public string description;
     [Tooltip("Is this a crime?")]
     public bool crime;
+    [Tooltip("Results-screen category. Only used when there's no Crime component on this object; otherwise the Crime's type wins.")]
+    public CrimeType type;
 }
 
 
@@ -25,11 +27,26 @@ public class Scorable : MonoBehaviour
     [HideInInspector]
     public static event System.Action<ScoreInfo> OnScored;
 
+    Crime crime;
+
+    virtual protected void Awake()
+    {
+        crime = GetComponent<Crime>();
+    }
+
     /// <summary>
-    /// Broadcast that this object has scored, using info from ScoringInfo 
+    /// Broadcast that this object has scored, using info from ScoringInfo.
+    /// The category comes from a Crime on this object if there is one,
+    /// otherwise Other for non-crimes, otherwise the Inspector type.
     /// </summary>
     virtual public void Score()
     {
-        OnScored?.Invoke(ScoringInfo);
+        ScoreInfo info = scoreInfo;
+        if (crime != null)
+            info.type = crime.CrimeInfo.main ? CrimeType.Main : crime.CrimeInfo.type;
+        else if (!info.crime)
+            info.type = CrimeType.Other;
+
+        OnScored?.Invoke(info);
     }
 }

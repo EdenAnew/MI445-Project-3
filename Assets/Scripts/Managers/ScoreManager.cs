@@ -12,6 +12,16 @@ public class ScoreManager : MonoBehaviour
     int totalScore = 0;
     public int TotalScore { get { return totalScore; } }
 
+    readonly Dictionary<CrimeType, int> categoryScores = new Dictionary<CrimeType, int>();
+
+    /// <summary>
+    /// Points earned this level in one crime category.
+    /// </summary>
+    public int GetCategoryScore(CrimeType type)
+    {
+        return categoryScores.TryGetValue(type, out int points) ? points : 0;
+    }
+
     // Basic singleton stuff
     private void Awake()
     {
@@ -44,6 +54,8 @@ public class ScoreManager : MonoBehaviour
     {
         string crimeText = score.crime ? " a crime " : " not a crime, but it was ";
         Debug.Log("SCORED! " + score.description + " was" + crimeText + "worth " + score.points + " points!");
+
+        categoryScores[score.type] = GetCategoryScore(score.type) + score.points;
 
         totalScore = Mathf.Min(totalScore + score.points, MaxScore);
         OnScoreChanged?.Invoke(totalScore);
