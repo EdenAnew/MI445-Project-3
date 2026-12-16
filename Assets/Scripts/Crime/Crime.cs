@@ -22,7 +22,8 @@ public enum CrimeType
     Trespassing,
     Spraying,
     AttackingAnOfficer,
-    Main
+    Main,
+    Other
 }
 
 public class Crime : MonoBehaviour

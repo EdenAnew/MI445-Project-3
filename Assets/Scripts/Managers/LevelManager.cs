@@ -1,5 +1,4 @@
 using System.Collections;
-using System.Globalization;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
@@ -21,10 +20,10 @@ public class LevelManager: MonoBehaviour
     private float gameTimeSeconds;
     public TextMeshProUGUI gameTimeText;
 
-    [Header("UI")]
-    [SerializeField] TextMeshProUGUI scoreText;
-    [SerializeField] GameObject victoryPanel;
-    [SerializeField] GameObject bustedPanel;
+    /// <summary>
+    /// Seconds played since the countdown ended.
+    /// </summary>
+    public float ElapsedSeconds => gameTimeMinutes * 60f - Mathf.Max(gameTimeSeconds, 0f);
 
     [Header("Start Countdown")]
     [Tooltip("Seconds counted down before the level begins (3 = '3, 2, 1, GO!')")]
@@ -71,7 +70,6 @@ public class LevelManager: MonoBehaviour
     void Start()
     {
         gameTimeSeconds = gameTimeMinutes * 60;
-        ScoreToText(0);
 
         if (gameOverScreen == null)
             gameOverScreen = FindObjectOfType<GameOverScreen>(true);
@@ -145,15 +143,11 @@ public class LevelManager: MonoBehaviour
     /// </summary>
     public void LevelLost()
     {
-        Debug.Log("You just lost.");
-
-        Time.timeScale = 0;
-        startGame = false;
-        bustedPanel.SetActive(true);
         if (levelEnded)
             return;
 
         Debug.Log("You just lost.");
+        Time.timeScale = 0;
         EndLevel(false);
     }
 
@@ -178,7 +172,6 @@ public class LevelManager: MonoBehaviour
         levelInfo?.SubmitHighscore(totalScore);
 
         Time.timeScale = 0;
-        victoryPanel.SetActive(true);
 
         // TESTING CODE 1 - PLEASE REMOVE IF NOT COMMENTED
         //testPrerequsites.AttemptUpdateText();
@@ -250,29 +243,15 @@ public class LevelManager: MonoBehaviour
         gameTimeText.text = $"{minutes:00}:{seconds:00}";
     }
 
-    /// <summary>
-    /// Updates the HUD score text. Clamped to $0 through $9,999,999.
-    /// </summary>
-    void ScoreToText(int score)
-    {
-        if (scoreText == null)
-            return;
-
-        int clamped = Mathf.Clamp(score, 0, ScoreManager.MaxScore);
-        scoreText.text = "$" + clamped.ToString("N0", CultureInfo.InvariantCulture);
-    }
-
     private void OnEnable()
     {
         Crime.OnCrimeCommitted += CheckForMainCrime;
-        ScoreManager.OnScoreChanged += ScoreToText;
         Enemy.onPlayerEnemyCollision += LevelLost;
     }
 
     private void OnDisable()
     {
         Crime.OnCrimeCommitted -= CheckForMainCrime;
-        ScoreManager.OnScoreChanged -= ScoreToText;
         Enemy.onPlayerEnemyCollision -= LevelLost;
     }
 }
