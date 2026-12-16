@@ -123,6 +123,7 @@ MonoBehaviour:
   oilbombTime: 0.7
   radius: 5
   force: 700
+  explosionPrefab: {fileID: 1441236535751717718, guid: 31f2ec0a5e8afe642ba9ddb22d4e9a90, type: 3}
   startbombtimer: 0
 --- !u!54 &9079254078000487919
 Rigidbody:

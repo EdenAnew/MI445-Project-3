@@ -256,3 +256,4 @@ MonoBehaviour:
   bombTime: 0.2
   radius: 5
   force: 1200
+  explosionPrefab: {fileID: 1441236535751717718, guid: 31f2ec0a5e8afe642ba9ddb22d4e9a90, type: 3}
