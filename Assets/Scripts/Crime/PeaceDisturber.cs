@@ -9,6 +9,9 @@ public class PeaceDisturber : MonoBehaviour, I_Interactable
 {
     [Tooltip("Any peace disturber can have multiple, randomized potential sound clips. If you only want one sound, leave one in array.")]
     public AudioClip[] potentialSoundClips;
+    [Tooltip("The particle effect called when this is interacted with.")]
+    [SerializeField]
+    private ParticleSystem particles;
 
     Scorable scoringComponent;
     Crime crimeComponent;
@@ -33,12 +36,17 @@ public class PeaceDisturber : MonoBehaviour, I_Interactable
         {
             scoringComponent.Score();
             scored = true;
+            // Play particles once?
+            if (particles != null)
+                particles.Play();
         }
         
         // No need for check here. Crimes are always only committed once.
         crimeComponent.CommitCrime();
+        
+        
 
-        if(potentialSoundClips.Length == 0)
+        if (potentialSoundClips.Length == 0)
         {
             Debug.LogWarning("PeaceDisturber object \"" + gameObject.name + "\" currently has no sound clips attached.");
         }
