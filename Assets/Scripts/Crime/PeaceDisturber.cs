@@ -36,15 +36,13 @@ public class PeaceDisturber : MonoBehaviour, I_Interactable
         {
             scoringComponent.Score();
             scored = true;
-            // Play particles once?
-            if (particles != null)
-                particles.Play();
         }
-
-        scoringComponent.Score();
         crimeComponent.CommitCrime();
 
         AkUnitySoundEngine.PostEvent("DisturbingThePeace", gameObject);
+        // Play particles once?
+        if (particles != null)
+            particles.Play();
     }
 
     public void BroadcastUIInfo()
