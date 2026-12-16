@@ -2,15 +2,6 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-[System.Serializable]
-class Spawners
-{
-    [Tooltip("The location you'd like to spawn an enemy.")]
-    public Transform spawnTransform;
-    [Tooltip("The time at which you'd like an enemy to spawn, at the location specified.")]
-    public float spawnTime;
-}
-
 public class EnemyManager : MonoBehaviour
 {
     [SerializeField]
@@ -46,18 +37,23 @@ public class EnemyManager : MonoBehaviour
     private LayerMask temporaryExcludedLayers;
 
     [SerializeField]
-    [Tooltip("The list of spawners for enemies. Spawners include a location, and a time for when the spawning occurs.")]
+    [Tooltip("The list of spawners for timed enemies. Spawners include a location, and a time for when the spawning occurs.")]
     private Spawners[] spawners;
 
-    
+    [SerializeField]
+    [Tooltip("The list of spawners for dynamically-spawned enemies. Spawners include a location, a time for when the spawning occurs, and the score needed before the enemy spawns.")]
+    // These are a list instead of an array because I want to remove spawners after they spawn for performance
+    private List<DynamicSpawners> scoreBasedSpawners;
+    private List<DynamicSpawners> spawnersToRemove = new List<DynamicSpawners>();
+
 
     // Start is called before the first frame update
     void Start()
     {
         StartCoroutine("EnemyAwarenessTimer");
-        for(int i = 0; i < spawners.Length; i++)
+        for (int i = 0; i < spawners.Length; i++)
         {
-            StartCoroutine("SpawnEnemy", i);
+            StartCoroutine(nameof(SpawnTimedEnemy), i);
         }
 
     }
@@ -70,12 +66,21 @@ public class EnemyManager : MonoBehaviour
         enemiesKnow = true;
     }
 
-    IEnumerator SpawnEnemy(int index)
+    IEnumerator SpawnTimedEnemy(int index)
     {
         yield return new WaitForSeconds(spawners[index].spawnTime);
-        GameObject enemyInstance = Instantiate(enemy, spawners[index].spawnTransform.position, Quaternion.identity);
+        SpawnEnemy(spawners[index].spawnTransform.position);
+    }
+
+    /// <summary>
+    /// Spawns an enemy at the specified position
+    /// </summary>
+    /// <param name="position">The position to spawn an enemy at</param>
+    void SpawnEnemy(Vector3 position)
+    {
+        GameObject enemyInstance = Instantiate(enemy, position, Quaternion.identity);
         Enemy enemyScript = enemyInstance.GetComponentInChildren<Enemy>();
-        
+
         if (enemyScript == null)
         {
             Debug.LogWarning("The thing you're trying to spawn in EnemyManager doesn't have an enemy script?");
@@ -90,4 +95,61 @@ public class EnemyManager : MonoBehaviour
             }
         }
     }
+
+    void HandleDynamicSpawning(int score)
+    {
+        foreach (DynamicSpawners spawner in scoreBasedSpawners)
+        {
+            if (spawner.scoreThreshold <= score)
+            {
+                SpawnEnemy(spawner.spawnTransform.position);
+                spawnersToRemove.Add(spawner);
+            }
+        }
+
+        foreach (DynamicSpawners spawner in spawnersToRemove)
+            scoreBasedSpawners.Remove(spawner);
+
+        spawnersToRemove.Clear();
+    }
+
+    private void OnEnable()
+    {
+        ScoreManager.OnScoreChanged += HandleDynamicSpawning;
+    }
+
+    private void OnDisable()
+    {
+        ScoreManager.OnScoreChanged -= HandleDynamicSpawning;
+    }
+}
+
+
+
+
+/*
+ * YES!!!!!!!!!!!
+ * I KNOW THAT THESE SHOULD BE SUPER CLASSED AND SUBCLASSED
+ * BUT THE DESIGNERS HAVE ALREADY WORKED VERY HARD ON THEIR SPAWNERS
+ * AND CHANGING THE CLASS STRUCTURE DELETES THOSE VALUES
+ * DO YOU REALLY WANT TO TAKE THAT AWAY FROM THEM???
+ */
+
+
+[System.Serializable]
+class Spawners
+{
+    [Tooltip("The location you'd like to spawn an enemy.")]
+    public Transform spawnTransform;
+    [Tooltip("The time at which you'd like an enemy to spawn, at the location specified.")]
+    public float spawnTime = 0f;
+}
+
+[System.Serializable]
+class DynamicSpawners
+{
+    [Tooltip("The location you'd like to spawn an enemy.")]
+    public Transform spawnTransform;
+    [Tooltip("The score needed before this spawner will spawn.")]
+    public int scoreThreshold = 0;
 }
