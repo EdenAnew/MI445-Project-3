@@ -14,6 +14,17 @@
 						<Property Name="InitialValue" Type="Real64" Value="0"/>
 					</PropertyList>
 				</GameParameter>
+				<GameParameter Name="Outside" ID="{83FD7B53-6BB7-4EAC-89F1-3BE58C86C0B2}">
+					<PropertyList>
+						<Property Name="FilterTimeDown" Type="Real64" Value="100"/>
+						<Property Name="FilterTimeUp" Type="Real64" Value="600"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="1"/>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+						<Property Name="SlewRateDown" Type="Real64" Value="500"/>
+						<Property Name="SlewRateUp" Type="Real64" Value="10"/>
+					</PropertyList>
+				</GameParameter>
 			</ChildrenList>
 		</WorkUnit>
 	</GameParameters>

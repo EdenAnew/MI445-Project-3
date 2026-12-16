@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{6E6A6E7C-7019-4615-8E9A-22E68163805C}",
     "Language": "SFX",
-    "Hash": "{968BC126-6E53-FCEC-0E37-C055A3A656C8}",
+    "Hash": "{EFA3C62C-2D37-600E-6C84-53B60C37AD2F}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Ambience",
     "ShortName": "Ambience",
     "Path": "Ambience.bnk",
@@ -706,9 +706,20 @@
       "DurationMin": "0",
       "DurationMax": "0"
      }
+    ],
+    "GameParameters": [
+     {
+      "Id": "438105790",
+      "Name": "Outside",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Outside",
+      "GUID": "{83FD7B53-6BB7-4EAC-89F1-3BE58C86C0B2}",
+      "Min": "0",
+      "Max": "1",
+      "DefaultValue": "0"
+     }
     ]
    }
   ],
-  "FileHash": "{F7C71F17-2B89-2E7A-9242-1F7118E4A719}"
+  "FileHash": "{933EAE88-40F5-BD03-9B0C-F553B468EDB3}"
  }
 }
