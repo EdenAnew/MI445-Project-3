@@ -13,6 +13,11 @@ MonoBehaviour:
   m_Name: CreditsData
   m_EditorClassIdentifier: 
   lines:
-  - <b>UI/UX designer:<b> John Bellon
-  - poop
-  - fart
+  - 'UI/UX Designer: John Bellon'
+  - 'Level Designer: Max Gyzm'
+  - 'Level Designer & 3D Artist: Lucas Charron '
+  - '3D Artist: Sean Kavanaugh'
+  - 'Programmer & Texturer: Carter Lynn'
+  - 'Programmer: Aden Seymour'
+  - 'Audio Designer & Programmer: Alex Diaz'
+  - 'Audio Designer: Sofia Hernandez'
