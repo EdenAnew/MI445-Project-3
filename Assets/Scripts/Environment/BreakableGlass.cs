@@ -60,7 +60,8 @@ public class BreakableGlass : MonoBehaviour, IKickable
 
         glass.SetActive(false);       // also removes the solid collider, so the player can pass
         brokenGlass.SetActive(true);
-        breakTrigger.enabled = false; 
+        breakTrigger.enabled = false;
+        AkUnitySoundEngine.PostEvent("WindowShatter", gameObject);
     }
 
     public void Kicked()
