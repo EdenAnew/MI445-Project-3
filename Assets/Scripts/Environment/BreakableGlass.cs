@@ -16,6 +16,8 @@ public class BreakableGlass : MonoBehaviour, IKickable, IExplodable
     private int throwableLayer;
     private bool broken;
 
+    public static event System.Action OnBreakWindow;
+
     void Awake()
     {
         breakTrigger = GetComponent<Collider>();
@@ -57,6 +59,7 @@ public class BreakableGlass : MonoBehaviour, IKickable, IExplodable
         broken = true;
         scoringComponent.Score();
         crimeComponent.CommitCrime();
+        OnBreakWindow?.Invoke();
 
         glass.SetActive(false);       // also removes the solid collider, so the player can pass
         brokenGlass.SetActive(true);
