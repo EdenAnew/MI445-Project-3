@@ -6467,12 +6467,12 @@ MonoBehaviour:
   m_margin: {x: 8.550475, y: 2.3225927, z: 2.6314402, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_renderer: {fileID: 102562142}
-  m_maskType: 0
   _SortingLayer: 0
   _SortingLayerID: 0
   _SortingOrder: 0
+  m_hasFontAssetChanged: 0
+  m_renderer: {fileID: 102562142}
+  m_maskType: 0
 --- !u!23 &102562142
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -10516,7 +10516,9 @@ MonoBehaviour:
   desecrationHealth: 500
   desecrationScoring: {fileID: 138534861}
   destructionScoring: {fileID: 138534862}
+  particles: {fileID: 0}
   sprayDecalCount: 130
+  particlesObject: {fileID: 1441236535751717718, guid: 90ec23650ff4bd640865b17c143532c1, type: 3}
 --- !u!43 &139734865
 Mesh:
   m_ObjectHideFlags: 0
@@ -35614,12 +35616,12 @@ MonoBehaviour:
   m_margin: {x: 8.550475, y: 2.3225927, z: 2.6314402, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_renderer: {fileID: 445051052}
-  m_maskType: 0
   _SortingLayer: 0
   _SortingLayerID: 0
   _SortingOrder: 0
+  m_hasFontAssetChanged: 0
+  m_renderer: {fileID: 445051052}
+  m_maskType: 0
 --- !u!23 &445051052
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -56151,12 +56153,12 @@ MonoBehaviour:
   m_margin: {x: 8.550475, y: 2.3225927, z: 2.6314402, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_renderer: {fileID: 671865181}
-  m_maskType: 0
   _SortingLayer: 0
   _SortingLayerID: 0
   _SortingOrder: 0
+  m_hasFontAssetChanged: 0
+  m_renderer: {fileID: 671865181}
+  m_maskType: 0
 --- !u!23 &671865181
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -61601,12 +61603,12 @@ MonoBehaviour:
   m_margin: {x: 8.550475, y: 2.3225927, z: 2.6314402, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_renderer: {fileID: 752547350}
-  m_maskType: 0
   _SortingLayer: 0
   _SortingLayerID: 0
   _SortingOrder: 0
+  m_hasFontAssetChanged: 0
+  m_renderer: {fileID: 752547350}
+  m_maskType: 0
 --- !u!23 &752547350
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -64355,12 +64357,12 @@ MonoBehaviour:
   m_margin: {x: 8.550475, y: 2.3225927, z: 2.6314402, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_renderer: {fileID: 800084066}
-  m_maskType: 0
   _SortingLayer: 0
   _SortingLayerID: 0
   _SortingOrder: 0
+  m_hasFontAssetChanged: 0
+  m_renderer: {fileID: 800084066}
+  m_maskType: 0
 --- !u!23 &800084066
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -73073,12 +73075,12 @@ MonoBehaviour:
   m_margin: {x: 8.550475, y: 2.3225927, z: 2.6314402, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_renderer: {fileID: 869973959}
-  m_maskType: 0
   _SortingLayer: 0
   _SortingLayerID: 0
   _SortingOrder: 0
+  m_hasFontAssetChanged: 0
+  m_renderer: {fileID: 869973959}
+  m_maskType: 0
 --- !u!23 &869973959
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -101496,6 +101498,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -18.125
       objectReference: {fileID: 0}
+    - target: {fileID: 4864034679150384375, guid: c5ae8651a24611343994972fe2660e70, type: 3}
+      propertyPath: OnDamaged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 4883509459814237402, guid: c5ae8651a24611343994972fe2660e70, type: 3}
       propertyPath: m_Name
       value: monument
@@ -101504,7 +101510,17 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 5015133148217548819, guid: c5ae8651a24611343994972fe2660e70, type: 3}
+      propertyPath: collisionDamageCases.Array.data[1].script
+      value: 
+      objectReference: {fileID: 4751627530967473639, guid: e48c903b34223a64787dbf443bc1d446, type: 3}
+    m_RemovedComponents:
+    - {fileID: 2909431013194443745, guid: c5ae8651a24611343994972fe2660e70, type: 3}
+    - {fileID: 5015133148217548819, guid: c5ae8651a24611343994972fe2660e70, type: 3}
+    - {fileID: 4864034679150384375, guid: c5ae8651a24611343994972fe2660e70, type: 3}
+    - {fileID: 1643466051762303704, guid: c5ae8651a24611343994972fe2660e70, type: 3}
+    - {fileID: 6979916721806627462, guid: c5ae8651a24611343994972fe2660e70, type: 3}
+    - {fileID: 2135987281650306563, guid: c5ae8651a24611343994972fe2660e70, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
@@ -116758,12 +116774,12 @@ MonoBehaviour:
   m_margin: {x: 8.550475, y: 2.3225927, z: 2.6314402, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_renderer: {fileID: 1380252208}
-  m_maskType: 0
   _SortingLayer: 0
   _SortingLayerID: 0
   _SortingOrder: 0
+  m_hasFontAssetChanged: 0
+  m_renderer: {fileID: 1380252208}
+  m_maskType: 0
 --- !u!23 &1380252208
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -118429,12 +118445,12 @@ MonoBehaviour:
   m_margin: {x: 8.550475, y: 2.3225927, z: 2.6314402, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_renderer: {fileID: 1399384834}
-  m_maskType: 0
   _SortingLayer: 0
   _SortingLayerID: 0
   _SortingOrder: 0
+  m_hasFontAssetChanged: 0
+  m_renderer: {fileID: 1399384834}
+  m_maskType: 0
 --- !u!23 &1399384834
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -129404,6 +129420,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4361645670499267906, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
       propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4467795125629374776, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5077872466980512211, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
