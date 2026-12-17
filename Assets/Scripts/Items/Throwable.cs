@@ -72,6 +72,8 @@ public class Throwable : MonoBehaviour, I_Interactable
         thrown = true;
         StartCoroutine(nameof(StopThrowingCheck));
     }
+
+    public bool IsHeld() {return CurrentlyHeld;}
     
     public void BroadcastUIInfo()
     {

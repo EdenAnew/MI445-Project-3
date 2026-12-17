@@ -11,6 +11,10 @@ public class LevelManager: MonoBehaviour
     [Tooltip("The scriptable object that corresponds to this level.")]
     public LevelBaseData levelInfo;
 
+    [Tooltip("References to playerBlockers (usually used to block certain exits) that will be disabled when the main crime is complete.")]
+    public GameObject[] playerBlockers;
+
+
     [Tooltip("Starts the game timer")]
     public bool startGame;
 
@@ -212,6 +216,7 @@ public class LevelManager: MonoBehaviour
         if (crime.main)
         {
             mainCrimeCommitted = true;
+            foreach(GameObject blocker in playerBlockers) blocker.SetActive(false);
             Debug.Log("GameManager: The main crime was committed!");
         }
         else
