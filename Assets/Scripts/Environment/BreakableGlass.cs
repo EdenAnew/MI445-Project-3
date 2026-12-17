@@ -4,7 +4,7 @@ using UnityEngine;
 [RequireComponent(typeof(Scorable))]
 [RequireComponent(typeof(Crime))]
 [RequireComponent(typeof(Collider))]
-public class BreakableGlass : MonoBehaviour, IKickable
+public class BreakableGlass : MonoBehaviour, IKickable, IExplodable
 {
     [SerializeField] private GameObject glass;
     [SerializeField] private GameObject brokenGlass;
@@ -65,6 +65,11 @@ public class BreakableGlass : MonoBehaviour, IKickable
     }
 
     public void Kicked()
+    {
+        Break();
+    }
+
+    public void Exploded()
     {
         Break();
     }

@@ -3,12 +3,13 @@ using UnityEngine.Events;
 
 [RequireComponent(typeof(Scorable))]
 [RequireComponent(typeof(Crime))]
-public class BreakableObject : MonoBehaviour, IKickable
+public class BreakableObject : MonoBehaviour, IKickable, IExplodable
 {
     [Header("Break Conditions")]
     [SerializeField] private bool canBeKicked = true;
     [SerializeField] private bool canBeDashed = true;
     [SerializeField] private bool canBeHitWithObjects = true;
+    [SerializeField] private bool canBeExploded = true;
 
     [Header("Throwable")]
     [SerializeField] private LayerMask throwableLayers;
@@ -82,6 +83,12 @@ public class BreakableObject : MonoBehaviour, IKickable
     public void Kicked()
     {
         if (isBroken || !canBeKicked) return;
+        Break();
+    }
+
+    public void Exploded()
+    {
+        if (isBroken || !canBeExploded) return;
         Break();
     }
 }
