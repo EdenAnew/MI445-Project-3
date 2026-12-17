@@ -10516,9 +10516,24 @@ MonoBehaviour:
   desecrationHealth: 500
   desecrationScoring: {fileID: 138534861}
   destructionScoring: {fileID: 138534862}
-  particles: {fileID: 0}
+  particles: {fileID: 1441236535751717718, guid: 90ec23650ff4bd640865b17c143532c1, type: 3}
   sprayDecalCount: 130
   particlesObject: {fileID: 1441236535751717718, guid: 90ec23650ff4bd640865b17c143532c1, type: 3}
+  OnMonumentDestroyed:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 7550510552808455389}
+        m_TargetAssemblyTypeName: ChallengeManager, Assembly-CSharp
+        m_MethodName: ProgressChallenge
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 7adbc631c9865da4c97733e7d30b45d5, type: 2}
+          m_ObjectArgumentAssemblyTypeName: Challenge, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!43 &139734865
 Mesh:
   m_ObjectHideFlags: 0
@@ -100714,6 +100729,10 @@ PrefabInstance:
       propertyPath: onBreak.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: Challenge, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 984166722260721987, guid: d15150b33a2f733458dd1bcd3cf24edf, type: 3}
+      propertyPath: m_Layer
+      value: 13
+      objectReference: {fileID: 0}
     - target: {fileID: 3416247886001594021, guid: d15150b33a2f733458dd1bcd3cf24edf, type: 3}
       propertyPath: m_Name
       value: crane
@@ -100765,6 +100784,10 @@ PrefabInstance:
     - target: {fileID: 6198094270100531895, guid: d15150b33a2f733458dd1bcd3cf24edf, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674016303738718963, guid: d15150b33a2f733458dd1bcd3cf24edf, type: 3}
+      propertyPath: m_Layer
+      value: 13
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -123940,6 +123963,10 @@ PrefabInstance:
       propertyPath: onBreak.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: Challenge, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 984166722260721987, guid: d15150b33a2f733458dd1bcd3cf24edf, type: 3}
+      propertyPath: m_Layer
+      value: 13
+      objectReference: {fileID: 0}
     - target: {fileID: 3416247886001594021, guid: d15150b33a2f733458dd1bcd3cf24edf, type: 3}
       propertyPath: m_Name
       value: crane
@@ -123983,6 +124010,10 @@ PrefabInstance:
     - target: {fileID: 6198094270100531895, guid: d15150b33a2f733458dd1bcd3cf24edf, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674016303738718963, guid: d15150b33a2f733458dd1bcd3cf24edf, type: 3}
+      propertyPath: m_Layer
+      value: 13
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
