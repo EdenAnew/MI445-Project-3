@@ -10334,7 +10334,9 @@ MonoBehaviour:
   desecrationHealth: 500
   desecrationScoring: {fileID: 138534861}
   destructionScoring: {fileID: 138534862}
+  particles: {fileID: 0}
   sprayDecalCount: 130
+  particlesObject: {fileID: 1441236535751717718, guid: 31f2ec0a5e8afe642ba9ddb22d4e9a90, type: 3}
 --- !u!43 &139734865
 Mesh:
   m_ObjectHideFlags: 0
@@ -40827,7 +40829,7 @@ PrefabInstance:
       objectReference: {fileID: 1044177097}
     - target: {fileID: 297415008037635056, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_VersionIndex
-      value: 245
+      value: 248
       objectReference: {fileID: 0}
     - target: {fileID: 463457095431108709, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_Mesh
@@ -124964,7 +124966,7 @@ PrefabInstance:
       objectReference: {fileID: 826512731}
     - target: {fileID: 297415008037635056, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_VersionIndex
-      value: 245
+      value: 248
       objectReference: {fileID: 0}
     - target: {fileID: 463457095431108709, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_Mesh

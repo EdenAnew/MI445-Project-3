@@ -36,6 +36,7 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplod
     Crime crime;
     bool destroyed = false;
     bool desecrated = false;
+    [SerializeField] private GameObject particlesObject;
 
     private void Awake()
     {
@@ -80,10 +81,12 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplod
         destructionScoring.Score();
 
         GameObject particlesGameobjectInstance = null;
+        Instantiate(particlesObject, transform.position, Quaternion.identity);
         if (particles != null)
         {
             particlesGameobjectInstance = Instantiate(particles, transform.position, Quaternion.identity);
             ParticleSystem particlesParticleSystem = particlesGameobjectInstance.GetComponent<ParticleSystem>();
+            
             if (particlesParticleSystem != null)
             {
                 particlesParticleSystem.Play();
