@@ -10186,157 +10186,22 @@ MonoBehaviour:
   m_SelectedFaces: 
   m_SelectedEdges: []
   m_SelectedVertices: 
---- !u!1 &138534859 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4883509459814237402, guid: c5ae8651a24611343994972fe2660e70, type: 3}
-  m_PrefabInstance: {fileID: 1249219742}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &138534860 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3865472058072453276, guid: c5ae8651a24611343994972fe2660e70, type: 3}
   m_PrefabInstance: {fileID: 1249219742}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &138534861
+--- !u!114 &138534864 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 4864034679150384375, guid: c5ae8651a24611343994972fe2660e70, type: 3}
+  m_PrefabInstance: {fileID: 1249219742}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 138534859}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1528688e5c89781489e3bbb5cf50b394, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  scoreInfo:
-    points: 10000
-    description: Desecrated The Monument
-    crime: 1
-    type: 0
---- !u!114 &138534862
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 138534859}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1528688e5c89781489e3bbb5cf50b394, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  scoreInfo:
-    points: 30000
-    description: Destroyed The Monument
-    crime: 1
-    type: 0
---- !u!114 &138534863
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 138534859}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5e23cb47846d3c54f9c4a1d147025440, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _crimeInfo:
-    main: 1
-    type: 5
-  popupParticlePool: []
-  popupOffset: {x: 0, y: 1, z: 0}
---- !u!114 &138534864
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 138534859}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 47ec799d6e1b64649977745ed0cbc8f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  startingHealth: 1000
-  OnDamaged:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 138534866}
-        m_TargetAssemblyTypeName: Monument, Assembly-CSharp
-        m_MethodName: HandleHealth
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1548348055}
-        m_TargetAssemblyTypeName: MonumentHealthUI, Assembly-CSharp
-        m_MethodName: HandleHealthChange
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
---- !u!114 &138534865
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 138534859}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: df81422c749a8614cabf87051adb92c2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  collisionDamageCases:
-  - script: {fileID: 7429982680322619322, guid: dd48b12052fede04a9a892a5e4cce748, type: 3}
-    damageAmount: 50
-    fatal: 0
-  - script: {fileID: 967813286}
-    damageAmount: 2147483647
-    fatal: 1
-  conditionalDamageCases:
-  - script: {fileID: -5595107012381091787, guid: b22d38fdae74c824cb7e83a3e09415bf, type: 3}
-    damageAmount: 25
-    fatal: 0
-  - script: {fileID: 1707376355218440259, guid: 24acaf2e2360a8d4286323332f39c9de, type: 3}
-    damageAmount: 20
-    fatal: 0
-  - script: {fileID: 7429982680322619322, guid: dd48b12052fede04a9a892a5e4cce748, type: 3}
-    damageAmount: 15
-    fatal: 0
-  - script: {fileID: 1827743202062323897, guid: b9bfd8c6e5999db46917c6593d464a8d, type: 3}
-    damageAmount: 50
-    fatal: 0
---- !u!114 &138534866
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 138534859}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 05bad78b806d3ea458303b23e4d6fd0b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  desecrationHealth: 500
-  desecrationScoring: {fileID: 138534861}
-  destructionScoring: {fileID: 138534862}
-  particles: {fileID: 0}
-  sprayDecalCount: 130
-  particlesObject: {fileID: 1441236535751717718, guid: 31f2ec0a5e8afe642ba9ddb22d4e9a90, type: 3}
 --- !u!43 &139734865
 Mesh:
   m_ObjectHideFlags: 0
@@ -100556,18 +100421,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1656824166}
     m_Modifications:
-    - target: {fileID: 1650427251437975746, guid: c5ae8651a24611343994972fe2660e70, type: 3}
-      propertyPath: m_Convex
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3865472058072453276, guid: c5ae8651a24611343994972fe2660e70, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 5.8701577
-      objectReference: {fileID: 0}
-    - target: {fileID: 3865472058072453276, guid: c5ae8651a24611343994972fe2660e70, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 5.8701572
-      objectReference: {fileID: 0}
     - target: {fileID: 3865472058072453276, guid: c5ae8651a24611343994972fe2660e70, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.08000124
@@ -100608,36 +100461,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -18.125
       objectReference: {fileID: 0}
+    - target: {fileID: 4864034679150384375, guid: c5ae8651a24611343994972fe2660e70, type: 3}
+      propertyPath: OnDamaged.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 1548348055}
     - target: {fileID: 4883509459814237402, guid: c5ae8651a24611343994972fe2660e70, type: 3}
       propertyPath: m_Name
       value: monument
       objectReference: {fileID: 0}
-    - target: {fileID: 4883509459814237402, guid: c5ae8651a24611343994972fe2660e70, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
+    - target: {fileID: 5015133148217548819, guid: c5ae8651a24611343994972fe2660e70, type: 3}
+      propertyPath: collisionDamageCases.Array.data[1].script
+      value: 
+      objectReference: {fileID: 967813286}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4883509459814237402, guid: c5ae8651a24611343994972fe2660e70, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 138534866}
-    - targetCorrespondingSourceObject: {fileID: 4883509459814237402, guid: c5ae8651a24611343994972fe2660e70, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 138534865}
-    - targetCorrespondingSourceObject: {fileID: 4883509459814237402, guid: c5ae8651a24611343994972fe2660e70, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 138534864}
-    - targetCorrespondingSourceObject: {fileID: 4883509459814237402, guid: c5ae8651a24611343994972fe2660e70, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 138534863}
-    - targetCorrespondingSourceObject: {fileID: 4883509459814237402, guid: c5ae8651a24611343994972fe2660e70, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 138534862}
-    - targetCorrespondingSourceObject: {fileID: 4883509459814237402, guid: c5ae8651a24611343994972fe2660e70, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 138534861}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c5ae8651a24611343994972fe2660e70, type: 3}
 --- !u!4 &1250920083 stripped
 Transform:
