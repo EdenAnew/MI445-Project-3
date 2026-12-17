@@ -12,6 +12,8 @@ public class Bomb : MonoBehaviour
     [SerializeField] private float force = 700f;
     [SerializeField] private GameObject explosionPrefab;
 
+    public static event System.Action OnExplode;
+
     private void Start()
     {
         illegalThrowable = GetComponent<IllegalThrowable>();
@@ -60,6 +62,9 @@ public class Bomb : MonoBehaviour
 
         }
         AkUnitySoundEngine.PostEvent("Explosion", gameObject);
+
+        OnExplode?.Invoke();
+
         Destroy(gameObject);
     }
 
