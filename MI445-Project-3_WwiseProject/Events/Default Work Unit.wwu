@@ -86,7 +86,7 @@
 							<PropertyList>
 								<Property Name="CooldownTime" Type="Real32">
 									<ValueList>
-										<Value>0.65</Value>
+										<Value>0.58</Value>
 									</ValueList>
 								</Property>
 								<Property Name="InstanceLimit" Type="int16">
@@ -548,6 +548,46 @@
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="EmptySprayCan" ID="{3B4EC20D-7735-46D5-AD94-DF86EE0C70BB}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Mus" ID="{77BCA801-4D8E-4616-9DDF-A06B7A6A426A}" ShortID="369422673">
+					<ChildrenList>
+						<Event Name="MainMenuMus" ID="{AF2D7CF4-E3B8-4A7B-B330-7F7371BC0608}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{63565D34-795E-4E67-903A-93F3850A8876}" ShortID="811187925">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV" ID="{3E5E99CD-F706-4E05-B06E-BF91285E74CD}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="LevelMus" ID="{C90B9969-C851-4D1E-8B60-617DAF1E2C7F}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{ECA638FB-264E-402E-88AC-144B6DED85E1}" ShortID="671850389">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV" ID="{233A89C8-243F-4C0D-86D4-EA79A5F1F805}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
