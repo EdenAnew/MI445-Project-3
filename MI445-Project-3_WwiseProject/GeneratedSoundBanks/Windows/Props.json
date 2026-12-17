@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{B47523C2-38AE-455A-981E-E0E7AA9AC7FF}",
     "Language": "SFX",
-    "Hash": "{391E044F-13CB-7CC0-A371-B8A01C2B662B}",
+    "Hash": "{7C643101-279F-E8C8-040F-DAD8576EF1F5}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Props",
     "ShortName": "Props",
     "Path": "Props.bnk",
@@ -22,6 +22,22 @@
       "Location": "Memory",
       "ShortName": "AdenScream3Crushed.wav",
       "CachePath": "13/{13FAE03C-DBA5-FA86-E940-4A14AC8B0114}.wem"
+     },
+     {
+      "Id": "11017170",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "677718__augustsandberg__breaking-icicles-4.wav",
+      "CachePath": "A3/{A335593B-4FFA-52AF-BA90-6D7EC3074847}.wem"
+     },
+     {
+      "Id": "27793180",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Woodbreaking.wav",
+      "CachePath": "F2/{F2C526AA-C5D6-750E-63AA-C8082DB3B682}.wem"
      },
      {
       "Id": "56418261",
@@ -38,6 +54,22 @@
       "Location": "Memory",
       "ShortName": "SprayPaintShake.wav",
       "CachePath": "B3/{B308545E-A662-EC3B-95B3-C787BA8DB2E3}.wem"
+     },
+     {
+      "Id": "106072754",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Woodbreaking.wav",
+      "CachePath": "24/{24B98C8A-F321-A6CA-DD79-C633A7A63A71}.wem"
+     },
+     {
+      "Id": "136627427",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Woodbreaking.wav",
+      "CachePath": "BD/{BD329C5E-8CCB-96CC-5AD9-920510E65329}.wem"
      },
      {
       "Id": "201872936",
@@ -72,12 +104,28 @@
       "CachePath": "E4/{E47026BF-945F-715A-FCEA-B2C4E7DDF1A7}.wem"
      },
      {
+      "Id": "323689465",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Woodbreaking.wav",
+      "CachePath": "7A/{7ABC8BAB-8AF9-02D2-2F32-6E2F69219E4F}.wem"
+     },
+     {
       "Id": "343102511",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "GlassShatteringIntenseWav.wav",
       "CachePath": "6F/{6F342FC8-854B-8274-ECDB-D9B1550148B6}.wem"
+     },
+     {
+      "Id": "343965442",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "677718__augustsandberg__breaking-icicles-4.wav",
+      "CachePath": "AC/{AC289C47-8BA0-BF9F-29B0-02078DFB32A5}.wem"
      },
      {
       "Id": "365499954",
@@ -94,6 +142,22 @@
       "Location": "Memory",
       "ShortName": "GlassShatteringIntenseWav.wav",
       "CachePath": "5A/{5AD392FD-3B91-9B81-08D8-967A257C32CA}.wem"
+     },
+     {
+      "Id": "549160623",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "677718__augustsandberg__breaking-icicles-4.wav",
+      "CachePath": "22/{2202135F-7FC8-89A8-7380-FEC1C99B46E4}.wem"
+     },
+     {
+      "Id": "565651949",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MetalClangWav.wav",
+      "CachePath": "D9/{D92C1B36-90C9-79AC-9A76-409893400D2B}.wem"
      },
      {
       "Id": "607952265",
@@ -136,6 +200,14 @@
       "CachePath": "76/{76E8E749-53D6-2CCB-9503-DCE7BC8F2957}.wem"
      },
      {
+      "Id": "817943661",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Woodbreaking.wav",
+      "CachePath": "E6/{E60785D6-01B3-25B2-AFFA-C6E8E92C1222}.wem"
+     },
+     {
       "Id": "858459108",
       "Language": "SFX",
       "Streaming": "false",
@@ -144,12 +216,28 @@
       "CachePath": "F7/{F7681BD1-4AF6-1D0F-AB9B-09D9CF5A6F7E}.wem"
      },
      {
+      "Id": "879502642",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Woodbreaking.wav",
+      "CachePath": "60/{60112A82-A564-D7AE-8378-FE5B08EB8BC8}.wem"
+     },
+     {
       "Id": "885960804",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "AdenScream2Crushed.wav",
       "CachePath": "F0/{F046A2E9-2816-0B30-95BD-9CB334F35B98}.wem"
+     },
+     {
+      "Id": "893052144",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Woodbreaking.wav",
+      "CachePath": "95/{95F8391D-DCEC-DB76-AEA1-B905C2C08DB8}.wem"
      },
      {
       "Id": "1016062917",
@@ -181,6 +269,38 @@
      ]
     },
     "Events": [
+     {
+      "Id": "3121362666",
+      "Name": "BenchBreak",
+      "ObjectPath": "\\Events\\Default Work Unit\\Props\\BenchBreak",
+      "GUID": "{7C17FB8E-6406-4B07-9257-763FFDB9AC96}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.27511",
+      "DurationMax": "1.27499",
+      "MediaRefs": [
+       {
+        "Id": "27793180"
+       },
+       {
+        "Id": "106072754"
+       },
+       {
+        "Id": "136627427"
+       },
+       {
+        "Id": "323689465"
+       },
+       {
+        "Id": "817943661"
+       },
+       {
+        "Id": "879502642"
+       },
+       {
+        "Id": "893052144"
+       }
+      ]
+     },
      {
       "Id": "3340586111",
       "Name": "DisturbingThePeace",
@@ -222,6 +342,40 @@
       "MediaRefs": [
        {
         "Id": "201872936"
+       }
+      ]
+     },
+     {
+      "Id": "2422738060",
+      "Name": "KickMetal",
+      "ObjectPath": "\\Events\\Default Work Unit\\Props\\KickMetal",
+      "GUID": "{1F400A6F-932C-4697-891D-99F8782E9EDE}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.50355",
+      "DurationMax": "0.50355",
+      "MediaRefs": [
+       {
+        "Id": "565651949"
+       }
+      ]
+     },
+     {
+      "Id": "2903478941",
+      "Name": "PlantPot",
+      "ObjectPath": "\\Events\\Default Work Unit\\Props\\PlantPot",
+      "GUID": "{1F2123BF-35F2-4E69-B89D-0FEACB0A16EA}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.85114",
+      "DurationMax": "2.22532",
+      "MediaRefs": [
+       {
+        "Id": "11017170"
+       },
+       {
+        "Id": "343965442"
+       },
+       {
+        "Id": "549160623"
        }
       ]
      },
@@ -323,6 +477,6 @@
     ]
    }
   ],
-  "FileHash": "{DD21A853-24A8-E640-3D82-838F0A8A6843}"
+  "FileHash": "{3B7D3DFF-AFAA-CC55-2AA8-AEF3F61567FA}"
  }
 }

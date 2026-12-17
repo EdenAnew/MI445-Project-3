@@ -553,6 +553,60 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="BenchBreak" ID="{7C17FB8E-6406-4B07-9257-763FFDB9AC96}">
+							<PropertyList>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{AC844AFB-F754-41FD-9725-8FB56347A6C0}" ShortID="637684914">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Woodsnap" ID="{73E76D9F-79E7-47EC-8BD3-971FA8808E24}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="KickMetal" ID="{1F400A6F-932C-4697-891D-99F8782E9EDE}">
+							<PropertyList>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{F2F51672-C05D-433E-94FD-388F4031365B}" ShortID="633510466">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="MetalClangWav" ID="{D6ABC032-2155-4146-9C12-2A8C4E145D31}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlantPot" ID="{1F2123BF-35F2-4E69-B89D-0FEACB0A16EA}">
+							<PropertyList>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{5820E599-009F-4C5F-9AF8-FF04FF2FB14A}" ShortID="79217966">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="CeramicBreaking" ID="{03138718-2043-4D50-87EF-758FD88F5EAC}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="Mus" ID="{77BCA801-4D8E-4616-9DDF-A06B7A6A426A}" ShortID="369422673">

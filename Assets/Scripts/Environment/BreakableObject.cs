@@ -24,6 +24,8 @@ public class BreakableObject : MonoBehaviour, IKickable
     Scorable scoringComponent;
     private bool isBroken;
 
+    [SerializeField] string wwiseEventName;
+
     void Start()
     {
         scoringComponent = GetComponent<Scorable>();
@@ -69,7 +71,8 @@ public class BreakableObject : MonoBehaviour, IKickable
     {
         scoringComponent.Score();
         crimeComponent.CommitCrime();
-        if(breakParticles != null) Instantiate(breakParticles, transform.position, Quaternion.identity);
+        if(wwiseEventName != null) AkUnitySoundEngine.PostEvent(wwiseEventName, gameObject);
+        if (breakParticles != null) Instantiate(breakParticles, transform.position, Quaternion.identity);
       
         
 

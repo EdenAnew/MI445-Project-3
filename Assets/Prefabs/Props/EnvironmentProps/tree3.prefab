@@ -111,6 +111,8 @@ MonoBehaviour:
   onBreak:
     m_PersistentCalls:
       m_Calls: []
+  breakParticles: {fileID: 0}
+  wwiseEventName: PlantPot
 --- !u!114 &6314733681298194349
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -127,6 +129,7 @@ MonoBehaviour:
     points: 1000
     description: Plant Destroyed
     crime: 1
+    type: 0
 --- !u!114 &6912117841599033397
 MonoBehaviour:
   m_ObjectHideFlags: 0
