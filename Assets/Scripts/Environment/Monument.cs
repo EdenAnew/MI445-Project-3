@@ -69,6 +69,7 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplod
     {
         if (destroyed) return;
 
+        AkUnitySoundEngine.PostEvent("MonumentDestroyed", gameObject);
         Debug.Log("Monument Destroyed");
         destroyed = true;
 

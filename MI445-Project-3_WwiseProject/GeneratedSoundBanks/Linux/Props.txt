@@ -1,9 +1,14 @@
 Event	ID	Name			Wwise Object Path	Notes
 	13776098	Explosion			\Default Work Unit\Props\Explosion	
 	330403664	TrashCanHit			\Default Work Unit\Props\TrashCanHit	
+	696004351	MonumentDamaged			\Default Work Unit\MonumentDamaged	
 	842300407	SprayPaintEmpty			\Default Work Unit\Props\SprayPaintEmpty	
+	876135499	MonumentDestroyed			\Default Work Unit\MonumentDestroyed	
 	1586833532	WindowShatter			\Default Work Unit\Props\WindowShatter	
 	1678962027	SprayPaintSpray			\Default Work Unit\Props\SprayPaintSpray	
+	2422738060	KickMetal			\Default Work Unit\Props\KickMetal	
+	2903478941	PlantPot			\Default Work Unit\Props\PlantPot	
+	3121362666	BenchBreak			\Default Work Unit\Props\BenchBreak	
 	3340586111	DisturbingThePeace			\Default Work Unit\Props\DisturbingThePeace	
 	4216692558	SprayPaintShake			\Default Work Unit\Props\SprayPaintShake	
 
@@ -13,21 +18,36 @@ Effect plug-ins	ID	Name	Type				Notes
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	1398859	AdenScream3Crushed	.cache\13\{13FAE03C-DBA5-FA86-E940-4A14AC8B0114}.wem		\Containers\Default Work Unit\Props\BoomBoxScream\AdenScream3Crushed		29994
+	11017170	677718__augustsandberg__breaking-icicles-4_02	.cache\A3\{A335593B-4FFA-52AF-BA90-6D7EC3074847}.wem		\Containers\Default Work Unit\Props\CeramicBreaking\677718__augustsandberg__breaking-icicles-4_02		163512
+	27793180	Woodbreaking_03	.cache\F2\{F2C526AA-C5D6-750E-63AA-C8082DB3B682}.wem		\Containers\Default Work Unit\Props\Woodsnap\Woodbreaking_03		117956
 	56418261	AdenScream1Crushed	.cache\6A\{6AAEDFC1-49F6-4AA9-083E-46C444B3B904}.wem		\Containers\Default Work Unit\Props\BoomBoxScream\AdenScream1Crushed		51182
 	90297193	SprayPaintShake	.cache\B3\{B308545E-A662-EC3B-95B3-C787BA8DB2E3}.wem		\Containers\Default Work Unit\Props\SprayPaintShake		172394
+	95725156	677716__augustsandberg__breaking-icicles-2_01	.cache\19\{19C55D61-8DB3-149C-41EB-65C52539AAEA}.wem		\Containers\Default Work Unit\MonumentDamage\677716__augustsandberg__breaking-icicles-2_01		294864
+	106072754	Woodbreaking	.cache\24\{24B98C8A-F321-A6CA-DD79-C633A7A63A71}.wem		\Containers\Default Work Unit\Props\Woodsnap\Woodbreaking		190292
+	136627427	Woodbreaking_02	.cache\BD\{BD329C5E-8CCB-96CC-5AD9-920510E65329}.wem		\Containers\Default Work Unit\Props\Woodsnap\Woodbreaking_02		166100
+	201347563	677716__augustsandberg__breaking-icicles-2	.cache\7A\{7AB6FC5A-41C6-87D6-48D6-6D67A78B9949}.wem		\Containers\Default Work Unit\MonumentDamage\677716__augustsandberg__breaking-icicles-2		110592
 	201872936	Explosion	.cache\A8\{A85BDCDB-8EE1-D641-040B-74CDA861E542}.wem		\Containers\Default Work Unit\Props\Explosion		264696
 	231434613	SprayCanEmpty	.cache\4B\{4B2EC10B-598A-39AF-72CC-B9F85012D3A5}.wem		\Containers\Default Work Unit\Props\EmptySprayCan\SprayCanEmpty		162198
 	275079238	SprayCanEmpty_01	.cache\E0\{E02BE428-6F87-13A7-6F7F-B6A223FCDF81}.wem		\Containers\Default Work Unit\Props\EmptySprayCan\SprayCanEmpty_01		155778
 	314504275	SprayPainting	.cache\E4\{E47026BF-945F-715A-FCEA-B2C4E7DDF1A7}.wem		\Containers\Default Work Unit\Props\SprayPainting		384552
+	323689465	Woodbreaking_05	.cache\7A\{7ABC8BAB-8AF9-02D2-2F32-6E2F69219E4F}.wem		\Containers\Default Work Unit\Props\Woodsnap\Woodbreaking_05		86764
 	343102511	GlassShatteringIntenseWav_03	.cache\6F\{6F342FC8-854B-8274-ECDB-D9B1550148B6}.wem		\Containers\Default Work Unit\Props\GlassShattering\GlassShatteringIntenseWav_03		295116
+	343965442	677718__augustsandberg__breaking-icicles-4	.cache\AC\{AC289C47-8BA0-BF9F-29B0-02078DFB32A5}.wem		\Containers\Default Work Unit\Props\CeramicBreaking\677718__augustsandberg__breaking-icicles-4		322416
 	365499954	GlassShatteringIntenseWav	.cache\06\{068423E3-C65F-7C50-1D04-FEAE5484029A}.wem		\Containers\Default Work Unit\Props\GlassShattering\GlassShatteringIntenseWav		169000
 	417230639	GlassShatteringIntenseWav_04	.cache\5A\{5AD392FD-3B91-9B81-08D8-967A257C32CA}.wem		\Containers\Default Work Unit\Props\GlassShattering\GlassShatteringIntenseWav_04		214028
+	549160623	677718__augustsandberg__breaking-icicles-4_01	.cache\22\{2202135F-7FC8-89A8-7380-FEC1C99B46E4}.wem		\Containers\Default Work Unit\Props\CeramicBreaking\677718__augustsandberg__breaking-icicles-4_01		427356
+	565651949	MetalClangWav	.cache\D9\{D92C1B36-90C9-79AC-9A76-409893400D2B}.wem		\Containers\Default Work Unit\Props\MetalClangWav		88924
 	607952265	MetalHit4	.cache\C7\{C77AB7A0-3BFB-D665-7A42-C16F2605DA70}.wem		\Containers\Default Work Unit\Props\TrashcanSounds\MetalHit4		86432
 	636576008	GlassShatteringIntenseWav_02	.cache\6B\{6BF75E66-F05D-0119-A37F-E10C309B4A87}.wem		\Containers\Default Work Unit\Props\GlassShattering\GlassShatteringIntenseWav_02		187028
 	673235451	GlassShatteringIntenseWav_05	.cache\CC\{CC928E3A-F114-4654-20DD-2531272ABDA6}.wem		\Containers\Default Work Unit\Props\GlassShattering\GlassShatteringIntenseWav_05		407708
 	719005210	MetalHitCartoonWave	.cache\47\{47D6A12C-71D0-61F2-21FA-5899B0CE1868}.wem		\Containers\Default Work Unit\Props\TrashcanSounds\MetalHitCartoonWave		150592
 	740922850	GlassShatteringIntenseWav_01	.cache\76\{76E8E749-53D6-2CCB-9503-DCE7BC8F2957}.wem		\Containers\Default Work Unit\Props\GlassShattering\GlassShatteringIntenseWav_01		234312
+	817943661	Woodbreaking_01	.cache\E6\{E60785D6-01B3-25B2-AFFA-C6E8E92C1222}.wem		\Containers\Default Work Unit\Props\Woodsnap\Woodbreaking_01		225004
 	858459108	MetalHit2	.cache\F7\{F7681BD1-4AF6-1D0F-AB9B-09D9CF5A6F7E}.wem		\Containers\Default Work Unit\Props\TrashcanSounds\MetalHit2		176516
+	862075153	677716__augustsandberg__breaking-icicles-2_02	.cache\7F\{7FAFA356-19FD-4535-F5F4-AAFE89C758BD}.wem		\Containers\Default Work Unit\MonumentDamage\677716__augustsandberg__breaking-icicles-2_02		223544
+	879502642	Woodbreaking_04	.cache\60\{60112A82-A564-D7AE-8378-FE5B08EB8BC8}.wem		\Containers\Default Work Unit\Props\Woodsnap\Woodbreaking_04		52160
 	885960804	AdenScream2Crushed	.cache\F0\{F046A2E9-2816-0B30-95BD-9CB334F35B98}.wem		\Containers\Default Work Unit\Props\BoomBoxScream\AdenScream2Crushed		27188
+	893052144	Woodbreaking_06	.cache\95\{95F8391D-DCEC-DB76-AEA1-B905C2C08DB8}.wem		\Containers\Default Work Unit\Props\Woodsnap\Woodbreaking_06		48624
+	944167254	MonumentCrumble	.cache\C2\{C254D322-3125-C56A-AEC8-6E04CBF3675F}.wem		\Containers\Default Work Unit\MonumentCrumble		1284876
 	1016062917	MetalHit3	.cache\29\{29F0851B-9056-7076-70CD-459C0B6DFFF5}.wem		\Containers\Default Work Unit\Props\TrashcanSounds\MetalHit3		320176
 

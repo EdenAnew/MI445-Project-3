@@ -172,3 +172,4 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   breakParticles: {fileID: 2211810010193696942, guid: 9b84414159ef6cc4fb48d941b370a921, type: 3}
+  wwiseEventName: PlantPot
