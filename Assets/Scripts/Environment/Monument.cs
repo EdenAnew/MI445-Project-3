@@ -21,6 +21,10 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplod
     [Tooltip("Scoring for when the monument is destroyed.")]
     Scorable destructionScoring;
 
+    [SerializeField]
+    [Tooltip("The particles gameobject to display when this monument is destroyed.")]
+    private GameObject particles;
+
     [Header("Spraycan Specific Events")]
     [SerializeField]
     [Tooltip("The number of spray decals that need to be applied to this before it takes damage.")]
@@ -88,7 +92,28 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplod
         desecrated = true;
 
         desecrationScoring.Score();
-        crime.CommitCrime();    
+        crime.CommitCrime();
+
+        GameObject particlesGameobjectInstance = null;
+        if (particles != null)
+        {
+            particlesGameobjectInstance = Instantiate(particles, transform.position, Quaternion.identity);
+            ParticleSystem particlesParticleSystem = particlesGameobjectInstance.GetComponent<ParticleSystem>();
+            if (particlesParticleSystem != null)
+            {
+                particlesParticleSystem.Play();
+            }    
+            else
+            {
+                Debug.LogWarning("YOU IDIOT!!!!!!!!!!!!!!!!!!! YOU ATTACHED A GAME OBJECT WITHOUT A PARTICLE SYSTEM TO MONUMENT!!!!!!");
+            }
+
+            // This really is an arbitrary number. Just making sure it gets deleted.
+            Destroy(particlesGameobjectInstance, 10f);
+        }
+
+
+        Destroy(gameObject);
 
     }
 
