@@ -10,6 +10,7 @@ public class Bomb : MonoBehaviour
     
     [SerializeField] private float radius = 5f;
     [SerializeField] private float force = 700f;
+    [SerializeField] private GameObject explosionPrefab;
 
     private void Start()
     {
@@ -28,6 +29,7 @@ public class Bomb : MonoBehaviour
     private IEnumerator StartBombTimer()
     {
         yield return new WaitForSeconds(bombTime);
+        Instantiate(explosionPrefab, transform.position, Quaternion.identity);
         Explode();
         
     }
@@ -38,15 +40,20 @@ public class Bomb : MonoBehaviour
 
         foreach (Collider hit in hits)
         {
+            if (hit.gameObject.TryGetComponent<IExplodable>(out IExplodable explodable)) 
+            {
+                explodable.Exploded();
+            }
+
             Rigidbody rb = hit.attachedRigidbody;
             if (rb != null)
             {
 
-                if (rb.gameObject.tag == "oilbarrel")
-                {
-                    oilbarrel o = hit.GetComponent<oilbarrel>();
-                    if (o != null) o.startbombtimer = true;
-                }
+                //if (rb.gameObject.tag == "oilbarrel")
+                //{
+                //    oilbarrel o = hit.GetComponent<oilbarrel>();
+                //    if (o != null) o.startbombtimer = true;
+                //}
 
                 rb.AddExplosionForce(force, transform.position, radius);
             }

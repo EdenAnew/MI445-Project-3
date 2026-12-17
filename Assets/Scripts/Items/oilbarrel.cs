@@ -2,12 +2,13 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class oilbarrel : MonoBehaviour
+public class oilbarrel : MonoBehaviour, IExplodable
 {
     [SerializeField] private float oilbombTime = 0.4f;
     
     [SerializeField] private float radius = 5f;
     [SerializeField] private float force = 700f;
+    [SerializeField] private GameObject explosionPrefab;
     public bool startbombtimer;
 
     void Update()
@@ -21,9 +22,12 @@ public class oilbarrel : MonoBehaviour
     public  IEnumerator StartBombTimer()
     {
         yield return new WaitForSeconds(oilbombTime);
+        Instantiate(explosionPrefab, transform.position, Quaternion.identity);
         Explode();
         
     }
+
+    public void Exploded() {startbombtimer = true;}
 
     void Explode()
     {
@@ -31,8 +35,12 @@ public class oilbarrel : MonoBehaviour
 
         foreach (Collider hit in hits)
         {
+            if (hit.gameObject.TryGetComponent<IExplodable>(out IExplodable explodable)) 
+            {
+                explodable.Exploded();
+            }
+            
             Rigidbody rb = hit.attachedRigidbody;
-       
             if (rb != null)
             {
                 rb.AddExplosionForce(force, transform.position, radius);

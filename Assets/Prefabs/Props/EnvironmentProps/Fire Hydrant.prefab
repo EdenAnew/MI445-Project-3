@@ -160,6 +160,7 @@ MonoBehaviour:
     points: 1000
     description: Fire Hydrant Destroyed
     crime: 1
+    type: 0
 --- !u!114 &8933186940648948512
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -205,6 +206,8 @@ MonoBehaviour:
   onBreak:
     m_PersistentCalls:
       m_Calls: []
+  breakParticles: {fileID: 2211810010193696942, guid: 9b84414159ef6cc4fb48d941b370a921, type: 3}
+  wwiseEventName: KickMetal
 --- !u!4 &8009999398374928148 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cd88ded06c0e9ed4ba411216b08413f8, type: 3}

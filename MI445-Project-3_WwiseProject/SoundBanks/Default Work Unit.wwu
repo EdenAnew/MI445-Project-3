@@ -43,11 +43,24 @@
 					<ObjectInclusionList>
 						<ObjectRef Name="SprayPaintSpray" ID="{C1A37092-08F5-401C-AE74-A9A9DA8C4367}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="SprayPaintShake" ID="{4330F55F-4322-4073-A315-276AB35955E8}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="MonumentDamaged" ID="{86357FD5-45FA-44A1-9F35-FE4E8D175FAF}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="DisturbingThePeace" ID="{5FC39C1C-8D3A-44BD-9773-A2C929AA5701}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="KickMetal" ID="{1F400A6F-932C-4697-891D-99F8782E9EDE}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="SprayPaintEmpty" ID="{ED45F1AF-B95A-4942-8E56-151052BC953C}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="BenchBreak" ID="{7C17FB8E-6406-4B07-9257-763FFDB9AC96}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="TrashCanHit" ID="{0FE052EA-55DC-4B15-A46C-6FCC9383EA21}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="WindowShatter" ID="{84B28695-DE46-4CAA-96C6-5EDA6E189A33}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Explosion" ID="{04110DEA-BFF8-4CF2-8CCF-77DA0D3C5D12}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="MonumentDestroyed" ID="{133C2F4A-E75D-4D96-846B-90E5C8DB9734}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="PlantPot" ID="{1F2123BF-35F2-4E69-B89D-0FEACB0A16EA}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+				<SoundBank Name="Mus" ID="{5C2B54D4-13E0-4B3B-A1FC-10D4D2856F07}">
+					<ObjectInclusionList>
+						<ObjectRef Name="MainMenuMus" ID="{AF2D7CF4-E3B8-4A7B-B330-7F7371BC0608}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="LevelMus" ID="{C90B9969-C851-4D1E-8B60-617DAF1E2C7F}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>

@@ -1,0 +1,65 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Linux",
+  "BasePlatform": "Linux",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "712897226",
+    "Type": "User",
+    "GUID": "{5C2B54D4-13E0-4B3B-A1FC-10D4D2856F07}",
+    "Language": "SFX",
+    "Hash": "{AD533739-8591-7CB4-6C96-3309409AA1B5}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Mus",
+    "ShortName": "Mus",
+    "Path": "Mus.bnk",
+    "Media": [
+     {
+      "Id": "474698869",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV.wav",
+      "CachePath": "AC/{ACBAF8F6-5A4C-725C-6F8C-E4A7A469A365}.wem"
+     },
+     {
+      "Id": "813040542",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV.wav",
+      "CachePath": "5C/{5C519F24-B111-E3B8-5006-5578E3E26FAA}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2220478858",
+      "Name": "LevelMus",
+      "ObjectPath": "\\Events\\Default Work Unit\\Mus\\LevelMus",
+      "GUID": "{C90B9969-C851-4D1E-8B60-617DAF1E2C7F}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "474698869"
+       }
+      ]
+     },
+     {
+      "Id": "2607538768",
+      "Name": "MainMenuMus",
+      "ObjectPath": "\\Events\\Default Work Unit\\Mus\\MainMenuMus",
+      "GUID": "{AF2D7CF4-E3B8-4A7B-B330-7F7371BC0608}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "813040542"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{EEE2691C-1EDC-AB83-E694-B68550778CA8}"
+ }
+}

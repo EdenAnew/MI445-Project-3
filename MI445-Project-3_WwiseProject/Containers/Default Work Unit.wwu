@@ -1482,7 +1482,7 @@
 								<Property Name="GlobalOrPerObject" Type="int16" Value="0"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>4</Value>
+										<Value>10</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -7099,8 +7099,588 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Woodsnap" ID="{73E76D9F-79E7-47EC-8BD3-971FA8808E24}" ShortID="1008548344">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Woodbreaking" ID="{DC58CFAA-FE6C-42A8-BF76-5D3969F6744D}" ShortID="771218112">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Woodbreaking" ID="{48ACBDB7-34EE-4F89-A33F-C300C311B967}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="9.92288"/>
+												<Property Name="TrimEnd" Type="Real64" Value="11.00109"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Woodbreaking.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="106072754"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Woodbreaking" ID="{48ACBDB7-34EE-4F89-A33F-C300C311B967}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Woodbreaking_01" ID="{44709ED6-1B86-4AC6-8BA9-A73D4C856479}" ShortID="331721011">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Woodbreaking" ID="{9F235320-BD6A-4A98-9F36-83F1CF5E7FCC}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="11.71129"/>
+												<Property Name="TrimEnd" Type="Real64" Value="12.98628"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Woodbreaking.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="817943661"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Woodbreaking" ID="{9F235320-BD6A-4A98-9F36-83F1CF5E7FCC}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Woodbreaking_02" ID="{589966AB-AB0B-4231-9980-B9903E79B5BA}" ShortID="541325861">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Woodbreaking" ID="{0DDF3060-F944-4085-ACD7-5C6406EA1814}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="13.63719"/>
+												<Property Name="TrimEnd" Type="Real64" Value="14.57825"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Woodbreaking.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="136627427"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Woodbreaking" ID="{0DDF3060-F944-4085-ACD7-5C6406EA1814}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Woodbreaking_03" ID="{840F28CE-DA59-4754-8A5D-EFFA6B0C6CC1}" ShortID="457946185">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Woodbreaking" ID="{F559C155-86FE-4D63-B9B5-D8BED717EA37}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="15.40593"/>
+												<Property Name="TrimEnd" Type="Real64" Value="16.07408"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Woodbreaking.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="27793180"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Woodbreaking" ID="{F559C155-86FE-4D63-B9B5-D8BED717EA37}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Woodbreaking_04" ID="{BE31D873-74D3-41CC-9B82-43824120B178}" ShortID="704697238">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Woodbreaking" ID="{BCED2F4A-0EA5-4670-BAB3-0A9F08D72CE4}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="19.88687"/>
+												<Property Name="TrimEnd" Type="Real64" Value="20.18203"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Woodbreaking.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="879502642"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Woodbreaking" ID="{BCED2F4A-0EA5-4670-BAB3-0A9F08D72CE4}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Woodbreaking_05" ID="{AF7C0FB5-A3B9-4404-9783-5B041C5B51C4}" ShortID="835853677">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Woodbreaking" ID="{D7E6C387-CA1A-46DA-9A92-C26636B272B6}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="24.38756"/>
+												<Property Name="TrimEnd" Type="Real64" Value="24.87886"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Woodbreaking.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="323689465"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Woodbreaking" ID="{D7E6C387-CA1A-46DA-9A92-C26636B272B6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Woodbreaking_06" ID="{F49BEAEC-3B41-408E-A510-8B12C94F0890}" ShortID="1060453272">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Woodbreaking" ID="{40100B1D-DDC9-4833-AA21-C23D2ADA1A8B}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="23.24775"/>
+												<Property Name="TrimEnd" Type="Real64" Value="23.52286"/>
+												<Property Name="VolumeOffset" Type="Real64">
+													<ValueList>
+														<Value>-10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Woodbreaking.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="893052144"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Woodbreaking" ID="{40100B1D-DDC9-4833-AA21-C23D2ADA1A8B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<Sound Name="MetalClangWav" ID="{D6ABC032-2155-4146-9C12-2A8C4E145D31}" ShortID="500120807">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="MetalClangWav" ID="{8CF22A44-2719-412B-B980-5415666051A6}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.16059"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.66414"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>6</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>MetalClangWav.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="565651949"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="MetalClangWav" ID="{8CF22A44-2719-412B-B980-5415666051A6}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<RandomSequenceContainer Name="CeramicBreaking" ID="{03138718-2043-4D50-87EF-758FD88F5EAC}" ShortID="894901042">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>8</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="677718__augustsandberg__breaking-icicles-4" ID="{055C03D0-5377-4E39-9523-BBECAF202160}" ShortID="795567706">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="677718__augustsandberg__breaking-icicles-4" ID="{DFCF6F88-E371-4CCA-83C2-A3AB5C805D8A}">
+											<PropertyList>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.67876"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>677718__augustsandberg__breaking-icicles-4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="343965442"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="677718__augustsandberg__breaking-icicles-4" ID="{DFCF6F88-E371-4CCA-83C2-A3AB5C805D8A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="677718__augustsandberg__breaking-icicles-4_01" ID="{B4E72456-E433-4C22-9335-7935563579B4}" ShortID="1031146646">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="677718__augustsandberg__breaking-icicles-4" ID="{06F435C4-CC86-4FF4-8170-83866BB096CE}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.31896"/>
+												<Property Name="TrimEnd" Type="Real64" Value="4.54428"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>677718__augustsandberg__breaking-icicles-4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="549160623"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="677718__augustsandberg__breaking-icicles-4" ID="{06F435C4-CC86-4FF4-8170-83866BB096CE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="677718__augustsandberg__breaking-icicles-4_02" ID="{68D6CC5E-C191-47A3-B178-EF4C9BBCA568}" ShortID="114210116">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="677718__augustsandberg__breaking-icicles-4" ID="{E99B1C6E-2977-4DDE-AAD2-F5EED2495E65}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.2499"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="7.83924"/>
+												<Property Name="TrimEnd" Type="Real64" Value="8.69038"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>677718__augustsandberg__breaking-icicles-4.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="11017170"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="677718__augustsandberg__breaking-icicles-4" ID="{E99B1C6E-2977-4DDE-AAD2-F5EED2495E65}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Music" ID="{96E865C6-6C86-4502-B580-AD16859AD7EB}" ShortID="406807975">
+					<ChildrenList>
+						<Sound Name="Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV" ID="{233A89C8-243F-4C0D-86D4-EA79A5F1F805}" ShortID="4016220">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV" ID="{867C6ED2-9FF3-42C6-8D6D-3102310D2645}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="1.48151"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="66.7526"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="474698869"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV" ID="{867C6ED2-9FF3-42C6-8D6D-3102310D2645}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV" ID="{3E5E99CD-F706-4E05-B06E-BF91285E74CD}" ShortID="1043628724">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV" ID="{AB699A78-5A99-41BB-A9B8-DDB2FC7106C3}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="2.9379"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="163.54107"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>-11</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="813040542"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV" ID="{AB699A78-5A99-41BB-A9B8-DDB2FC7106C3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<RandomSequenceContainer Name="MonumentDamage" ID="{830398B5-5B19-41D7-94B3-7EF86FE6CBDA}" ShortID="507443697">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>10</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="677716__augustsandberg__breaking-icicles-2_02" ID="{0B5BF8CD-595E-4D27-9999-483CA2B97E88}" ShortID="866461920">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="677716__augustsandberg__breaking-icicles-2" ID="{9D0A8454-F55D-45B8-AB91-0FD59BA3647F}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.27864"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="8.84332"/>
+										<Property Name="TrimEnd" Type="Real64" Value="10.00713"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>677716__augustsandberg__breaking-icicles-2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="862075153"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="677716__augustsandberg__breaking-icicles-2" ID="{9D0A8454-F55D-45B8-AB91-0FD59BA3647F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="677716__augustsandberg__breaking-icicles-2" ID="{496677F7-C92C-45DB-B5CF-CFBEC5AAC9C8}" ShortID="1059826044">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="677716__augustsandberg__breaking-icicles-2" ID="{DC64BB56-C529-4E99-BFBC-2F79DD8156CA}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="14.10675"/>
+										<Property Name="TrimEnd" Type="Real64" Value="14.68225"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>677716__augustsandberg__breaking-icicles-2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="201347563"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="677716__augustsandberg__breaking-icicles-2" ID="{DC64BB56-C529-4E99-BFBC-2F79DD8156CA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="677716__augustsandberg__breaking-icicles-2_01" ID="{7C95F599-BD74-415C-9192-3E14D4C83533}" ShortID="414325208">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="677716__augustsandberg__breaking-icicles-2" ID="{00C99B58-7CBF-49F7-A54D-1AFFD961F92D}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="14.67435"/>
+										<Property Name="TrimEnd" Type="Real64" Value="16.20961"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>677716__augustsandberg__breaking-icicles-2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="95725156"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="677716__augustsandberg__breaking-icicles-2" ID="{00C99B58-7CBF-49F7-A54D-1AFFD961F92D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<Sound Name="MonumentCrumble" ID="{E646F99B-5B93-4667-B3C7-6DBF189D0BE8}" ShortID="225543979">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-2</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="MonumentCrumble" ID="{DC0EE8C3-D410-4C2A-97F9-B6E4B18F7C47}">
+							<Language>SFX</Language>
+							<AudioFile>MonumentCrumble.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="944167254"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="MonumentCrumble" ID="{DC0EE8C3-D410-4C2A-97F9-B6E4B18F7C47}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

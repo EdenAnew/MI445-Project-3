@@ -192,6 +192,7 @@ public class LevelManager: MonoBehaviour
         if (gameOverScreen != null)
         {
             AkUnitySoundEngine.PostEvent("ambienceStop", gameObject);
+            AkUnitySoundEngine.StopPlayingID(LoadBank.instance.levelMus);
             AkUnitySoundEngine.PostEvent(won ? "victory" : "defeat", gameObject);
             gameOverScreen.Show(won);
         }

@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e31c81b1bdbd2cc4bacaad6ac2fcdca0, type: 3}
   m_Name: LevelData_Bank
   m_EditorClassIdentifier: 
-  levelID: Level1
+  levelID: Level2
   levelName: Bank Bustin'
-  minimumScore: 20000
+  sceneName: Level_Bank
+  minimumScore: 40000
   prerequisiteLevels:
   - {fileID: 11400000, guid: 5d75d7d262aa3654092d8f58e73be1c2, type: 2}
-  levelSplash: {fileID: 0}
-  starScoreThresholds: 204e0000409c000060ea000080380100a0860100
+  levelSplash: {fileID: 21300000, guid: 7d3a23e3c3308fd9bb439a28ab80287d, type: 3}
+  starScoreThresholds: 409c000060ea000080380100a0860100c0d40100

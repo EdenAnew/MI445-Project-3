@@ -86,7 +86,7 @@
 							<PropertyList>
 								<Property Name="CooldownTime" Type="Real32">
 									<ValueList>
-										<Value>0.65</Value>
+										<Value>0.58</Value>
 									</ValueList>
 								</Property>
 								<Property Name="InstanceLimit" Type="int16">
@@ -553,7 +553,7 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="SprayPaintSprayStop" ID="{6C8E60F9-AB03-46E6-AFC0-B7FFC98F7564}">
+						<Event Name="BenchBreak" ID="{7C17FB8E-6406-4B07-9257-763FFDB9AC96}">
 							<PropertyList>
 								<Property Name="LimitScope" Type="int16">
 									<ValueList>
@@ -562,13 +562,46 @@
 								</Property>
 							</PropertyList>
 							<ChildrenList>
-								<Action Name="" ID="{A698D3DD-6A1E-4A20-8747-09ACFA2AD24E}" ShortID="788348493">
-									<PropertyList>
-										<Property Name="ActionType" Type="int16" Value="2"/>
-									</PropertyList>
+								<Action Name="" ID="{AC844AFB-F754-41FD-9725-8FB56347A6C0}" ShortID="637684914">
 									<ReferenceList>
 										<Reference Name="Target">
-											<ObjectRef Name="SprayPainting" ID="{66127D86-25B4-442D-B877-2D02AB9F91AB}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+											<ObjectRef Name="Woodsnap" ID="{73E76D9F-79E7-47EC-8BD3-971FA8808E24}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="KickMetal" ID="{1F400A6F-932C-4697-891D-99F8782E9EDE}">
+							<PropertyList>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{F2F51672-C05D-433E-94FD-388F4031365B}" ShortID="633510466">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="MetalClangWav" ID="{D6ABC032-2155-4146-9C12-2A8C4E145D31}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="PlantPot" ID="{1F2123BF-35F2-4E69-B89D-0FEACB0A16EA}">
+							<PropertyList>
+								<Property Name="LimitScope" Type="int16">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{5820E599-009F-4C5F-9AF8-FF04FF2FB14A}" ShortID="79217966">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="CeramicBreaking" ID="{03138718-2043-4D50-87EF-758FD88F5EAC}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
@@ -576,6 +609,68 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Mus" ID="{77BCA801-4D8E-4616-9DDF-A06B7A6A426A}" ShortID="369422673">
+					<ChildrenList>
+						<Event Name="MainMenuMus" ID="{AF2D7CF4-E3B8-4A7B-B330-7F7371BC0608}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{63565D34-795E-4E67-903A-93F3850A8876}" ShortID="811187925">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV" ID="{3E5E99CD-F706-4E05-B06E-BF91285E74CD}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="LevelMus" ID="{C90B9969-C851-4D1E-8B60-617DAF1E2C7F}">
+							<PropertyList>
+								<Property Name="InstanceLimit" Type="int16">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{ECA638FB-264E-402E-88AC-144B6DED85E1}" ShortID="671850389">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV" ID="{233A89C8-243F-4C0D-86D4-EA79A5F1F805}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Event Name="MonumentDamaged" ID="{86357FD5-45FA-44A1-9F35-FE4E8D175FAF}">
+					<ChildrenList>
+						<Action Name="" ID="{241D3BB2-F3F7-45DF-A964-9415256EDE1D}" ShortID="5724777">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MonumentDamage" ID="{830398B5-5B19-41D7-94B3-7EF86FE6CBDA}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="MonumentDestroyed" ID="{133C2F4A-E75D-4D96-846B-90E5C8DB9734}">
+					<ChildrenList>
+						<Action Name="" ID="{45C04F6C-6FB7-4F89-8D10-BD98BC8558F2}" ShortID="337770781">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MonumentCrumble" ID="{E646F99B-5B93-4667-B3C7-6DBF189D0BE8}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

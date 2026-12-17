@@ -6,7 +6,7 @@ using UnityEngine;
 [RequireComponent(typeof(Crime))]
 [RequireComponent(typeof(BigDamagable))]
 [RequireComponent(typeof(Health))]
-public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable
+public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplodable
 {
     [Header("General")]
     [SerializeField]
@@ -69,6 +69,7 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable
     {
         if (destroyed) return;
 
+        AkUnitySoundEngine.PostEvent("MonumentDestroyed", gameObject);
         Debug.Log("Monument Destroyed");
         destroyed = true;
 
@@ -99,6 +100,11 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable
     public void Dashed()
     {
         damagable.ApplyConditionalDamage(typeof(PlayerMovement));
+    }
+
+    public void Exploded()
+    {
+        damagable.ApplyConditionalDamage(typeof(Bomb));
     }
 
     public void Sprayed()

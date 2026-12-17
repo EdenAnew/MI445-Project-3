@@ -1,0 +1,328 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "968010305",
+    "Type": "User",
+    "GUID": "{B47523C2-38AE-455A-981E-E0E7AA9AC7FF}",
+    "Language": "SFX",
+    "Hash": "{391E044F-13CB-7CC0-A371-B8A01C2B662B}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Props",
+    "ShortName": "Props",
+    "Path": "Props.bnk",
+    "Media": [
+     {
+      "Id": "1398859",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "AdenScream3Crushed.wav",
+      "CachePath": "13/{13FAE03C-DBA5-FA86-E940-4A14AC8B0114}.wem"
+     },
+     {
+      "Id": "56418261",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "AdenScream1Crushed.wav",
+      "CachePath": "6A/{6AAEDFC1-49F6-4AA9-083E-46C444B3B904}.wem"
+     },
+     {
+      "Id": "90297193",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SprayPaintShake.wav",
+      "CachePath": "B3/{B308545E-A662-EC3B-95B3-C787BA8DB2E3}.wem"
+     },
+     {
+      "Id": "201872936",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Explosion.wav",
+      "CachePath": "A8/{A85BDCDB-8EE1-D641-040B-74CDA861E542}.wem"
+     },
+     {
+      "Id": "231434613",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "390334__megashroom__spray-can-rattle-170428_1483.wav",
+      "CachePath": "4B/{4B2EC10B-598A-39AF-72CC-B9F85012D3A5}.wem"
+     },
+     {
+      "Id": "275079238",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "390334__megashroom__spray-can-rattle-170428_1483.wav",
+      "CachePath": "E0/{E02BE428-6F87-13A7-6F7F-B6A223FCDF81}.wem"
+     },
+     {
+      "Id": "314504275",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SprayPainting.wav",
+      "CachePath": "E4/{E47026BF-945F-715A-FCEA-B2C4E7DDF1A7}.wem"
+     },
+     {
+      "Id": "343102511",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GlassShatteringIntenseWav.wav",
+      "CachePath": "6F/{6F342FC8-854B-8274-ECDB-D9B1550148B6}.wem"
+     },
+     {
+      "Id": "365499954",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GlassShatteringIntenseWav.wav",
+      "CachePath": "06/{068423E3-C65F-7C50-1D04-FEAE5484029A}.wem"
+     },
+     {
+      "Id": "417230639",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GlassShatteringIntenseWav.wav",
+      "CachePath": "5A/{5AD392FD-3B91-9B81-08D8-967A257C32CA}.wem"
+     },
+     {
+      "Id": "607952265",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MetalHit4.wav",
+      "CachePath": "C7/{C77AB7A0-3BFB-D665-7A42-C16F2605DA70}.wem"
+     },
+     {
+      "Id": "636576008",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GlassShatteringIntenseWav.wav",
+      "CachePath": "6B/{6BF75E66-F05D-0119-A37F-E10C309B4A87}.wem"
+     },
+     {
+      "Id": "673235451",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GlassShatteringIntenseWav.wav",
+      "CachePath": "CC/{CC928E3A-F114-4654-20DD-2531272ABDA6}.wem"
+     },
+     {
+      "Id": "719005210",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MetalHitCartoonWave.wav",
+      "CachePath": "47/{47D6A12C-71D0-61F2-21FA-5899B0CE1868}.wem"
+     },
+     {
+      "Id": "740922850",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "GlassShatteringIntenseWav.wav",
+      "CachePath": "76/{76E8E749-53D6-2CCB-9503-DCE7BC8F2957}.wem"
+     },
+     {
+      "Id": "858459108",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MetalHit2.wav",
+      "CachePath": "F7/{F7681BD1-4AF6-1D0F-AB9B-09D9CF5A6F7E}.wem"
+     },
+     {
+      "Id": "885960804",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "AdenScream2Crushed.wav",
+      "CachePath": "F0/{F046A2E9-2816-0B30-95BD-9CB334F35B98}.wem"
+     },
+     {
+      "Id": "1016062917",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MetalHit3.wav",
+      "CachePath": "29/{29F0851B-9056-7076-70CD-459C0B6DFFF5}.wem"
+     }
+    ],
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "220749058",
+       "Name": "Compressor (Custom)",
+       "ObjectPath": "\\Containers\\Default Work Unit\\Props\\BoomBoxScream\\[0 - Compressor]\\Compressor (Custom)",
+       "GUID": "{3064B6C3-3D39-44C7-A208-A51620A5007A}",
+       "LibName": "Wwise Compressor",
+       "LibId": "7077891"
+      },
+      {
+       "Id": "503881671",
+       "Name": "Guitar Distortion (Custom)",
+       "ObjectPath": "\\Containers\\Default Work Unit\\Props\\BoomBoxScream\\[1 - Guitar Distortion]\\Guitar Distortion (Custom)",
+       "GUID": "{E2997D67-7E2F-4D17-A063-83ECB3F46139}",
+       "LibName": "Wwise Guitar Distortion",
+       "LibId": "8257539"
+      }
+     ]
+    },
+    "Events": [
+     {
+      "Id": "3340586111",
+      "Name": "DisturbingThePeace",
+      "ObjectPath": "\\Events\\Default Work Unit\\Props\\DisturbingThePeace",
+      "GUID": "{5FC39C1C-8D3A-44BD-9773-A2C929AA5701}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.30717",
+      "DurationMax": "0.5792",
+      "MediaRefs": [
+       {
+        "Id": "1398859"
+       },
+       {
+        "Id": "56418261"
+       },
+       {
+        "Id": "885960804"
+       }
+      ],
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "220749058"
+        },
+        {
+         "Id": "503881671"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "13776098",
+      "Name": "Explosion",
+      "ObjectPath": "\\Events\\Default Work Unit\\Props\\Explosion",
+      "GUID": "{04110DEA-BFF8-4CF2-8CCF-77DA0D3C5D12}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.5",
+      "DurationMax": "1.5",
+      "MediaRefs": [
+       {
+        "Id": "201872936"
+       }
+      ]
+     },
+     {
+      "Id": "842300407",
+      "Name": "SprayPaintEmpty",
+      "ObjectPath": "\\Events\\Default Work Unit\\Props\\SprayPaintEmpty",
+      "GUID": "{ED45F1AF-B95A-4942-8E56-151052BC953C}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.62169",
+      "DurationMax": "1.68857",
+      "MediaRefs": [
+       {
+        "Id": "231434613"
+       },
+       {
+        "Id": "275079238"
+       }
+      ]
+     },
+     {
+      "Id": "4216692558",
+      "Name": "SprayPaintShake",
+      "ObjectPath": "\\Events\\Default Work Unit\\Props\\SprayPaintShake",
+      "GUID": "{4330F55F-4322-4073-A315-276AB35955E8}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.95277",
+      "DurationMax": "1.95277",
+      "MediaRefs": [
+       {
+        "Id": "90297193"
+       }
+      ]
+     },
+     {
+      "Id": "1678962027",
+      "Name": "SprayPaintSpray",
+      "ObjectPath": "\\Events\\Default Work Unit\\Props\\SprayPaintSpray",
+      "GUID": "{C1A37092-08F5-401C-AE74-A9A9DA8C4367}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "314504275"
+       }
+      ]
+     },
+     {
+      "Id": "330403664",
+      "Name": "TrashCanHit",
+      "ObjectPath": "\\Events\\Default Work Unit\\Props\\TrashCanHit",
+      "GUID": "{0FE052EA-55DC-4B15-A46C-6FCC9383EA21}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.85314",
+      "DurationMax": "1.66708",
+      "MediaRefs": [
+       {
+        "Id": "607952265"
+       },
+       {
+        "Id": "719005210"
+       },
+       {
+        "Id": "858459108"
+       },
+       {
+        "Id": "1016062917"
+       }
+      ]
+     },
+     {
+      "Id": "1586833532",
+      "Name": "WindowShatter",
+      "ObjectPath": "\\Events\\Default Work Unit\\Props\\WindowShatter",
+      "GUID": "{84B28695-DE46-4CAA-96C6-5EDA6E189A33}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.95752",
+      "DurationMax": "2.31073",
+      "MediaRefs": [
+       {
+        "Id": "343102511"
+       },
+       {
+        "Id": "365499954"
+       },
+       {
+        "Id": "417230639"
+       },
+       {
+        "Id": "636576008"
+       },
+       {
+        "Id": "673235451"
+       },
+       {
+        "Id": "740922850"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{DD21A853-24A8-E640-3D82-838F0A8A6843}"
+ }
+}

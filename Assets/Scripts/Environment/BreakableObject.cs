@@ -3,12 +3,13 @@ using UnityEngine.Events;
 
 [RequireComponent(typeof(Scorable))]
 [RequireComponent(typeof(Crime))]
-public class BreakableObject : MonoBehaviour, IKickable
+public class BreakableObject : MonoBehaviour, IKickable, IExplodable
 {
     [Header("Break Conditions")]
     [SerializeField] private bool canBeKicked = true;
     [SerializeField] private bool canBeDashed = true;
     [SerializeField] private bool canBeHitWithObjects = true;
+    [SerializeField] private bool canBeExploded = true;
 
     [Header("Throwable")]
     [SerializeField] private LayerMask throwableLayers;
@@ -17,12 +18,14 @@ public class BreakableObject : MonoBehaviour, IKickable
     [Header("Feedback")]
     [SerializeField] private UnityEvent onBreak;
     [Header("Particles")]
-    [SerializeField] private ParticleSystem breakParticles;
+    [SerializeField] private GameObject breakParticles;
 
     // Private stuff
     Crime crimeComponent;
     Scorable scoringComponent;
     private bool isBroken;
+
+    [SerializeField] string wwiseEventName;
 
     void Start()
     {
@@ -69,7 +72,9 @@ public class BreakableObject : MonoBehaviour, IKickable
     {
         scoringComponent.Score();
         crimeComponent.CommitCrime();
-        if (breakParticles != null) breakParticles.Play();
+        if(wwiseEventName != null) AkUnitySoundEngine.PostEvent(wwiseEventName, gameObject);
+        if (breakParticles != null) Instantiate(breakParticles, transform.position, Quaternion.identity);
+      
         
 
         //added Invoke so we can call sound/other functions if needed
@@ -81,6 +86,12 @@ public class BreakableObject : MonoBehaviour, IKickable
     public void Kicked()
     {
         if (isBroken || !canBeKicked) return;
+        Break();
+    }
+
+    public void Exploded()
+    {
+        if (isBroken || !canBeExploded) return;
         Break();
     }
 }
