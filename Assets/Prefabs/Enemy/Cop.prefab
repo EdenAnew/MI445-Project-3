@@ -166,7 +166,7 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: 0
   m_Radius: 1
-  m_Speed: 5.5
+  m_Speed: 5
   m_Acceleration: 8
   avoidancePriority: 50
   m_AngularSpeed: 120
@@ -256,7 +256,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scoreInfo:
-    points: 1000
+    points: 1500
     description: Hit an Officer
     crime: 1
 --- !u!114 &1374729266335237686
@@ -274,7 +274,11 @@ MonoBehaviour:
   _crimeInfo:
     main: 0
     type: 6
-  popupParticlePool: []
+  popupParticlePool:
+  - {fileID: 1622046429279381624, guid: fa9cf3ba5b7ade8409bf18f9550298c1, type: 3}
+  - {fileID: 2511414253773355390, guid: 7c802f68a0fb762419c772297df3adce, type: 3}
+  - {fileID: 6199174249386104647, guid: f6f6dc77d84596f41b50e538e341e408, type: 3}
+  - {fileID: 6399137539137851795, guid: 55f7ff4bc756f5b4f8f732e03cc79089, type: 3}
   popupOffset: {x: 0, y: 1, z: 0}
 --- !u!4 &6435444813506438364 stripped
 Transform:
