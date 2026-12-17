@@ -167,7 +167,7 @@ public class LevelSaveData
     public string levelID;
 
     // The best time the player has gotten in this level, in seconds
-    public float bestTimeInSeconds = 0;
+    public float bestTimeInSeconds = int.MaxValue;
 
     // The best score the player has gotten in this level
     public int bestScore = 0;
@@ -189,7 +189,7 @@ public class LevelSaveData
         if (results.Score > bestScore)
             bestScore = results.Score;
 
-        if (bestTimeInSeconds <= 0f || results.TimeInSeconds < bestTimeInSeconds)
+        if (results.TimeInSeconds < bestTimeInSeconds)
             bestTimeInSeconds = results.TimeInSeconds;
 
         if(level.MinimumScore <= bestScore)
