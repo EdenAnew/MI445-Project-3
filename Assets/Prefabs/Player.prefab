@@ -226,6 +226,7 @@ GameObject:
   - component: {fileID: 6226651274135113990}
   - component: {fileID: 1177488175506933315}
   - component: {fileID: 3254578652652403464}
+  - component: {fileID: 5014672942242143387}
   m_Layer: 6
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -339,6 +340,19 @@ MonoBehaviour:
   bOverrideScalingFactor: 0
   scalingFactor: -1
   listenerId: 0
+--- !u!114 &5014672942242143387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7235078044153075667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f3ee3a5c8b54d041a6b85952ab726bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speed: 1000
 --- !u!1 &7277694511423696242
 GameObject:
   m_ObjectHideFlags: 0
@@ -488,6 +502,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   env: 0
+  LPFVal: 0
   groundSensorGO: {fileID: 8097296764137789741}
 --- !u!114 &3442991218045108137
 MonoBehaviour:
@@ -545,6 +560,9 @@ MonoBehaviour:
     m_Bits: 1537
   offset: 3
   lookSpeed: 15
+  OnPickup:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &-9069930160120853263
 MonoBehaviour:
   m_ObjectHideFlags: 0
