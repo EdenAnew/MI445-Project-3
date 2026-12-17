@@ -40,15 +40,20 @@ public class Bomb : MonoBehaviour
 
         foreach (Collider hit in hits)
         {
+            if (hit.gameObject.TryGetComponent<IExplodable>(out IExplodable explodable)) 
+            {
+                explodable.Exploded();
+            }
+
             Rigidbody rb = hit.attachedRigidbody;
             if (rb != null)
             {
 
-                if (rb.gameObject.tag == "oilbarrel")
-                {
-                    oilbarrel o = hit.GetComponent<oilbarrel>();
-                    if (o != null) o.startbombtimer = true;
-                }
+                //if (rb.gameObject.tag == "oilbarrel")
+                //{
+                //    oilbarrel o = hit.GetComponent<oilbarrel>();
+                //    if (o != null) o.startbombtimer = true;
+                //}
 
                 rb.AddExplosionForce(force, transform.position, radius);
             }

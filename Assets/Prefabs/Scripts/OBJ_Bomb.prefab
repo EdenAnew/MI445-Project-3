@@ -11,8 +11,9 @@ GameObject:
   - component: {fileID: 6930120273108727929}
   - component: {fileID: 5877173582210389317}
   - component: {fileID: 504903795917739258}
+  - component: {fileID: 5792416537319037418}
   m_Layer: 0
-  m_Name: OBJ_Explosion
+  m_Name: OBJ_Bomb
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -81,3 +82,19 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &5792416537319037418
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 167570613002546372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 221cd0f814c7013428bd07d48dead6fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bombTime: 3
+  radius: 5
+  force: 700
+  explosionPrefab: {fileID: 0}
