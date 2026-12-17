@@ -17,5 +17,5 @@ MonoBehaviour:
   sceneName: Tutorial
   minimumScore: 0
   prerequisiteLevels: []
-  levelSplash: {fileID: 0}
+  levelSplash: {fileID: 21300000, guid: b469a9e4a70fbfc48b39969f8d36e197, type: 3}
   starScoreThresholds: 10270000204e000030750000409c000050c30000
