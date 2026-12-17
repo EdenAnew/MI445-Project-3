@@ -23,9 +23,9 @@ TagManager:
   - Triggers
   - Ground
   - glass
-  - 
-  - 
-  - 
+  - PlayerBlocker
+  - Enemy
+  - WreckingBall
   - 
   - 
   - 
