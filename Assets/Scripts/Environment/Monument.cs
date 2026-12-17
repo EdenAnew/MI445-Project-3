@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 [RequireComponent(typeof(Scorable))]
 [RequireComponent(typeof(Crime))]
@@ -37,6 +38,9 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplod
     bool destroyed = false;
     bool desecrated = false;
     [SerializeField] private GameObject particlesObject;
+
+
+    public UnityEvent OnMonumentDestroyed;
 
     private void Awake()
     {
@@ -81,26 +85,16 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplod
         destructionScoring.Score();
 
         GameObject particlesGameobjectInstance = null;
-        Instantiate(particlesObject, transform.position - new Vector3(0, 7, 0), Quaternion.identity);
+        //Instantiate(particlesObject, transform.position - new Vector3(0, 7, 0), Quaternion.identity);
         if (particles != null)
         {
             particlesGameobjectInstance = Instantiate(particles, transform.position, Quaternion.identity);
-            ParticleSystem particlesParticleSystem = particlesGameobjectInstance.GetComponent<ParticleSystem>();
-            
-            if (particlesParticleSystem != null)
-            {
-                particlesParticleSystem.Play();
-            }
-            else
-            {
-                Debug.LogWarning("YOU IDIOT!!!!!!!!!!!!!!!!!!! YOU ATTACHED A GAME OBJECT WITHOUT A PARTICLE SYSTEM TO MONUMENT!!!!!!");
-            }
 
             // This really is an arbitrary number. Just making sure it gets deleted.
             Destroy(particlesGameobjectInstance, 10f);
         }
 
-
+        OnMonumentDestroyed?.Invoke();
         Destroy(gameObject);
     }
 
