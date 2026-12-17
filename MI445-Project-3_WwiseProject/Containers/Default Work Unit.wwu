@@ -7551,6 +7551,136 @@
 						</Sound>
 					</ChildrenList>
 				</Folder>
+				<RandomSequenceContainer Name="MonumentDamage" ID="{830398B5-5B19-41D7-94B3-7EF86FE6CBDA}" ShortID="507443697">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>10</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="677716__augustsandberg__breaking-icicles-2_02" ID="{0B5BF8CD-595E-4D27-9999-483CA2B97E88}" ShortID="866461920">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="677716__augustsandberg__breaking-icicles-2" ID="{9D0A8454-F55D-45B8-AB91-0FD59BA3647F}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.27864"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="8.84332"/>
+										<Property Name="TrimEnd" Type="Real64" Value="10.00713"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>677716__augustsandberg__breaking-icicles-2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="862075153"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="677716__augustsandberg__breaking-icicles-2" ID="{9D0A8454-F55D-45B8-AB91-0FD59BA3647F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="677716__augustsandberg__breaking-icicles-2" ID="{496677F7-C92C-45DB-B5CF-CFBEC5AAC9C8}" ShortID="1059826044">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="677716__augustsandberg__breaking-icicles-2" ID="{DC64BB56-C529-4E99-BFBC-2F79DD8156CA}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="14.10675"/>
+										<Property Name="TrimEnd" Type="Real64" Value="14.68225"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>677716__augustsandberg__breaking-icicles-2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="201347563"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="677716__augustsandberg__breaking-icicles-2" ID="{DC64BB56-C529-4E99-BFBC-2F79DD8156CA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="677716__augustsandberg__breaking-icicles-2_01" ID="{7C95F599-BD74-415C-9192-3E14D4C83533}" ShortID="414325208">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="677716__augustsandberg__breaking-icicles-2" ID="{00C99B58-7CBF-49F7-A54D-1AFFD961F92D}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="14.67435"/>
+										<Property Name="TrimEnd" Type="Real64" Value="16.20961"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>677716__augustsandberg__breaking-icicles-2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="95725156"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="677716__augustsandberg__breaking-icicles-2" ID="{00C99B58-7CBF-49F7-A54D-1AFFD961F92D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<Sound Name="MonumentCrumble" ID="{E646F99B-5B93-4667-B3C7-6DBF189D0BE8}" ShortID="225543979">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-2</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="MonumentCrumble" ID="{DC0EE8C3-D410-4C2A-97F9-B6E4B18F7C47}">
+							<Language>SFX</Language>
+							<AudioFile>MonumentCrumble.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="944167254"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="MonumentCrumble" ID="{DC0EE8C3-D410-4C2A-97F9-B6E4B18F7C47}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

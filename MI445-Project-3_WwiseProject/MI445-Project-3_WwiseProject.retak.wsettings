@@ -8,11 +8,13 @@
 				<Property Name="Event Action List\{04110DEA-BFF8-4CF2-8CCF-77DA0D3C5D12}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{0F963FCD-7F7F-4ECB-895F-45872A5A2242}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{0FE052EA-55DC-4B15-A46C-6FCC9383EA21}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{133C2F4A-E75D-4D96-846B-90E5C8DB9734}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{13BF4E8D-38B1-464F-BE5A-33BA1A632DED}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{179A00A7-1438-4CF6-A49C-60475BA731C9}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{182CF4F5-4E17-4A4A-9E71-076E7A0A1A9C}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{1948583E-5ADF-433C-9754-D94ECECE9DA3}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{1D8F01BB-1F6E-4AB7-865B-F26110128F0B}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{1F2123BF-35F2-4E69-B89D-0FEACB0A16EA}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{1F400A6F-932C-4697-891D-99F8782E9EDE}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{2460AC70-CE8E-4DFE-8F3F-E2730B679CB4}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{38D333E0-851E-4DD7-B022-987990E84CD4}\x64_Expand States" Type="string" Value=""/>
@@ -29,6 +31,7 @@
 				<Property Name="Event Action List\{7DC93A6F-EC7C-4942-BEAD-33CD2639DB34}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{83D93BAA-3A90-4882-A3A9-5FADCB20B3E8}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{84B28695-DE46-4CAA-96C6-5EDA6E189A33}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{86357FD5-45FA-44A1-9F35-FE4E8D175FAF}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{880A9933-04D5-4A71-8A7F-0240238BCD4E}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{AAA20E93-A773-47A7-86F1-8E9CA6D39A7E}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{AC33F391-17F3-47FF-BB2C-49A80B4E4073}\x64_Expand States" Type="string" Value=""/>

@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{B47523C2-38AE-455A-981E-E0E7AA9AC7FF}",
     "Language": "SFX",
-    "Hash": "{7C643101-279F-E8C8-040F-DAD8576EF1F5}",
+    "Hash": "{F0232621-70E5-8E57-A92E-3F63A41FAF4A}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Props",
     "ShortName": "Props",
     "Path": "Props.bnk",
@@ -56,6 +56,14 @@
       "CachePath": "B3/{B308545E-A662-EC3B-95B3-C787BA8DB2E3}.wem"
      },
      {
+      "Id": "95725156",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "677716__augustsandberg__breaking-icicles-2.wav",
+      "CachePath": "19/{19C55D61-8DB3-149C-41EB-65C52539AAEA}.wem"
+     },
+     {
       "Id": "106072754",
       "Language": "SFX",
       "Streaming": "false",
@@ -70,6 +78,14 @@
       "Location": "Memory",
       "ShortName": "Woodbreaking.wav",
       "CachePath": "BD/{BD329C5E-8CCB-96CC-5AD9-920510E65329}.wem"
+     },
+     {
+      "Id": "201347563",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "677716__augustsandberg__breaking-icicles-2.wav",
+      "CachePath": "7A/{7AB6FC5A-41C6-87D6-48D6-6D67A78B9949}.wem"
      },
      {
       "Id": "201872936",
@@ -216,6 +232,14 @@
       "CachePath": "F7/{F7681BD1-4AF6-1D0F-AB9B-09D9CF5A6F7E}.wem"
      },
      {
+      "Id": "862075153",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "677716__augustsandberg__breaking-icicles-2.wav",
+      "CachePath": "7F/{7FAFA356-19FD-4535-F5F4-AAFE89C758BD}.wem"
+     },
+     {
       "Id": "879502642",
       "Language": "SFX",
       "Streaming": "false",
@@ -238,6 +262,14 @@
       "Location": "Memory",
       "ShortName": "Woodbreaking.wav",
       "CachePath": "95/{95F8391D-DCEC-DB76-AEA1-B905C2C08DB8}.wem"
+     },
+     {
+      "Id": "944167254",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MonumentCrumble.wav",
+      "CachePath": "C2/{C254D322-3125-C56A-AEC8-6E04CBF3675F}.wem"
      },
      {
       "Id": "1016062917",
@@ -360,6 +392,40 @@
       ]
      },
      {
+      "Id": "696004351",
+      "Name": "MonumentDamaged",
+      "ObjectPath": "\\Events\\Default Work Unit\\MonumentDamaged",
+      "GUID": "{86357FD5-45FA-44A1-9F35-FE4E8D175FAF}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.5755",
+      "DurationMax": "1.53526",
+      "MediaRefs": [
+       {
+        "Id": "95725156"
+       },
+       {
+        "Id": "201347563"
+       },
+       {
+        "Id": "862075153"
+       }
+      ]
+     },
+     {
+      "Id": "876135499",
+      "Name": "MonumentDestroyed",
+      "ObjectPath": "\\Events\\Default Work Unit\\MonumentDestroyed",
+      "GUID": "{133C2F4A-E75D-4D96-846B-90E5C8DB9734}",
+      "DurationType": "OneShot",
+      "DurationMin": "6.6915627",
+      "DurationMax": "6.6915627",
+      "MediaRefs": [
+       {
+        "Id": "944167254"
+       }
+      ]
+     },
+     {
       "Id": "2903478941",
       "Name": "PlantPot",
       "ObjectPath": "\\Events\\Default Work Unit\\Props\\PlantPot",
@@ -477,6 +543,6 @@
     ]
    }
   ],
-  "FileHash": "{6F47A99D-36F8-DFD8-D18B-4EC7D6A9338A}"
+  "FileHash": "{550D8719-787F-2454-04FE-CB013623B4DE}"
  }
 }

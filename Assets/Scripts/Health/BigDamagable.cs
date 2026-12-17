@@ -82,6 +82,7 @@ public class BigDamagable : MonoBehaviour
     {
         if (damage != null)
         {
+            AkUnitySoundEngine.PostEvent("MonumentDamaged", gameObject);
             if (damage.fatal)
             {
                 health.Damage(damage.damageAmount);

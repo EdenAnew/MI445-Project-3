@@ -649,6 +649,28 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Event Name="MonumentDamaged" ID="{86357FD5-45FA-44A1-9F35-FE4E8D175FAF}">
+					<ChildrenList>
+						<Action Name="" ID="{241D3BB2-F3F7-45DF-A964-9415256EDE1D}" ShortID="5724777">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MonumentDamage" ID="{830398B5-5B19-41D7-94B3-7EF86FE6CBDA}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="MonumentDestroyed" ID="{133C2F4A-E75D-4D96-846B-90E5C8DB9734}">
+					<ChildrenList>
+						<Action Name="" ID="{45C04F6C-6FB7-4F89-8D10-BD98BC8558F2}" ShortID="337770781">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MonumentCrumble" ID="{E646F99B-5B93-4667-B3C7-6DBF189D0BE8}" WorkUnitID="{46CFBF8B-60E1-4453-93B2-279B64F3DA3C}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
