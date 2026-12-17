@@ -88,7 +88,7 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplod
         //Instantiate(particlesObject, transform.position - new Vector3(0, 7, 0), Quaternion.identity);
         if (particles != null)
         {
-            particlesGameobjectInstance = Instantiate(particles, transform.position, Quaternion.identity);
+            particlesGameobjectInstance = Instantiate(particles, transform.position - new Vector3(0, 7, 0), Quaternion.identity);
 
             // This really is an arbitrary number. Just making sure it gets deleted.
             Destroy(particlesGameobjectInstance, 10f);
