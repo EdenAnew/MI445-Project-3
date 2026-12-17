@@ -168916,6 +168916,10 @@ PrefabInstance:
       propertyPath: currentDashCharges
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 5069951242918026343, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
+      propertyPath: lookSensitivity
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7277694511423696242, guid: 37b30786c6247ed4e9e30bcc75ebaf7b, type: 3}
       propertyPath: m_Name
       value: Player
