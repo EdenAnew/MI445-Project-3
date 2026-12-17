@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 [RequireComponent(typeof(PlayerInteractor))]
 public class PlayerThrow : MonoBehaviour
@@ -18,6 +19,9 @@ public class PlayerThrow : MonoBehaviour
     [SerializeField]
     [Tooltip("How fast will our throwable object follow our camera (adds a little drag)")]
     float lookSpeed;
+
+    [Tooltip("Whenever an item is picked up, this event is broadcasted.")]
+    public UnityEvent OnPickup;
 
     // Eases rotation towards the cameras rotation
     Quaternion smoothedRot;
@@ -127,6 +131,8 @@ public class PlayerThrow : MonoBehaviour
 
         smoothedRot = camPos.transform.rotation;
         smoothedDist = Vector3.Distance(camPos.transform.position, attachedThrow.transform.position);
+
+        OnPickup?.Invoke();
     }
 
     /// <summary>

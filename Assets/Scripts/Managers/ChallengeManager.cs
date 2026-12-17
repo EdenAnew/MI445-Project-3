@@ -51,6 +51,7 @@ public class ChallengeManager : MonoBehaviour
     /// <param name="challenge">The challenge to fail</param>
     public void FailChallenge(Challenge challenge)
     {
+        Debug.Log("I failed!");
         challengeProgression[challenge].failed = true;
     }
 

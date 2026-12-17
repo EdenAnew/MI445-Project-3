@@ -116,30 +116,30 @@ public class SaveManager : MonoBehaviour
         SaveGame();
     }
 
-        /// <summary>
-        /// Saves a level's challenge results
-        /// </summary>
-        /// <param name="completedLevel">The level that was just completed</param>
-        /// <param name="challengeCompletion">The challenge results of the level that was just completed</param>
-        public void SaveChallengeResults(LevelBaseData completedLevel, Dictionary<Challenge, bool> challengeCompletion)
-        {
-            LevelSaveData requestedSave = GetLevelSaveData(completedLevel);
-            requestedSave.ApplyNewCompletedChallenges(challengeCompletion);
-            SaveGame();
-        }
+    /// <summary>
+    /// Saves a level's challenge results
+    /// </summary>
+    /// <param name="completedLevel">The level that was just completed</param>
+    /// <param name="challengeCompletion">The challenge results of the level that was just completed</param>
+    public void SaveChallengeResults(LevelBaseData completedLevel, Dictionary<Challenge, bool> challengeCompletion)
+    {
+        LevelSaveData requestedSave = GetLevelSaveData(completedLevel);
+        requestedSave.ApplyNewCompletedChallenges(challengeCompletion);
+        SaveGame();
+    }
 
 
-        /// <summary>
-        /// Returns whether or not a challenge was completed
-        /// </summary>
-        /// <param name="level">The level the challenge belongs to</param>
-        /// <param name="challenge">The challenge that we want to see the completion status of</param>
-        /// <returns></returns>
-        public bool WasChallengeCompleted(LevelBaseData level, Challenge challenge)
-        {
-            LevelSaveData requestedSave = GetLevelSaveData(level);
-            return requestedSave.completedChallenges.Contains(challenge.ChallengeID);
-        }
+    /// <summary>
+    /// Returns whether or not a challenge was completed
+    /// </summary>
+    /// <param name="level">The level the challenge belongs to</param>
+    /// <param name="challenge">The challenge that we want to see the completion status of</param>
+    /// <returns></returns>
+    public bool WasChallengeCompleted(LevelBaseData level, Challenge challenge)
+    {
+        LevelSaveData requestedSave = GetLevelSaveData(level);
+        return requestedSave.completedChallenges.Contains(challenge.ChallengeID);
+    }
 }
 
 /// <summary>
