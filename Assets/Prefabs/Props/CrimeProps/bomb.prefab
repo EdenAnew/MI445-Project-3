@@ -219,7 +219,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scoreInfo:
     points: 500
-    description: Bomb
+    description: Holding Illegal Bomb
     crime: 1
     type: 0
   timeUntilScore: 1
@@ -235,7 +235,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58c5d3561f945784a9de9e339ac51ad9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  localDescriptionText: Bomb
+  localDescriptionText: Holding Illegal Bomb
   thrown: 0
   rb: {fileID: 0}
   throwMultiplier: 15

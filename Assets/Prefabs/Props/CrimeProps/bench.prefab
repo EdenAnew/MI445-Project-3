@@ -282,7 +282,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scoreInfo:
     points: 2000
-    description: BenchDestruction
+    description: Destroyed Bench
     crime: 0
     type: 0
 --- !u!114 &2235499120994315849

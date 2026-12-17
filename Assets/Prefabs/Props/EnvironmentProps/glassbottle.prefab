@@ -189,8 +189,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   scoreInfo:
     points: 1000
-    description: Littering
+    description: Bottle Littering
     crime: 1
+    type: 0
 --- !u!82 &-2638767079755897119
 AudioSource:
   m_ObjectHideFlags: 0
