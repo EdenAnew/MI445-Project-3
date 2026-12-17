@@ -77,8 +77,28 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplod
         Debug.Log("Monument Destroyed");
         destroyed = true;
 
-        // Double score for now. Could easily edit to have two scorables.
         destructionScoring.Score();
+
+        GameObject particlesGameobjectInstance = null;
+        if (particles != null)
+        {
+            particlesGameobjectInstance = Instantiate(particles, transform.position, Quaternion.identity);
+            ParticleSystem particlesParticleSystem = particlesGameobjectInstance.GetComponent<ParticleSystem>();
+            if (particlesParticleSystem != null)
+            {
+                particlesParticleSystem.Play();
+            }
+            else
+            {
+                Debug.LogWarning("YOU IDIOT!!!!!!!!!!!!!!!!!!! YOU ATTACHED A GAME OBJECT WITHOUT A PARTICLE SYSTEM TO MONUMENT!!!!!!");
+            }
+
+            // This really is an arbitrary number. Just making sure it gets deleted.
+            Destroy(particlesGameobjectInstance, 10f);
+        }
+
+
+        Destroy(gameObject);
     }
 
     /// <summary>
@@ -93,28 +113,6 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplod
 
         desecrationScoring.Score();
         crime.CommitCrime();
-
-        GameObject particlesGameobjectInstance = null;
-        if (particles != null)
-        {
-            particlesGameobjectInstance = Instantiate(particles, transform.position, Quaternion.identity);
-            ParticleSystem particlesParticleSystem = particlesGameobjectInstance.GetComponent<ParticleSystem>();
-            if (particlesParticleSystem != null)
-            {
-                particlesParticleSystem.Play();
-            }    
-            else
-            {
-                Debug.LogWarning("YOU IDIOT!!!!!!!!!!!!!!!!!!! YOU ATTACHED A GAME OBJECT WITHOUT A PARTICLE SYSTEM TO MONUMENT!!!!!!");
-            }
-
-            // This really is an arbitrary number. Just making sure it gets deleted.
-            Destroy(particlesGameobjectInstance, 10f);
-        }
-
-
-        Destroy(gameObject);
-
     }
 
     public void Kicked()
