@@ -18,4 +18,4 @@ MonoBehaviour:
   minimumScore: 0
   prerequisiteLevels: []
   levelSplash: {fileID: 0}
-  starScoreThresholds: 204e0000409c000060ea000080380100a0860100
+  starScoreThresholds: 10270000204e000030750000409c000050c30000
