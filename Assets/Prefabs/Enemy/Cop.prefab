@@ -219,7 +219,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   continueTrackingTime: 0.5
   wanderRange: 10
-  knockoutTime: 0
+  knockoutTime: 0.5
 --- !u!136 &7099036475943289577
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -259,6 +259,7 @@ MonoBehaviour:
     points: 1000
     description: Hit an Officer
     crime: 1
+    type: 0
 --- !u!114 &1374729266335237686
 MonoBehaviour:
   m_ObjectHideFlags: 0

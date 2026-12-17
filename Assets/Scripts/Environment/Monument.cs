@@ -81,7 +81,7 @@ public class Monument : MonoBehaviour, IKickable, IDashable, ISprayable, IExplod
         destructionScoring.Score();
 
         GameObject particlesGameobjectInstance = null;
-        Instantiate(particlesObject, transform.position, Quaternion.identity);
+        Instantiate(particlesObject, transform.position - new Vector3(0, 7, 0), Quaternion.identity);
         if (particles != null)
         {
             particlesGameobjectInstance = Instantiate(particles, transform.position, Quaternion.identity);

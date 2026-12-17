@@ -233,6 +233,7 @@ MonoBehaviour:
   canBeKicked: 1
   canBeDashed: 1
   canBeHitWithObjects: 1
+  canBeExploded: 1
   throwableLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -284,8 +285,8 @@ MonoBehaviour:
   scoreInfo:
     points: 2000
     description: Destroyed Bench
-    crime: 0
-    type: 0
+    crime: 1
+    type: 2
 --- !u!114 &2235499120994315849
 MonoBehaviour:
   m_ObjectHideFlags: 0
