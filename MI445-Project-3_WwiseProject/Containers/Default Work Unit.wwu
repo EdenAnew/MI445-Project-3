@@ -1482,7 +1482,7 @@
 								<Property Name="GlobalOrPerObject" Type="int16" Value="0"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>4</Value>
+										<Value>10</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -7099,6 +7099,80 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Music" ID="{96E865C6-6C86-4502-B580-AD16859AD7EB}" ShortID="406807975">
+					<ChildrenList>
+						<Sound Name="Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV" ID="{233A89C8-243F-4C0D-86D4-EA79A5F1F805}" ShortID="4016220">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV" ID="{867C6ED2-9FF3-42C6-8D6D-3102310D2645}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="1.48151"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="66.7526"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="474698869"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV" ID="{867C6ED2-9FF3-42C6-8D6D-3102310D2645}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV" ID="{3E5E99CD-F706-4E05-B06E-BF91285E74CD}" ShortID="1043628724">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{6E2A756B-44DD-4D0B-8EEF-6A5620B591A3}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{33E5CD1B-EB7B-485E-80FC-DFF28FD93F64}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV" ID="{AB699A78-5A99-41BB-A9B8-DDB2FC7106C3}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="2.9379"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="163.54107"/>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>-11</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="813040542"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV" ID="{AB699A78-5A99-41BB-A9B8-DDB2FC7106C3}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

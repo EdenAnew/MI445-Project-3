@@ -1,0 +1,8 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2220478858	LevelMus			\Default Work Unit\Mus\LevelMus	
+	2607538768	MainMenuMus			\Default Work Unit\Mus\MainMenuMus	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	474698869	Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV	.cache\AC\{ACBAF8F6-5A4C-725C-6F8C-E4A7A469A365}.wem		\Containers\Default Work Unit\Music\Fast Swing Jazz Drums _ Royalty Free Music For Videos Links IncludedWAV		11775256
+	813040542	Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV	.cache\5C\{5C519F24-B111-E3B8-5006-5578E3E26FAA}.wem		\Containers\Default Work Unit\Music\Sunny Rollings - no copyright fast Jazz, royalty free BebopWAV		28848740
+

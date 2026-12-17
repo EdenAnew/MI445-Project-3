@@ -52,6 +52,14 @@
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>
 				</SoundBank>
+				<SoundBank Name="Mus" ID="{5C2B54D4-13E0-4B3B-A1FC-10D4D2856F07}">
+					<ObjectInclusionList>
+						<ObjectRef Name="MainMenuMus" ID="{AF2D7CF4-E3B8-4A7B-B330-7F7371BC0608}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="LevelMus" ID="{C90B9969-C851-4D1E-8B60-617DAF1E2C7F}" WorkUnitID="{84A7AC94-8206-41DF-B49D-E1537BD024BF}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
 			</ChildrenList>
 		</WorkUnit>
 	</SoundBanks>
