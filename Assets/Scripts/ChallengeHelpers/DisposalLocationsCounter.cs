@@ -10,7 +10,10 @@ public class DisposalLocationsCounter : MonoBehaviour
     void Progress(Vector3 location)
     {
         if (!disposedLocations.Contains(location))
+        {
+            disposedLocations.Add(location);
             ChallengeManager.instance?.ProgressChallenge(challenge);
+        }
     }
 
     private void OnEnable()
