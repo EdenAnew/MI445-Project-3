@@ -162,13 +162,16 @@ public class LevelManager: MonoBehaviour
         Debug.Log("You just won.");
         EndLevel(true);
 
-        // Probably temp code. I'm tired.
         int totalScore = 0;
         if (ScoreManager.instance != null)
             totalScore = ScoreManager.instance.TotalScore;
 
         LevelResults results = new LevelResults(totalScore, (gameTimeMinutes * 60) - gameTimeSeconds);
         SaveManager.instance?.SaveLevelResults(levelInfo, results);
+
+        if (ChallengeManager.instance != null)
+            SaveManager.instance?.SaveChallengeResults(levelInfo, ChallengeManager.instance.GetChallengeCompletionStatuses());
+
         levelInfo?.SubmitHighscore(totalScore);
 
         Time.timeScale = 0;

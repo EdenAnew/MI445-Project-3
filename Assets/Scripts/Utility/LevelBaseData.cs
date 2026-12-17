@@ -31,6 +31,9 @@ public class LevelBaseData : ScriptableObject
     [Tooltip("Minimum score required to earn each star, from 1 star through 5 stars.")]
     [SerializeField] int[] starScoreThresholds = new int[5];
 
+    [Tooltip("The challenges associated with this level.")]
+    [SerializeField] Challenge[] challenges;
+
 
     /// <summary>
     /// The ID of the level. This is probably what you want for most code communication.
@@ -60,6 +63,12 @@ public class LevelBaseData : ScriptableObject
     /// Minimum score required to earn each star, from 1 star through 5 stars.
     /// </summary>
     public int[] StarScoreThresholds { get { return starScoreThresholds; } }
+
+    /// <summary>
+    /// The challenges associated with this level
+    /// </summary>
+    public Challenge[] Challenges { get { return challenges; } }
+
 
     string HighscoreKey { get { return HighscoreKeyPrefix + levelID; } }
 

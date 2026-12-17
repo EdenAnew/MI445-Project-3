@@ -20,6 +20,7 @@ public class SaveManager : MonoBehaviour
         else if (instance != this)
         {
             Destroy(gameObject);
+            return;
         }
 
         DontDestroyOnLoad(gameObject);
@@ -111,9 +112,34 @@ public class SaveManager : MonoBehaviour
     public void SaveLevelResults(LevelBaseData completedLevel, LevelResults results)
     {
         LevelSaveData requestedSave = GetLevelSaveData(completedLevel);
-        requestedSave.ApplyNewData(completedLevel, results);
+        requestedSave.ApplyNewLevelData(completedLevel, results);
         SaveGame();
     }
+
+        /// <summary>
+        /// Saves a level's challenge results
+        /// </summary>
+        /// <param name="completedLevel">The level that was just completed</param>
+        /// <param name="challengeCompletion">The challenge results of the level that was just completed</param>
+        public void SaveChallengeResults(LevelBaseData completedLevel, Dictionary<Challenge, bool> challengeCompletion)
+        {
+            LevelSaveData requestedSave = GetLevelSaveData(completedLevel);
+            requestedSave.ApplyNewCompletedChallenges(challengeCompletion);
+            SaveGame();
+        }
+
+
+        /// <summary>
+        /// Returns whether or not a challenge was completed
+        /// </summary>
+        /// <param name="level">The level the challenge belongs to</param>
+        /// <param name="challenge">The challenge that we want to see the completion status of</param>
+        /// <returns></returns>
+        public bool WasChallengeCompleted(LevelBaseData level, Challenge challenge)
+        {
+            LevelSaveData requestedSave = GetLevelSaveData(level);
+            return requestedSave.completedChallenges.Contains(challenge.ChallengeID);
+        }
 }
 
 /// <summary>
@@ -149,12 +175,16 @@ public class LevelSaveData
     // Whether or not this level has been completed before
     public bool completed = false;
 
+    // What challenges have been completed for this level
+    public List<string> completedChallenges;
+
     /// <summary>
     /// Compares session level completed results to all-time best results.
     /// Saves whichever is best.
     /// </summary>
+    /// <param name="level">The level base data.</param>
     /// <param name="results">This sessions level completion results.</param>
-    public void ApplyNewData(LevelBaseData level, LevelResults results)
+    public void ApplyNewLevelData(LevelBaseData level, LevelResults results)
     {
         if (results.Score > bestScore)
             bestScore = results.Score;
@@ -162,7 +192,23 @@ public class LevelSaveData
         if (bestTimeInSeconds <= 0f || results.TimeInSeconds < bestTimeInSeconds)
             bestTimeInSeconds = results.TimeInSeconds;
 
-        if(level.MinimumScore > bestScore)
+        if(level.MinimumScore <= bestScore)
             completed = true;
+    }
+
+    /// <summary>
+    /// Applies any challenges not in this completed challenge list to it.
+    /// </summary>
+    /// <param name="challengeCompletion">The challenge completion dictionary</param>
+    public void ApplyNewCompletedChallenges(Dictionary<Challenge, bool> challengeCompletion)
+    {
+        foreach (KeyValuePair<Challenge, bool> entry in challengeCompletion)
+        {
+            // If challenge was completed, and challenge has not been completed in the past
+            if (entry.Value == true && !completedChallenges.Contains(entry.Key.ChallengeID))
+            {
+                completedChallenges.Add(entry.Key.ChallengeID);
+            }
+        }
     }
 }
