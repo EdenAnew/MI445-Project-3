@@ -15391,7 +15391,7 @@ GameObject:
   - component: {fileID: 213385739}
   - component: {fileID: 213385738}
   - component: {fileID: 213385741}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: FrontDoorTrigger
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15493,10 +15493,24 @@ MonoBehaviour:
   m_GameObject: {fileID: 213385736}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 206a95391e700156cb3b267d83a13257, type: 3}
+  m_Script: {fileID: 11500000, guid: c45d419852286404795060f8ef87d15d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  doorChallenge: {fileID: 11400000, guid: 59022d3ba50b9b34d8f8133ca7296a1a, type: 2}
+  OnEnter:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1658145479}
+        m_TargetAssemblyTypeName: ChallengeManager, Assembly-CSharp
+        m_MethodName: FailChallenge
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 59022d3ba50b9b34d8f8133ca7296a1a, type: 2}
+          m_ObjectArgumentAssemblyTypeName: Challenge, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1001 &214958472
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -30559,6 +30573,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2698649632997987071, guid: da5d6439b00e4404d9b04d67ce70bfdb, type: 3}
   m_PrefabInstance: {fileID: 397068301}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &399010558 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8666420004951318621, guid: da69c9535a40e4144886b8006b146043, type: 3}
+  m_PrefabInstance: {fileID: 676890361}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &402181271
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -39293,6 +39312,10 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 924622788}
+    - target: {fileID: 8991426093544558471, guid: 24a12e28ed98e1691b69cf2dcc703e6e, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -50962,7 +50985,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8666420004951318621, guid: da69c9535a40e4144886b8006b146043, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1125915830}
   m_SourcePrefab: {fileID: 100100000, guid: da69c9535a40e4144886b8006b146043, type: 3}
 --- !u!1001 &678137008
 PrefabInstance:
@@ -54363,7 +54389,6 @@ Transform:
   - {fileID: 1733806212}
   - {fileID: 213385737}
   - {fileID: 1197326802}
-  - {fileID: 1514642469}
   m_Father: {fileID: 105507470}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &724667790 stripped
@@ -93261,6 +93286,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 906611436}
     m_Modifications:
+    - target: {fileID: 3181921424566067177, guid: 956d3206a229372158fe80a79d396fd4, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4101434238902508437, guid: 956d3206a229372158fe80a79d396fd4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.869999
@@ -95834,6 +95863,33 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3772777057385950722, guid: da69c9535a40e4144886b8006b146043, type: 3}
   m_PrefabInstance: {fileID: 676890361}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1125915830
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 399010558}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d9ddf9acc421d54ea69c15aa2593cab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OnSprayedObject:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1658145479}
+        m_TargetAssemblyTypeName: ChallengeManager, Assembly-CSharp
+        m_MethodName: ProgressChallenge
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 7aab82f13722be34b9ac5c1015cd7021, type: 2}
+          m_ObjectArgumentAssemblyTypeName: Challenge, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!4 &1128697295 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8004395853072395006, guid: 8558ee95291b9aa458fcc9ca0907e640, type: 3}
@@ -99904,8 +99960,8 @@ GameObject:
   - component: {fileID: 1197326806}
   - component: {fileID: 1197326805}
   - component: {fileID: 1197326804}
-  - component: {fileID: 1197326803}
-  m_Layer: 0
+  - component: {fileID: 1197326807}
+  m_Layer: 8
   m_Name: BankRoofTrigger
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -99927,19 +99983,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 724233820}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1197326803
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1197326801}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1b4709f79964e7a5fb8712ed643cad56, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  roofChallenge: {fileID: 11400000, guid: 1bd6325cdd2d91646a99ef8cf47aa644, type: 2}
 --- !u!65 &1197326804
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -100011,6 +100054,33 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1197326801}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1197326807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1197326801}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c45d419852286404795060f8ef87d15d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OnEnter:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1658145479}
+        m_TargetAssemblyTypeName: ChallengeManager, Assembly-CSharp
+        m_MethodName: ProgressChallenge
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 1bd6325cdd2d91646a99ef8cf47aa644, type: 2}
+          m_ObjectArgumentAssemblyTypeName: Challenge, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!4 &1202585364 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4457775180826443906, guid: 98cf4f8635ac5ea42ab960bdd79402c3, type: 3}
@@ -131335,125 +131405,6 @@ Mesh:
     offset: 0
     size: 0
     path: 
---- !u!1 &1514642468
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1514642469}
-  - component: {fileID: 1514642472}
-  - component: {fileID: 1514642471}
-  - component: {fileID: 1514642470}
-  - component: {fileID: 1514642473}
-  m_Layer: 0
-  m_Name: BillboardSpraycanTrigger
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1514642469
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1514642468}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 17.12, y: 17.15, z: 0.6}
-  m_LocalScale: {x: 4.092363, y: 9.178386, z: 20.553545}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 724233820}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &1514642470
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1514642468}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &1514642471
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1514642468}
-  m_Enabled: 0
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 5109cfc5f04e03b4f86d03026d1e7c0e, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1514642472
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1514642468}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!114 &1514642473
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1514642468}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 30473f29de664b74bafbeda863506b3e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  spraycanChallenge: {fileID: 11400000, guid: 7aab82f13722be34b9ac5c1015cd7021, type: 2}
 --- !u!43 &1515842272
 Mesh:
   m_ObjectHideFlags: 0
@@ -133401,6 +133352,10 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 914220462}
+    - target: {fileID: 7220577558718177374, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 7628803983877233821, guid: 256baa65100cf422386dde29c4fcd895, type: 3}
       propertyPath: m_Name
       value: building_shopA_open (1)
@@ -149932,6 +149887,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4452429308465236684, guid: df1e0e81cce46c147b05c07bba808ef4, type: 3}
   m_PrefabInstance: {fileID: 1656505935}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1658145479 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8054228148774480970, guid: 12efc4d40ea8d47489532a59f1e01ef3, type: 3}
+  m_PrefabInstance: {fileID: 1204919945}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01b9ea793cbb1ed49858528be66821ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1658208589
 PrefabInstance:
   m_ObjectHideFlags: 0

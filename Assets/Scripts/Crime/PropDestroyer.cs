@@ -24,6 +24,11 @@ public class PropDestroyer : MonoBehaviour
         get { return descriptionText; }
     }
 
+    private void Start()
+    {
+        valuableCounter = 0;
+    }
+
     private void OnTriggerStay(Collider other)
     {
         if (other.gameObject.TryGetComponent<Throwable>(out Throwable throwable) && !throwable.IsHeld())
