@@ -18,11 +18,11 @@ public class DisposalLocationsCounter : MonoBehaviour
 
     private void OnEnable()
     {
-        //PropDestroyer.OnDestroyProp += Progress;
+        PropDestroyer.OnDestroyProp += Progress;
     }
 
     private void OnDisable()
     {
-        //PropDestroyer.OnDestroyProp -= Progress;
+        PropDestroyer.OnDestroyProp -= Progress;
     }
 }
