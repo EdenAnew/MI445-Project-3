@@ -55916,7 +55916,7 @@ PrefabInstance:
     - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
       propertyPath: mainCrimeHUD
       value: 
-      objectReference: {fileID: 1033899033}
+      objectReference: {fileID: 1033899034}
     - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
       propertyPath: victoryPanel
       value: 
@@ -85300,6 +85300,11 @@ PrefabInstance:
 --- !u!1 &1033899033 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7835596774135126327, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
+  m_PrefabInstance: {fileID: 1033899032}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1033899034 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7398949183080812738, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
   m_PrefabInstance: {fileID: 1033899032}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1034091786

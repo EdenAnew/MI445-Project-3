@@ -46329,7 +46329,7 @@ PrefabInstance:
     - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
       propertyPath: mainCrimeHUD
       value: 
-      objectReference: {fileID: 263958399}
+      objectReference: {fileID: 1561731961}
     - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
       propertyPath: victoryPanel
       value: 
@@ -102741,6 +102741,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &1561731961 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7398949183080812738, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
+  m_PrefabInstance: {fileID: 1561731957}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &1567031691
 Mesh:
   m_ObjectHideFlags: 0
