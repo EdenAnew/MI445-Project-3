@@ -2,10 +2,13 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
-using UnityEngine.InputSystem.HID;
+using UnityEngine.InputSystem;
 
 public class PlayerInteractor : MonoBehaviour
 {
+    private InputMap inputMap;
+    private InputAction grabInput;
+
     [Tooltip("The transform of the player camera")]
     public Transform camPos;
 
@@ -17,9 +20,25 @@ public class PlayerInteractor : MonoBehaviour
 
     public static event System.Action onViewInteractable;
 
+    private void Awake()
+    {
+        inputMap = new InputMap();
+        grabInput = inputMap.Player.Grab;
+    }
+
+    private void OnEnable()
+    {
+        grabInput.Enable();
+    }
+
+    private void OnDisable()
+    {
+        grabInput.Disable();
+    }
+
     void Update()
     {
-        interactPressed = LevelManager.GameActive && Input.GetKeyDown(KeyCode.E);
+        interactPressed = LevelManager.GameActive && grabInput.WasPressedThisFrame();
 
         Vector3 rayLocation = camPos.transform.position;
         Debug.DrawLine(camPos.transform.position, camPos.transform.position + camPos.transform.TransformDirection(Vector3.forward) * interactDistance, Color.red);
