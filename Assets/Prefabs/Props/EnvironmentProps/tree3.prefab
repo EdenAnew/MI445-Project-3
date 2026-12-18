@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 1747353631184912127}
   - component: {fileID: 8730924361503534324}
   - component: {fileID: 2969714787916985885}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: tree3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -104,6 +104,7 @@ MonoBehaviour:
   canBeKicked: 1
   canBeDashed: 1
   canBeHitWithObjects: 1
+  canBeExploded: 1
   throwableLayers:
     serializedVersion: 2
     m_Bits: 0

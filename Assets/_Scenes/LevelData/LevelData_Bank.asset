@@ -16,7 +16,8 @@ MonoBehaviour:
   levelName: Bank Bustin'
   sceneName: Level_Bank
   minimumScore: 40000
-  prerequisiteLevels: []
+  prerequisiteLevels:
+  - {fileID: 11400000, guid: 5d75d7d262aa3654092d8f58e73be1c2, type: 2}
   levelSplash: {fileID: 21300000, guid: 7d3a23e3c3308fd9bb439a28ab80287d, type: 3}
   starScoreThresholds: 409c000060ea000080380100a0860100c0d40100
   challenges:
