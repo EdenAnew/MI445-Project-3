@@ -16,6 +16,10 @@ public class LevelBaseData : ScriptableObject
     [Tooltip("The name of this level (eg. \"Monument Madness\" or \"Nuketown\"")]
     [SerializeField] string levelName;
 
+    [Tooltip("Description of this level shown in the level overview.")]
+    [TextArea(3, 10)]
+    [SerializeField] string levelDescription;
+
     [Tooltip("Name of the scene to load for this level. The scene must be in Build Settings.")]
     [SerializeField] string sceneName;
 
@@ -43,6 +47,10 @@ public class LevelBaseData : ScriptableObject
     /// The name of the level. This is some string that the user may see (eg. "Repossession")
     /// </summary>
     public string LevelName { get { return levelName; } }
+    /// <summary>
+    /// Description of the level shown in the level overview.
+    /// </summary>
+    public string LevelDescription { get { return levelDescription; } }
     /// <summary>
     /// Name of the scene to load for this level.
     /// </summary>

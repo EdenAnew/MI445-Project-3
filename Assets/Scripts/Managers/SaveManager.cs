@@ -87,7 +87,7 @@ public class SaveManager : MonoBehaviour
     }
 
     /// <summary>
-    /// The saved best time for a level, in seconds. Zero when that level has no save yet.
+    /// The saved best time for a level, in seconds. Zero when that level has never been won.
     /// </summary>
     public float GetBestTimeInSeconds(LevelBaseData requestedLevel)
     {
@@ -97,10 +97,25 @@ public class SaveManager : MonoBehaviour
         foreach (LevelSaveData level in gameSave.levelData)
         {
             if (level.levelID == requestedLevel.LevelID)
-                return level.bestTimeInSeconds;
+                return level.HasBestTime ? level.bestTimeInSeconds : 0f;
         }
 
         return 0f;
+    }
+
+    /// <summary>
+    /// Formats a best time as minutes:seconds.hundredths, or "--:--" when there is no time yet.
+    /// </summary>
+    public static string FormatTime(float seconds)
+    {
+        if (seconds <= 0f)
+            return "--:--";
+
+        int totalHundredths = Mathf.FloorToInt(seconds * 100f);
+        int minutes = totalHundredths / 6000;
+        int secs = totalHundredths / 100 % 60;
+        int hundredths = totalHundredths % 100;
+        return $"{minutes:00}:{secs:00}.{hundredths:00}";
     }
 
     /// <summary>
@@ -168,6 +183,11 @@ public class LevelSaveData
 
     // The best time the player has gotten in this level, in seconds
     public float bestTimeInSeconds = int.MaxValue;
+
+    /// <summary>
+    /// False until the level has been won at least once; bestTimeInSeconds is a placeholder until then.
+    /// </summary>
+    public bool HasBestTime => bestTimeInSeconds > 0f && bestTimeInSeconds < int.MaxValue;
 
     // The best score the player has gotten in this level
     public int bestScore = 0;

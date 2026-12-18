@@ -52,6 +52,29 @@ public static class GameSettings
         // TODO: hook up to Wwise, e.g. AkUnitySoundEngine.SetRTPCValue(channel + "Volume", value);
     }
 
+    // ---------- Gameplay ----------
+
+    const string SensitivityKey = "set_sensitivity";
+
+    /// <summary>Raw slider value, 0-1. 0 = 0.1x, 0.5 = 1x (default), 1 = 2x.</summary>
+    public static float CameraSensitivity
+    {
+        get { return PlayerPrefs.GetFloat(SensitivityKey, 0.5f); }
+        set { PlayerPrefs.SetFloat(SensitivityKey, Mathf.Clamp01(value)); }
+    }
+
+    /// <summary>Multiplier applied to look input, 0.1x-2x. Piecewise so the slider's midpoint stays 1x.</summary>
+    public static float SensitivityMultiplier
+    {
+        get
+        {
+            float v = CameraSensitivity;
+            return v <= 0.5f
+                ? Mathf.Lerp(0.1f, 1f, v * 2f)
+                : Mathf.Lerp(1f, 2f, (v - 0.5f) * 2f);
+        }
+    }
+
     // ---------- Display ----------
 
     public static bool Fullscreen

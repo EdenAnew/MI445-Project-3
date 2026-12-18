@@ -102,8 +102,9 @@ public class PlayerView : MonoBehaviour
 
     private void UpdateLookAngle()
     {
-        pitch = lookInputVector.y * lookSensitivity * Time.deltaTime;
-        yaw = lookInputVector.x * lookSensitivity * Time.deltaTime;
+        float sensitivity = lookSensitivity * GameSettings.SensitivityMultiplier;
+        pitch = lookInputVector.y * sensitivity * Time.deltaTime;
+        yaw = lookInputVector.x * sensitivity * Time.deltaTime;
 
         pitch = invertY ? pitch : -pitch; // invert pitch if applicable
 

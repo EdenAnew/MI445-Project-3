@@ -96,12 +96,24 @@ public class GameOverScreen : MonoBehaviour
         new CrimeCategory(CrimeType.Other, "Other")
     };
 
+    [Header("Challenges")]
+    [Tooltip("Row spawned for each challenge.")]
+    [SerializeField] ChallengeRowUI challengeRowPrefab;
+    [Tooltip("Parent the challenge rows spawn under, e.g. an object with a Vertical Layout Group.")]
+    [SerializeField] Transform challengeRowParent;
+
     [Header("Buttons")]
     [SerializeField] Button replayButton;
     [SerializeField] Button continueButton;
     [Tooltip("CanvasGroup on the parent of both buttons. Clickable as soon as it starts fading in.")]
     [SerializeField] CanvasGroup buttonsGroup;
     [SerializeField] string continueSceneName = "MainMenu";
+
+    [Header("HUD")]
+    [Tooltip("Root of the gameplay HUD. Fades out when this screen opens. A CanvasGroup is added if it has none.")]
+    [SerializeField] GameObject hudRoot;
+    [Tooltip("How long the HUD takes to fade out.")]
+    [SerializeField] float hudFadeDuration = 0.4f;
 
     [Header("Timing (unscaled seconds)")]
     [Tooltip("Gap between steps: swoosh, title, wanted, timer, stars, buttons, crime rows, bounty.")]
@@ -128,6 +140,7 @@ public class GameOverScreen : MonoBehaviour
     int shownStars;
     int[] starThresholds;
     readonly List<CrimeRow> crimeRows = new List<CrimeRow>();
+    readonly List<GameObject> challengeRows = new List<GameObject>();
 
     void Awake()
     {
@@ -154,19 +167,56 @@ public class GameOverScreen : MonoBehaviour
     public void Show(bool won)
     {
         ResetElements();
+        SpawnChallengeRows(won);
         transform.SetAsLastSibling();
         gameObject.SetActive(true);
 
         if (sequence != null)
             StopCoroutine(sequence);
         sequence = StartCoroutine(PlaySequence(won));
+        StartCoroutine(FadeOutHud());
     }
 
     public void Hide()
     {
         StopAllCoroutines();
         sequence = null;
+        CanvasGroup hud = GetHudGroup();
+        if (hud != null)
+        {
+            hud.alpha = 1f;
+            hud.interactable = true;
+            hud.blocksRaycasts = true;
+        }
         gameObject.SetActive(false);
+    }
+
+    CanvasGroup GetHudGroup()
+    {
+        if (hudRoot == null)
+            return null;
+        CanvasGroup group = hudRoot.GetComponent<CanvasGroup>();
+        return group != null ? group : hudRoot.AddComponent<CanvasGroup>();
+    }
+
+    /// <summary>
+    /// Fades the gameplay HUD out on unscaled time, since the game is frozen.
+    /// </summary>
+    IEnumerator FadeOutHud()
+    {
+        CanvasGroup hud = GetHudGroup();
+        if (hud == null)
+            yield break;
+
+        hud.interactable = false;
+        hud.blocksRaycasts = false;
+        float start = hud.alpha;
+        for (float time = 0f; time < hudFadeDuration; time += Time.unscaledDeltaTime)
+        {
+            hud.alpha = Mathf.Lerp(start, 0f, time / hudFadeDuration);
+            yield return null;
+        }
+        hud.alpha = 0f;
     }
 
     IEnumerator PlaySequence(bool won)
@@ -196,6 +246,12 @@ public class GameOverScreen : MonoBehaviour
             int points = ScoreManager.instance != null ? ScoreManager.instance.GetCategoryScore(row.type) : 0;
             StartCoroutine(Pop(row.root));
             yield return Tick(rowTickDuration, points, value => WriteRow(row, value));
+            yield return Wait(rowGap);
+        }
+
+        foreach (GameObject challengeRow in challengeRows)
+        {
+            yield return Pop(challengeRow);
             yield return Wait(rowGap);
         }
 
@@ -289,6 +345,28 @@ public class GameOverScreen : MonoBehaviour
 
             crimeRows.Add(row);
             WriteRow(row, 0);
+        }
+    }
+
+    void SpawnChallengeRows(bool won)
+    {
+        LevelBaseData data = LevelManager.instance.levelInfo;
+        Dictionary<Challenge, bool> results = ChallengeManager.instance.GetChallengeCompletionStatuses();
+
+        foreach (Challenge challenge in data.Challenges)
+        {
+            ChallengeRowUI row = Instantiate(challengeRowPrefab, challengeRowParent);
+            row.transform.localScale = Vector3.zero;
+            challengeRows.Add(row.gameObject);
+
+            if (won && results[challenge])
+            {
+                row.Set(challenge, true);
+            }
+            else
+            {
+                row.Set(challenge, false);
+            }
         }
     }
 

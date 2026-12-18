@@ -14,8 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: Tutorial
   levelName: Tutorial
+  levelDescription: Get your criminal bearings again and use your newfound freedom
+    to cause some chaos! Run through and learn what kind of shenanigans you can get
+    up to.
   sceneName: Tutorial
   minimumScore: 0
   prerequisiteLevels: []
   levelSplash: {fileID: 21300000, guid: b469a9e4a70fbfc48b39969f8d36e197, type: 3}
   starScoreThresholds: 10270000204e000030750000409c000050c30000
+  challenges: []

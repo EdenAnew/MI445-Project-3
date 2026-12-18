@@ -14,6 +14,9 @@ public class LevelManager: MonoBehaviour
     [Tooltip("References to playerBlockers (usually used to block certain exits) that will be disabled when the main crime is complete.")]
     public GameObject[] playerBlockers;
 
+    [Tooltip("HUD object that is turned on when the main crime is committed.")]
+    [SerializeField] GameObject mainCrimeHUD;
+
 
     [Tooltip("Starts the game timer")]
     public bool startGame;
@@ -217,6 +220,8 @@ public class LevelManager: MonoBehaviour
         {
             mainCrimeCommitted = true;
             foreach(GameObject blocker in playerBlockers) blocker.SetActive(false);
+            if (mainCrimeHUD != null)
+                mainCrimeHUD.SetActive(true);
             Debug.Log("GameManager: The main crime was committed!");
         }
         else

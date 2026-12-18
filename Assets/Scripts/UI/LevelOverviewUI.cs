@@ -8,6 +8,25 @@ using UnityEngine.UI;
 /// </summary>
 public class LevelOverviewUI : MonoBehaviour
 {
+    /// <summary>
+    /// A panel that is shown only while its trigger element is hovered or selected.
+    /// </summary>
+    [System.Serializable]
+    public class HoverPanel
+    {
+        [Tooltip("Element that shows the panel while hovered. It needs a Graphic with Raycast Target on to receive the pointer.")]
+        public GameObject trigger;
+
+        [Tooltip("Panel shown while the trigger is hovered or selected.")]
+        public GameObject panel;
+
+        [System.NonSerialized] public HoverRelay relay;
+        [System.NonSerialized] public System.Action<bool> handler;
+    }
+
+    [Tooltip("Panels shown while their trigger elements are hovered or selected.")]
+    [SerializeField] HoverPanel[] hoverPanels;
+
     [Tooltip("Level currently shown. Replaced when a level pin is selected.")]
     [SerializeField] LevelBaseData levelData;
 
@@ -17,14 +36,26 @@ public class LevelOverviewUI : MonoBehaviour
     [Tooltip("Displays the level name.")]
     [SerializeField] TMP_Text levelNameText;
 
+    [Tooltip("Displays the level description.")]
+    [SerializeField] TMP_Text levelDescriptionText;
+
     [Tooltip("Displays the saved highscore.")]
     [SerializeField] TMP_Text highscoreText;
+
+    [Tooltip("Displays the saved best time.")]
+    [SerializeField] TMP_Text bestTimeText;
 
     [Tooltip("Displays each star's minimum score, from 1 star through 5 stars.")]
     [SerializeField] TMP_Text[] starScoreLabels = new TMP_Text[5];
 
     [Tooltip("Earned-star row for the selected level.")]
     [SerializeField] StarManager starManager;
+
+    [Tooltip("Row spawned for each challenge.")]
+    [SerializeField] ChallengeRowUI challengeRowPrefab;
+
+    [Tooltip("Parent the challenge rows spawn under, e.g. an object with a Vertical Layout Group.")]
+    [SerializeField] Transform challengeRowParent;
 
     [Tooltip("Closes this overview.")]
     [SerializeField] Button backButton;
@@ -49,6 +80,8 @@ public class LevelOverviewUI : MonoBehaviour
             playButton.onClick.AddListener(Play);
         }
 
+        BindHoverPanels();
+
         if (levelData != null)
             Apply(levelData);
     }
@@ -60,6 +93,53 @@ public class LevelOverviewUI : MonoBehaviour
 
         if (playButton != null)
             playButton.onClick.RemoveListener(Play);
+
+        UnbindHoverPanels();
+    }
+
+    void BindHoverPanels()
+    {
+        if (hoverPanels == null)
+            return;
+
+        foreach (HoverPanel entry in hoverPanels)
+        {
+            if (entry == null)
+                continue;
+
+            if (entry.panel != null)
+                entry.panel.SetActive(false);
+
+            if (entry.trigger == null || entry.panel == null)
+                continue;
+
+            if (!entry.trigger.TryGetComponent(out entry.relay))
+                entry.relay = entry.trigger.AddComponent<HoverRelay>();
+
+            GameObject panel = entry.panel;
+            entry.handler = visible => panel.SetActive(visible);
+            entry.relay.HoverChanged += entry.handler;
+        }
+    }
+
+    void UnbindHoverPanels()
+    {
+        if (hoverPanels == null)
+            return;
+
+        foreach (HoverPanel entry in hoverPanels)
+        {
+            if (entry == null)
+                continue;
+
+            if (entry.relay != null && entry.handler != null)
+                entry.relay.HoverChanged -= entry.handler;
+
+            entry.handler = null;
+
+            if (entry.panel != null)
+                entry.panel.SetActive(false);
+        }
     }
 
     /// <summary>
@@ -103,8 +183,17 @@ public class LevelOverviewUI : MonoBehaviour
         if (levelNameText != null)
             levelNameText.text = data.LevelName;
 
+        if (levelDescriptionText != null)
+            levelDescriptionText.text = data.LevelDescription;
+
         if (highscoreText != null)
-            highscoreText.text = data.Highscore.ToString("$0,000,000", CultureInfo.InvariantCulture);
+            highscoreText.text = data.Highscore.ToString("$#,##0", CultureInfo.InvariantCulture);
+
+        if (bestTimeText != null)
+        {
+            float bestTime = SaveManager.instance != null ? SaveManager.instance.GetBestTimeInSeconds(data) : 0f;
+            bestTimeText.text = SaveManager.FormatTime(bestTime);
+        }
 
         int[] thresholds = data.StarScoreThresholds;
         if (starScoreLabels != null)
@@ -121,5 +210,28 @@ public class LevelOverviewUI : MonoBehaviour
 
         if (starManager != null)
             starManager.Bind(data);
+
+        ShowChallenges(data);
+    }
+
+    void ShowChallenges(LevelBaseData data)
+    {
+        // Clear rows from the previously shown level.
+        foreach (Transform child in challengeRowParent)
+            Destroy(child.gameObject);
+
+        foreach (Challenge challenge in data.Challenges)
+        {
+            ChallengeRowUI row = Instantiate(challengeRowPrefab, challengeRowParent);
+
+            if (SaveManager.instance.WasChallengeCompleted(data, challenge))
+            {
+                row.Set(challenge, true);
+            }
+            else
+            {
+                row.Set(challenge, false);
+            }
+        }
     }
 }
