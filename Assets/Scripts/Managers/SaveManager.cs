@@ -1,3 +1,5 @@
+using System;
+using System.Text;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -37,7 +39,7 @@ public class SaveManager : MonoBehaviour
     void LoadGame()
     {
         if(File.Exists(savePath))
-            gameSave = JsonUtility.FromJson<GameSave>(File.ReadAllText(savePath)); 
+            gameSave = JsonUtility.FromJson<GameSave>( Encoding.UTF8.GetString(Convert.FromBase64String(File.ReadAllText(savePath))) ); 
         else
             gameSave = new GameSave();
 
@@ -49,7 +51,7 @@ public class SaveManager : MonoBehaviour
     /// </summary>
     void SaveGame()
     {
-        File.WriteAllText(savePath, JsonUtility.ToJson(gameSave, true));
+        File.WriteAllText(savePath, Convert.ToBase64String(Encoding.UTF8.GetBytes(JsonUtility.ToJson(gameSave))) );
 
         Debug.Log("Game Data Saved!");
     }
