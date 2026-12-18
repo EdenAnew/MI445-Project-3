@@ -14,6 +14,14 @@ public class GamepadCursor : MonoBehaviour
 
     readonly List<RaycastResult> hits = new List<RaycastResult>();
 
+    void Start()
+    {
+        // Turn off Unity's selection navigation (stick/d-pad move, South submit, East cancel)
+        // so the controller can only interact with UI through this cursor.
+        if (EventSystem.current != null)
+            EventSystem.current.sendNavigationEvents = false;
+    }
+
     void Update()
     {
         Gamepad pad = Gamepad.current;

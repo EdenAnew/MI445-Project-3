@@ -4,7 +4,6 @@ using System.Collections.Generic;
 using System.Globalization;
 using TMPro;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Utilities;
 using UnityEngine.SceneManagement;
@@ -217,11 +216,6 @@ public class GameOverScreen : MonoBehaviour
             rankText.text = rankTitles[Mathf.Clamp(CountStars(total), 0, rankTitles.Length - 1)];
         yield return Pop(rankText != null ? rankText.gameObject : null);
         sequence = null;
-
-        // Wait a frame so a skip press isn't also read as a click on the selected button.
-        yield return null;
-        if (EventSystem.current != null && replayButton != null)
-            EventSystem.current.SetSelectedGameObject(replayButton.gameObject);
     }
 
     void ResetElements()
