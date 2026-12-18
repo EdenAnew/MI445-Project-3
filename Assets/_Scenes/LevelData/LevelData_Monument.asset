@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: Level2
   levelName: Monument Madness
+  levelDescription: Your goal is to destory the monument, while simultaneously stacking
+    up crimes and causing havoc!
   sceneName: Level_Monument
   minimumScore: 30000
   prerequisiteLevels:

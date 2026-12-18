@@ -70,7 +70,7 @@ public class LevelHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
             highscoreText.text = "Highscore: " + levelData.Highscore.ToString("N0");
 
         if (bestTimeText != null)
-            bestTimeText.text = "Best Time: " + FormatTime(GetBestTime());
+            bestTimeText.text = "Best Time: " + SaveManager.FormatTime(GetBestTime());
     }
 
     float GetBestTime()
@@ -79,12 +79,5 @@ public class LevelHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
             return 0f;
 
         return SaveManager.instance.GetBestTimeInSeconds(levelData);
-    }
-
-    static string FormatTime(float seconds)
-    {
-        int minutes = Mathf.FloorToInt(seconds / 60f);
-        int secs = Mathf.FloorToInt(seconds % 60f);
-        return $"{minutes:00}:{secs:00}";
     }
 }

@@ -18,6 +18,10 @@ public class SettingsUI : MonoBehaviour
     [Tooltip("Ambience volume slider. Range is forced to 0-100.")]
     [SerializeField] private Slider ambienceSlider;
 
+    [Header("Gameplay")]
+    [Tooltip("Camera sensitivity slider. Range is forced to 0-1 (0.1x-2x).")]
+    [SerializeField] private Slider sensitivitySlider;
+
     [Header("Display")]
     [Tooltip("ToggleTick button for fullscreen.")]
     [SerializeField] private ToggleTick fullscreenToggle;
@@ -34,6 +38,13 @@ public class SettingsUI : MonoBehaviour
         BindSlider(musicSlider, GameSettings.VolumeChannel.Music);
         BindSlider(sfxSlider, GameSettings.VolumeChannel.SFX);
         BindSlider(ambienceSlider, GameSettings.VolumeChannel.Ambience);
+
+        if (sensitivitySlider != null)
+        {
+            sensitivitySlider.minValue = 0f;
+            sensitivitySlider.maxValue = 1f;
+            sensitivitySlider.onValueChanged.AddListener(v => GameSettings.CameraSensitivity = v);
+        }
 
         if (fullscreenToggle != null)
             fullscreenToggle.onValueChanged.AddListener(on => GameSettings.Fullscreen = on);
@@ -73,6 +84,9 @@ public class SettingsUI : MonoBehaviour
         RefreshSlider(musicSlider, GameSettings.VolumeChannel.Music);
         RefreshSlider(sfxSlider, GameSettings.VolumeChannel.SFX);
         RefreshSlider(ambienceSlider, GameSettings.VolumeChannel.Ambience);
+
+        if (sensitivitySlider != null)
+            sensitivitySlider.SetValueWithoutNotify(GameSettings.CameraSensitivity);
 
         if (fullscreenToggle != null)
             fullscreenToggle.SetIsOn(GameSettings.Fullscreen, false);

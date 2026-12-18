@@ -14,6 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: Level3
   levelName: Bank Bustin'
+  levelDescription: You must empty out the bank's vault, taking 3 of their valuables
+    and either destroying them or putting them somewhere they will never be found!
+    Look around the area for multiple methods of such destruction and disposal.
   sceneName: Level_Bank
   minimumScore: 40000
   prerequisiteLevels:

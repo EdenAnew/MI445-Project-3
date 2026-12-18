@@ -15385,6 +15385,11 @@ MonoBehaviour:
   m_SelectedFaces: 
   m_SelectedEdges: []
   m_SelectedVertices: 
+--- !u!1 &180001733 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7398949183080812738, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
+  m_PrefabInstance: {fileID: 1561731957}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &181630957
 GameObject:
   m_ObjectHideFlags: 0
@@ -76148,6 +76153,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1561731959}
     - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
+      propertyPath: mainCrimeHUD
+      value: 
+      objectReference: {fileID: 180001733}
+    - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
       propertyPath: victoryPanel
       value: 
       objectReference: {fileID: 762420116}
@@ -116301,6 +116310,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2d85500578515c24f93b6774ac5ed3ea, type: 3}
+--- !u!224 &1368923075 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 7562672159401505063, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+  m_PrefabInstance: {fileID: 1547523494}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1374142429
 GameObject:
   m_ObjectHideFlags: 0
@@ -129043,6 +129057,18 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8215730946102837415, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+      propertyPath: hudRoot
+      value: 
+      objectReference: {fileID: 1561731962}
+    - target: {fileID: 8215730946102837415, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+      propertyPath: challengeRowParent
+      value: 
+      objectReference: {fileID: 1368923075}
+    - target: {fileID: 8215730946102837415, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+      propertyPath: challengeRowPrefab
+      value: 
+      objectReference: {fileID: 3128616846351838335, guid: ff383fa176221c64294e6485551f425c, type: 3}
     - target: {fileID: 8328119061935650263, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -129060,7 +129086,12 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 1758688411095207538, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+    - {fileID: 3877455152619011530, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+    - {fileID: 5898796212469664598, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+    - {fileID: 6920694577232880487, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+    - {fileID: 2102681923969341087, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
@@ -129804,6 +129835,11 @@ MonoBehaviour:
 --- !u!1 &1561731961 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4467795125629374776, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
+  m_PrefabInstance: {fileID: 1561731957}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1561731962 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7835596774135126327, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
   m_PrefabInstance: {fileID: 1561731957}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1562255883
