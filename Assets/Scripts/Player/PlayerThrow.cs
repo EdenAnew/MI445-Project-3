@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(PlayerInteractor))]
 public class PlayerThrow : MonoBehaviour
@@ -37,6 +38,25 @@ public class PlayerThrow : MonoBehaviour
 
     private Collider[] playerColliders;
     private Collider[] throwableColliders;
+
+    private InputMap inputMap;
+    private InputAction grabInput;
+
+    private void Awake()
+    {
+        inputMap = new InputMap();
+        grabInput = inputMap.Player.Grab;
+    }
+
+    private void OnEnable()
+    {
+        grabInput.Enable();
+    }
+
+    private void OnDisable()
+    {
+        grabInput.Disable();
+    }
 
     private void Start()
     {
@@ -80,7 +100,7 @@ public class PlayerThrow : MonoBehaviour
     /// </summary>
     void HandleInput()
     {
-        if (Input.GetButtonDown("Interact"))
+        if (grabInput.WasPressedThisFrame())
             interactPressed = true;
         if (Input.GetButtonDown("Throw"))
             throwPressed = true;

@@ -77,6 +77,15 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
+                },
+                {
+                    "name": "Grab",
+                    "type": "Button",
+                    "id": "60526b09-0196-46ee-8f41-85640b5e38dd",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
                 }
             ],
             "bindings": [
@@ -126,10 +135,21 @@
                 },
                 {
                     "name": "",
-                    "id": "4d6bcba3-d2b5-4405-8106-d113830056d4",
-                    "path": "<Gamepad>/leftStick",
+                    "id": "14128e49-6f9e-4651-aa9e-4a91024ec175",
+                    "path": "<Gamepad>/rightShoulder",
                     "interactions": "",
                     "processors": "",
+                    "groups": "",
+                    "action": "Dash",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "4d6bcba3-d2b5-4405-8106-d113830056d4",
+                    "path": "<Gamepad>/rightStick",
+                    "interactions": "",
+                    "processors": "ScaleVector2(x=100,y=100)",
                     "groups": "",
                     "action": "Camera",
                     "isComposite": false,
@@ -149,7 +169,7 @@
                 {
                     "name": "",
                     "id": "0959c5da-72ac-44a7-9538-f226b1f1dad7",
-                    "path": "<Gamepad>/rightStick",
+                    "path": "<Gamepad>/leftStick",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -347,7 +367,7 @@
                 {
                     "name": "",
                     "id": "c870b599-9567-4603-8ed8-069d1fa6b38e",
-                    "path": "<Gamepad>/leftTrigger",
+                    "path": "<Gamepad>/buttonWest",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -363,6 +383,39 @@
                     "processors": "",
                     "groups": ";Mouse&Keyboard",
                     "action": "SpecialInteract",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3f44c5ae-0ce6-47f2-9128-7db0e2cdbbc7",
+                    "path": "<Gamepad>/leftTrigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "SpecialInteract",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "56b9252d-101b-4788-beaa-7ea74715f1b4",
+                    "path": "<Keyboard>/e",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Grab",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c73c2e1e-db96-409d-9187-59f47cf7b631",
+                    "path": "<Gamepad>/rightTrigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Grab",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
