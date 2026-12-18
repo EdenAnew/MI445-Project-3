@@ -27,6 +27,10 @@
         {
             "id": "DeploymentPlatforms",
             "valueId": "Linux"
+        },
+        {
+            "id": "DeploymentPlatforms",
+            "valueId": "Emscripten"
         }
     ]
 }
