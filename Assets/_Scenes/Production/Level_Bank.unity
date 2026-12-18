@@ -46794,6 +46794,18 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8215730946102837415, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+      propertyPath: hudRoot
+      value: 
+      objectReference: {fileID: 1033899033}
+    - target: {fileID: 8215730946102837415, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+      propertyPath: challengeRowParent
+      value: 
+      objectReference: {fileID: 618587008}
+    - target: {fileID: 8215730946102837415, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+      propertyPath: challengeRowPrefab
+      value: 
+      objectReference: {fileID: 3128616846351838335, guid: ff383fa176221c64294e6485551f425c, type: 3}
     - target: {fileID: 8328119061935650263, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -46815,6 +46827,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+--- !u!224 &618587008 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 7562672159401505063, guid: 70de58c40bfef2741b9d37536563aa05, type: 3}
+  m_PrefabInstance: {fileID: 618587007}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &618963820
 GameObject:
   m_ObjectHideFlags: 0
@@ -55728,6 +55745,10 @@ PrefabInstance:
       propertyPath: gameTimeText
       value: 
       objectReference: {fileID: 772173662}
+    - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
+      propertyPath: mainCrimeHUD
+      value: 
+      objectReference: {fileID: 1033899033}
     - target: {fileID: 2497932143662318357, guid: dd0373878888be84d83fcc18d5536d26, type: 3}
       propertyPath: victoryPanel
       value: 
@@ -85108,6 +85129,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
+--- !u!1 &1033899033 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7835596774135126327, guid: 8768ede2cb932184a916a1d79974d4ab, type: 3}
+  m_PrefabInstance: {fileID: 1033899032}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1034091786
 PrefabInstance:
   m_ObjectHideFlags: 0
