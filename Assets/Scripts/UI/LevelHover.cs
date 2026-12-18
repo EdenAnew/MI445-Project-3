@@ -67,10 +67,10 @@ public class LevelHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
             levelNameText.text = levelData.LevelName;
 
         if (highscoreText != null)
-            highscoreText.text = "Highscore: " + levelData.Highscore.ToString("N0");
+            highscoreText.text = SaveManager.instance != null ? SaveManager.instance.GetLevelSaveData(levelData).bestScore.ToString("N0") : 0.ToString("N0");
 
         if (bestTimeText != null)
-            bestTimeText.text = "Best Time: " + SaveManager.FormatTime(GetBestTime());
+            bestTimeText.text = "Best Time: " + FormatTime(GetBestTime());
     }
 
     float GetBestTime()
@@ -79,5 +79,20 @@ public class LevelHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
             return 0f;
 
         return SaveManager.instance.GetBestTimeInSeconds(levelData);
+    }
+
+    /// <summary>
+    /// Formats a best time as minutes:seconds.hundredths, or "--:--" when there is no time yet.
+    /// </summary>
+    public static string FormatTime(float seconds)
+    {
+        if (seconds <= 0f)
+            return "--:--";
+
+        int totalHundredths = Mathf.FloorToInt(seconds * 100f);
+        int minutes = totalHundredths / 6000;
+        int secs = totalHundredths / 100 % 60;
+        int hundredths = totalHundredths % 100;
+        return $"{minutes:00}:{secs:00}.{hundredths:00}";
     }
 }

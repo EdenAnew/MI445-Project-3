@@ -104,21 +104,6 @@ public class SaveManager : MonoBehaviour
     }
 
     /// <summary>
-    /// Formats a best time as minutes:seconds.hundredths, or "--:--" when there is no time yet.
-    /// </summary>
-    public static string FormatTime(float seconds)
-    {
-        if (seconds <= 0f)
-            return "--:--";
-
-        int totalHundredths = Mathf.FloorToInt(seconds * 100f);
-        int minutes = totalHundredths / 6000;
-        int secs = totalHundredths / 100 % 60;
-        int hundredths = totalHundredths % 100;
-        return $"{minutes:00}:{secs:00}.{hundredths:00}";
-    }
-
-    /// <summary>
     /// Saves the completed levels results by attempting to update any
     /// level save data.
     /// </summary>

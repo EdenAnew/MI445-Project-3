@@ -31,6 +31,9 @@ public class LeaderboardManager : MonoBehaviour
     private string bankScoreLeaderboardID = "Bountyfool_LevelBankScoreLeaderboard";
     private string bankTimeLeaderboardID = "Bountyfool_LevelBankTimeLeaderboard";
 
+    private string tutorialScoreLeaderboardID = "Bountyfool_TutorialScoreLeaderboard";
+    private string tutorialTimeLeaderboardID = "Bountyfool_TutorialTimeLeaderboard";
+
     // Start is called before the first frame update
     async void Start()
     {
@@ -45,8 +48,6 @@ public class LeaderboardManager : MonoBehaviour
             }
 
             await StartOnlineServices.StartSystems();
-
-            HandleUpdateLeaderboard();
         }
         catch(System.Exception exception)
         {
@@ -63,9 +64,18 @@ public class LeaderboardManager : MonoBehaviour
         // I have very little time. Sorry!
         try
         {
+            await StartOnlineServices.StartSystems();
+
             // Update the leaderboard when loading the manager, selected by level
             switch (level.LevelID)
             {
+                case "Tutorial":
+                    await LeaderboardsService.Instance.AddPlayerScoreAsync(tutorialScoreLeaderboardID, SaveManager.instance.GetLevelSaveData(level).bestScore);
+                    await LeaderboardsService.Instance.AddPlayerScoreAsync(tutorialTimeLeaderboardID, SaveManager.instance.GetLevelSaveData(level).bestTimeInSeconds);
+                    UpdateLeaderboardEntries(scoreLeaderboardParent, highScorePrefab, tutorialScoreLeaderboardID);
+                    UpdateLeaderboardEntries(timeLeaderboardParent, bestTimePrefab, tutorialTimeLeaderboardID);
+                    break;
+
                 case "Level2":
                     await LeaderboardsService.Instance.AddPlayerScoreAsync(monumentScoreLeaderboardID, SaveManager.instance.GetLevelSaveData(level).bestScore);
                     await LeaderboardsService.Instance.AddPlayerScoreAsync(monumentTimeLeaderboardID, SaveManager.instance.GetLevelSaveData(level).bestTimeInSeconds);
@@ -78,6 +88,9 @@ public class LeaderboardManager : MonoBehaviour
                     await LeaderboardsService.Instance.AddPlayerScoreAsync(bankTimeLeaderboardID, SaveManager.instance.GetLevelSaveData(level).bestTimeInSeconds);
                     UpdateLeaderboardEntries(scoreLeaderboardParent, highScorePrefab, bankScoreLeaderboardID);
                     UpdateLeaderboardEntries(timeLeaderboardParent, bestTimePrefab, bankTimeLeaderboardID);
+                    break;
+
+                default:
                     break;
             }
         }

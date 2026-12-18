@@ -23,6 +23,8 @@ public class LevelOverviewUI : MonoBehaviour
         [System.NonSerialized] public HoverRelay relay;
         [System.NonSerialized] public System.Action<bool> handler;
     }
+    [Tooltip("Put the leaderboard manager here")]
+    [SerializeField] LeaderboardManager leaderboardManager;
 
     [Tooltip("Panels shown while their trigger elements are hovered or selected.")]
     [SerializeField] HoverPanel[] hoverPanels;
@@ -187,12 +189,12 @@ public class LevelOverviewUI : MonoBehaviour
             levelDescriptionText.text = data.LevelDescription;
 
         if (highscoreText != null)
-            highscoreText.text = data.Highscore.ToString("$#,##0", CultureInfo.InvariantCulture);
+            highscoreText.text = SaveManager.instance != null ? SaveManager.instance.GetLevelSaveData(data).bestScore.ToString("$#,##0", CultureInfo.InvariantCulture) : 0.ToString("$#,##0", CultureInfo.InvariantCulture);
 
         if (bestTimeText != null)
         {
             float bestTime = SaveManager.instance != null ? SaveManager.instance.GetBestTimeInSeconds(data) : 0f;
-            bestTimeText.text = SaveManager.FormatTime(bestTime);
+            bestTimeText.text = FormatTime(bestTime);
         }
 
         int[] thresholds = data.StarScoreThresholds;
@@ -210,6 +212,9 @@ public class LevelOverviewUI : MonoBehaviour
 
         if (starManager != null)
             starManager.Bind(data);
+
+        leaderboardManager.level = levelData;
+        leaderboardManager.HandleUpdateLeaderboard();
 
         ShowChallenges(data);
     }
@@ -233,5 +238,20 @@ public class LevelOverviewUI : MonoBehaviour
                 row.Set(challenge, false);
             }
         }
+    }
+
+    /// <summary>
+    /// Formats a best time as minutes:seconds.hundredths, or "--:--" when there is no time yet.
+    /// </summary>
+    public static string FormatTime(float seconds)
+    {
+        if (seconds <= 0f)
+            return "--:--";
+
+        int totalHundredths = Mathf.FloorToInt(seconds * 100f);
+        int minutes = totalHundredths / 6000;
+        int secs = totalHundredths / 100 % 60;
+        int hundredths = totalHundredths % 100;
+        return $"{minutes:00}:{secs:00}.{hundredths:00}";
     }
 }
