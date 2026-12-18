@@ -196,7 +196,7 @@ public class LevelSaveData
     public bool completed = false;
 
     // What challenges have been completed for this level
-    public List<string> completedChallenges;
+    public List<string> completedChallenges = new List<string>();
 
     /// <summary>
     /// Compares session level completed results to all-time best results.
