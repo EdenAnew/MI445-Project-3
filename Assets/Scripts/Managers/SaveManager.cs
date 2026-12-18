@@ -28,7 +28,7 @@ public class SaveManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
 
         transform.parent = null;
-        savePath = Path.Combine(Application.persistentDataPath, "save.json");
+        savePath = Path.Combine(Application.persistentDataPath, "save.bountyfool");
 
         LoadGame();
     }
