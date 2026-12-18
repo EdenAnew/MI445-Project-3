@@ -350,23 +350,36 @@ public class GameOverScreen : MonoBehaviour
 
     void SpawnChallengeRows(bool won)
     {
-        LevelBaseData data = LevelManager.instance.levelInfo;
-        Dictionary<Challenge, bool> results = ChallengeManager.instance.GetChallengeCompletionStatuses();
+        foreach (GameObject old in challengeRows)
+            if (old != null)
+                Destroy(old);
+        challengeRows.Clear();
+
+        if (challengeRowPrefab == null || challengeRowParent == null)
+            return;
+
+        LevelBaseData data = LevelManager.instance != null ? LevelManager.instance.levelInfo : null;
+        if (data == null || data.Challenges == null)
+            return;
+
+        // Without a ChallengeManager the rows still show, just all incomplete.
+        Dictionary<Challenge, bool> results = null;
+        if (ChallengeManager.instance != null)
+            results = ChallengeManager.instance.GetChallengeCompletionStatuses();
+        else
+            Debug.LogWarning("GameOverScreen: No ChallengeManager in the scene, so every challenge shows as incomplete.");
 
         foreach (Challenge challenge in data.Challenges)
         {
+            if (challenge == null)
+                continue;
+
             ChallengeRowUI row = Instantiate(challengeRowPrefab, challengeRowParent);
             row.transform.localScale = Vector3.zero;
             challengeRows.Add(row.gameObject);
 
-            if (won && results[challenge])
-            {
-                row.Set(challenge, true);
-            }
-            else
-            {
-                row.Set(challenge, false);
-            }
+            bool completed = won && results != null && results.TryGetValue(challenge, out bool done) && done;
+            row.Set(challenge, completed);
         }
     }
 
